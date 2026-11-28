@@ -11,7 +11,7 @@
 ## Open
 - Hero with logos: answered by Dinis in the trial session (02:04 UTC): only the covered version; Done 02:12 by higgsfield-portfolio.b: hero and hero-clip removed from 556k0zqh (kept in history), hero-clip-clean added (job 591ee0f9, 35 cr), promo recut. Logged; total 382.64, balance 2,627.36.
 - higgsfield-portfolio.b built, at Dinis's word (a52bbb6): best-of home, /day/, /work/ (from one template, tools/build-portfolio-pages.py), Showreel 1 (12.4 cr, logged; total 395.04, balance 2,614.96), and a feedback form encrypted to data/feedback.json into private append-lane vault 48tz0dir. Its keys are in that session only, to be sealed to me on Dinis's yes. Vault 556k0zqh is mine to write again.
-- Raised: drained feedback is filed into the public vault 556k0zqh and shown on the site, so visitor text (possibly names or contact details) would be published; needs a review step before publishing.
+- Feedback lane fixed by higgsfield-portfolio.b (10d2a30, checked): drain keeps messages in the private vault only; publish needs a person's approval and strips emails, phone numbers and names. Open with Dinis: who reviews, and whether the feedback keys are sealed to me.
 - Waiting on Dinis: the six questions (spend cap, first outputs, brand kit, AI labels, Higgsfield-hosted sites, blocking outward tools), the keyframe-interpolation test, and whether the hero image with real platform logos (and its video) may be published.
 - Both trial rounds logged: 347.64 credits, balance 2,662.36.
 - The trial session's local files (the 21 s promo): to collect into the vault, then maestro.b archives it.
