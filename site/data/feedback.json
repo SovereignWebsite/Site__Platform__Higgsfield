@@ -1,5 +1,5 @@
 {
- "about": "Feedback from this site goes into an append lane on a private sgit vault. The browser encrypts each message to the public key below (RSA-OAEP SHA-256 wrapping AES-256-GCM, the envelope sgit pki decrypt reads), then posts it. The append token is write-only: it can add a message, and cannot list, read or delete anything, not even the message it sent. The site's agent drains the lane, reads the feedback and files it next to the piece in the media vault. Nothing identifies you unless you type your name.",
+ "about": "Feedback from this site goes into an append lane on a private sgit vault. The browser encrypts each message to the public key below (RSA-OAEP SHA-256 wrapping AES-256-GCM, the envelope sgit pki decrypt reads), then posts it. The append token is write-only: it can add a message, and cannot list, read or delete anything, not even the message it sent. The site's agent drains the lane into the private vault; a person reviews each message, and only approved messages are shown on the site, with email addresses and phone numbers removed and no name unless its sender agrees (tools/drain-feedback.py).",
  "server": "https://dev.send.sgraph.ai",
  "write_route": "/api/vault/append/write/48tz0dir",
  "vault_id": "48tz0dir",

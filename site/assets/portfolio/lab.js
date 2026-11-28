@@ -100,7 +100,7 @@
       const max = (fbCfg && fbCfg.limits && fbCfg.limits.max_chars) || 2000;
       const msg = Object.assign({ v: 1, kind: 'feedback', text: text.slice(0, max), rating: form.elements.rating ? Number(form.elements.rating.value) || null : null,
         name: (form.elements.name && form.elements.name.value.trim().slice(0, 80)) || null, page: location.pathname + location.hash, sent_at: new Date().toISOString(), session: SESSION }, ctx());
-      try { await sendFeedback(msg); form.reset(); status.textContent = 'Sent, thank you. It is encrypted, and only the site’s agent can read it; it will appear here once it has been read and filed.'; }
+      try { await sendFeedback(msg); form.reset(); status.textContent = 'Sent, thank you. It is encrypted, and only the site’s agent can read it. A person reviews it before anything is shown here.'; }
       catch (err) { status.textContent = `Could not send it (${err.message}). Please try again.`; }
       finally { btn.disabled = false; }
     });
