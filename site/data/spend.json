@@ -32,11 +32,22 @@
       "credits": 35,
       "balance_after": 2627.36,
       "accounted": true
+    },
+    {
+      "when": "2026-11-28T02:12Z/02:28Z",
+      "what": "Showreel 1, made by higgsfield-portfolio.b at Dinis Cruz's word: a voice-over of about 58 s (ElevenLabs v4, about 3.7) and a 60 s music bed (ElevenLabs Music v2.5, about 8.7).",
+      "job_ids": [
+        "0658f2cf-15d7-41fd-bcde-8ba5a647ef9a",
+        "c2d5fb03-2e9d-4a1d-b5de-e741ce7ee18e"
+      ],
+      "credits": 12.4,
+      "balance_after": 2614.96,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 382.64,
+    "credits": 395.04,
     "from": 3010,
-    "balance": 2627.36
+    "balance": 2614.96
   }
 }
