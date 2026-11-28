@@ -1,0 +1,12 @@
+{
+  "about": "The public read key of the portfolio's media vault: every image, video and audio file made with Higgsfield for Sovereign Websites, filed by date (YYYY/MM/DD/<piece>/) with an item.json per piece and an index.json in every folder. Published at Dinis Cruz's word (28 Nov 2026: images and videos never go in Git, only in a vault whose read-only key the site shares). It reads and cannot write. Everything in it is public.",
+  "server": "https://dev.send.sgraph.ai",
+  "vault_id": "556k0zqh",
+  "read_key": "sgit_public_read_85892e1a11587c875a9e046e4a39176e718a4761404bdc60371b12ff995ec5ef:556k0zqh",
+  "open_in_vault_viewer": "https://dev.vault.sgraph.ai/#sgit_public_read_85892e1a11587c875a9e046e4a39176e718a4761404bdc60371b12ff995ec5ef%3A556k0zqh",
+  "clone": "sgit --base-url https://dev.send.sgraph.ai clone sgit_public_read_85892e1a11587c875a9e046e4a39176e718a4761404bdc60371b12ff995ec5ef:556k0zqh higgsfield-lab",
+  "reads": ["content.json", "index.json", "YYYY/MM/DD/index.json", "YYYY/MM/DD/<piece>/item.json"],
+  "reader": "/assets/portfolio/lab.js",
+  "write_key_held_by": "higgsfield.b@SovereignWebsite.dinis (sealed handover from the trial session, 28 Nov 2026)",
+  "written_by": "higgsfield-portfolio.b@SovereignWebsite.dinis"
+}

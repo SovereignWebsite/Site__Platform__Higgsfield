@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Higgsfield experiments (unofficial)</title>
-<meta name="description" content="An AI media portfolio: 24 images, videos and voices made with Higgsfield, each with its prompt, model, settings and cost in credits. Unofficial: not made or endorsed by Higgsfield.">
+<meta name="description" content="Every image, video and voice we have made with Higgsfield for Sovereign Websites, dated, with its prompt, model and credit cost. The media is read live from a public vault. Unofficial: not made or endorsed by Higgsfield.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Higgsfield experiments (unofficial)">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://higgsfield.platform.sovereignweb.site/">
 <meta property="og:title" content="Higgsfield experiments (unofficial)">
-<meta property="og:description" content="An AI media portfolio: 24 images, videos and voices made with Higgsfield, each with its prompt, model, settings and cost in credits. Unofficial: not made or endorsed by Higgsfield.">
+<meta property="og:description" content="Every image, video and voice we have made with Higgsfield for Sovereign Websites, dated, with its prompt, model and credit cost. The media is read live from a public vault. Unofficial: not made or endorsed by Higgsfield.">
 <meta property="og:image" content="https://higgsfield.platform.sovereignweb.site/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -18,97 +18,11 @@
 <meta property="og:image:alt" content="Higgsfield experiments (unofficial)">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Higgsfield experiments (unofficial)">
-<meta name="twitter:description" content="An AI media portfolio: 24 images, videos and voices made with Higgsfield, each with its prompt, model, settings and cost in credits. Unofficial: not made or endorsed by Higgsfield.">
+<meta name="twitter:description" content="Every image, video and voice we have made with Higgsfield for Sovereign Websites, dated, with its prompt, model and credit cost. The media is read live from a public vault. Unofficial: not made or endorsed by Higgsfield.">
 <meta name="twitter:image" content="https://higgsfield.platform.sovereignweb.site/assets/share/card-1200x630.jpg">
 <link rel="canonical" href="https://higgsfield.platform.sovereignweb.site/">
+<link rel="stylesheet" href="/assets/portfolio/lab.css">
 <style>
-
-/* Layout: a screening-room gallery. A featured player up top, a filterable wall of work, and a
-   detail sheet that shows exactly how each piece was made and what it cost. */
-:root{
-  --ink:#12324A; --ink-2:#2B4A61; --teal:#2A9D8F; --teal-ink:#1E7A6F; --sand:#F1E8D6; --paper:#FBF8F1;
-  --line:#DCCFB6; --muted:#5E6B72; --warn:#B4562A; --good:#2A7D4F;
-  --bg:var(--paper); --fg:var(--ink); --card:#FFFFFF; --chip:#EFE5D2;
-  --display:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
-  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){:root{
-  --bg:#0E1B24; --fg:#EDE6D8; --card:#15262F; --chip:#1D3340; --line:#2A4250; --muted:#9FB0B8;
-  --sand:#16303D; --ink-2:#C9D6DC; --teal:#3BB8A8; --teal-ink:#5CCBBC; --warn:#E08A5E; --good:#6CC28F; color-scheme:dark}}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
-a{color:var(--teal-ink)}
-.wrap{max-width:1180px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
-header.top{border-bottom:1px solid var(--line);position:relative}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.02em}
-.brand svg{width:28px;height:28px}
-.meter{font-family:var(--mono);font-size:13px;color:var(--muted);display:flex;gap:16px;flex-wrap:wrap}
-.meter b{color:var(--fg);font-weight:600}
-.hero{padding-block:48px 28px}
-.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-ink);font-weight:600}
-h1{font-family:var(--display);font-weight:600;font-size:clamp(34px,5.4vw,60px);line-height:1.04;margin:10px 0 16px;text-wrap:balance;max-width:16ch}
-.lede{max-width:62ch;color:var(--ink-2);font-size:18px;margin:0}
-.feature{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start;padding-block:8px 40px}
-.screen{background:#000;border-radius:6px;overflow:hidden;aspect-ratio:16/9;position:relative;box-shadow:0 18px 40px -24px rgba(18,50,74,.55)}
-.screen video,.screen img{width:100%;height:100%;object-fit:contain;display:block;background:#000}
-.loading{position:absolute;inset:0;display:grid;place-items:center;color:#cfd8dc;font-family:var(--mono);font-size:13px;text-align:center;padding:16px}
-.feature h2{font-family:var(--display);font-size:28px;line-height:1.15;margin:0 0 10px}
-.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px;margin:14px 0}
-.facts dt{color:var(--muted)} .facts dd{margin:0;font-variant-numeric:tabular-nums}
-.btn{appearance:none;border:1px solid var(--ink);background:var(--ink);color:var(--paper);font:inherit;font-weight:600;font-size:14px;padding:9px 16px;border-radius:4px;cursor:pointer}
-.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
-.btn:focus-visible,.chip:focus-visible,.card:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-@media (prefers-color-scheme:dark){.btn{background:var(--teal);border-color:var(--teal);color:#0E1B24}}
-section.wall{padding-block:8px 56px;border-top:1px solid var(--line)}
-.wallhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;padding-block:28px 18px}
-.wallhead h2{font-family:var(--display);font-size:30px;margin:0}
-.chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-@media (prefers-color-scheme:dark){.chip[aria-pressed="true"]{background:var(--teal);color:#0E1B24;border-color:var(--teal)}}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;text-align:left;padding:0;font:inherit;color:inherit}
-.card:hover .thumb img{transform:scale(1.03)}
-.thumb{aspect-ratio:4/3;background:var(--sand);overflow:hidden;position:relative;display:grid;place-items:center}
-.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.thumb .kind{position:absolute;left:10px;top:10px;background:rgba(14,27,36,.78);color:#fff;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:3px}
-.thumb .wave{width:70%;height:40%;color:var(--teal)}
-.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.card h3{margin:0;font-size:17px;line-height:1.3}
-.card .model{font-family:var(--mono);font-size:12px;color:var(--muted)}
-.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px;font-size:13px}
-.cost{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:600}
-.stars{color:var(--teal-ink);letter-spacing:2px;font-size:13px}
-section.notes{border-top:1px solid var(--line);padding-block:36px 56px}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px}
-.notes h2{font-family:var(--display);font-size:26px;margin:0 0 12px}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
-td.n{font-family:var(--mono);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.tablebox{overflow-x:auto}
-ul.rules{padding-left:18px;margin:0} ul.rules li{margin-bottom:8px}
-footer{border-top:1px solid var(--line);padding-block:20px 36px;color:var(--muted);font-size:13px}
-footer code{font-family:var(--mono);font-size:12px;word-break:break-all}
-/* detail sheet */
-.sheet{position:fixed;inset:0;background:rgba(8,16,22,.72);display:flex;justify-content:center;align-items:flex-start;overflow:auto;padding:24px max(16px,env(safe-area-inset-left,0px));z-index:20}
-.sheet[hidden]{display:none!important}
-.panel{background:var(--bg);color:var(--fg);max-width:1040px;width:100%;border-radius:8px;overflow:hidden}
-.panel .media{background:#000;display:grid;place-items:center;min-height:240px;position:relative}
-.panel .media video,.panel .media img{max-width:100%;max-height:72vh;display:block}
-.panel .media audio{width:min(560px,90%);margin:40px 0}
-.panel .info{padding:22px 24px 26px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
-.panel h2{font-family:var(--display);font-size:28px;margin:0 0 8px;line-height:1.15}
-.verdict{font-size:16px;color:var(--ink-2);margin:0 0 16px}
-.prompt{background:var(--sand);border-left:3px solid var(--teal);padding:12px 14px;font-family:var(--mono);font-size:13px;white-space:pre-wrap;word-break:break-word;border-radius:0 4px 4px 0;margin:0}
-.label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:16px 0 6px}
-.close{position:absolute;right:10px;top:10px;z-index:2;color:#fff!important;border-color:rgba(255,255,255,.6)!important;background:rgba(0,0,0,.55)!important}
-.related{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-@media (max-width:760px){.feature,.panel .info{grid-template-columns:1fr}.hero{padding-block:32px 20px}}
-@media (prefers-reduced-motion:reduce){.thumb img{transition:none}}
 /* The Sovereign Website credit on a customer's site: one small, muted control at the far top right that opens a
    pop-up menu of the family links. Not a strip and not a menu bar: the site is about its owner (Dinis, 20 November
    2026: "It needs to fundamentally be about the site and who is it about ... top right pop-up menu").
@@ -129,13 +43,6 @@ footer code{font-family:var(--mono);font-size:12px;word-break:break-all}
 .family-credit .family-gap{border-bottom:1px solid rgba(127,127,127,.25);padding-bottom:.3rem;margin-bottom:.3rem}
 [data-family-credit="off"] .family-credit{display:none}
 @media print{.family-credit{display:none}}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;z-index:60;background:var(--bg);padding:.4rem .6rem}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.brand{color:var(--fg);text-decoration:none}
-.navown{display:flex;gap:16px;font-size:14px;flex-wrap:wrap}.navown a{font-weight:600}
-.card .title{margin:0;font-size:17px;line-height:1.3;font-weight:600}
-.site-links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-bottom:.8rem}.site-links a{font-weight:600}
-.top .wrap{padding-right:150px}@media (max-width:600px){.top .wrap{padding-right:16px;padding-top:34px}}
 </style>
 </head>
 <body>
@@ -157,85 +64,117 @@ footer code{font-family:var(--mono);font-size:12px;word-break:break-all}
     <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
   </ul>
 </details>
-<header class="top"><div class="wrap">
-  <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 11h26" stroke="currentColor" stroke-width="2.2"/><circle cx="16" cy="19" r="3" fill="#2A9D8F"/><path d="M16 22v3" stroke="#2A9D8F" stroke-width="2.2"/></svg><span>Higgsfield experiments (unofficial)</span></a>
-  <nav class="navown" aria-label="This site"><a href="/experiments/2026-11-28-first-evaluation/">The first evaluation</a><a href="/data/spend.json">Spend log</a><a href="/start/">Start here</a></nav>
-  <div class="meter" id="meter" aria-live="polite">Loading the record from the vault</div>
-</div></header>
-
+<header class="top wrap">
+  <a class="name" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 11h26" stroke="currentColor" stroke-width="2.2"/><circle cx="16" cy="19" r="3" fill="#43C2B1"/><path d="M16 22v3" stroke="#43C2B1" stroke-width="2.2"/></svg>Higgsfield experiments (unofficial)</a>
+  <nav class="own" aria-label="This site">
+    <a href="#work">The work</a>
+    <a href="#scoreboard">Scoreboard</a>
+    <a href="/experiments/2026-11-28-first-evaluation/">First evaluation</a>
+    <a href="/start/">Start here</a>
+  </nav>
+</header>
 <main id="main">
   <div class="wrap hero">
-    <div class="eyebrow" id="eyebrow">Sovereign Websites &middot; AI media experiments</div>
-    <h1 id="headline">What Higgsfield can make for us</h1>
-    <p class="lede" id="lede">An agent generated every image, clip and voice on this page through the Higgsfield connector, then judged each one.</p>
-    <noscript><p class="lede">This page decrypts its media in your browser, so it needs JavaScript. The words are in <a href="/data/portfolio.json">data/portfolio.json</a> and the read keys in <a href="/data/vault.json">data/vault.json</a>.</p></noscript>
+    <div class="mark">Sovereign Websites &middot; AI media lab &middot; live from the vault</div>
+    <h1>Everything we have made with <em>Higgsfield</em></h1>
+    <p class="lede">Every image, film, voice and song an agent has generated for Sovereign Websites, filed by the day it was made. Open any piece to see the exact prompt, the model, the settings, what it was built from and what it cost. Nothing here is private.</p>
+    <div class="stats" id="stats" aria-live="polite">
+      <div class="stat"><b>&hellip;</b><span>pieces made</span></div>
+      <div class="stat"><b>&hellip;</b><span>days of work</span></div>
+      <div class="stat"><b>&hellip;</b><span>models tried</span></div>
+      <div class="stat money"><b>&hellip;</b><span>credits spent</span></div>
+    </div>
+    <p class="status" id="status">Opening the vault: deriving file ids, fetching ciphertext, decrypting in your browser.</p>
+    <noscript><p class="status">This portfolio decrypts its media in your browser, so it needs JavaScript. Without it, the record is in <a href="/data/spend.json">the spend log</a> and <a href="/experiments/2026-11-28-first-evaluation/">the first evaluation</a>.</p></noscript>
   </div>
 
-  <div class="wrap feature" id="feature">
-    <div class="screen" id="featureScreen"><div class="loading">Decrypting the promo from the vault</div></div>
+  <div class="wrap feature">
+    <div class="screen" id="fScreen"><div class="loading">Decrypting the featured film: 7 MB in three parts, a few seconds</div></div>
     <div>
-      <div class="eyebrow">Featured</div>
-      <h2 id="featureTitle">The 21-second promo</h2>
-      <p id="featureText" class="verdict"></p>
-      <dl class="facts" id="featureFacts"></dl>
-      <button class="btn" id="featureOpen" type="button">How it was made</button>
+      <div class="mark">Featured</div>
+      <h2 id="fTitle">The 21-second promo</h2>
+      <p id="fText"></p>
+      <div class="mark">Made from</div>
+      <div class="chain" id="fChain"></div>
+      <button class="btn" id="fOpen" type="button">How it was made</button>
     </div>
   </div>
 
-  <section class="wall" aria-labelledby="workh"><div class="wrap">
-    <div class="wallhead">
-      <h2 id="workh">The work</h2>
-      <div class="chips" id="chips" role="group" aria-label="Filter the work"></div>
-    </div>
-    <div class="grid" id="grid"></div>
+  <section class="band" id="scoreboard" aria-labelledby="scoreHead"><div class="wrap">
+    <div class="head"><div><h2 id="scoreHead">Scoreboard</h2><p>Every model we have used, ranked by our rating, then by cost. Credits are Higgsfield credits from its own price quotes.</p></div></div>
+    <div class="tablebox"><table>
+      <thead><tr><th scope="col">Model</th><th scope="col" class="n">Pieces</th><th scope="col" class="n">Rating</th><th scope="col" class="n">Credits per piece</th><th scope="col" class="n">Total</th></tr></thead>
+      <tbody id="scoreBody"><tr><td colspan="5">Reading the vault&hellip;</td></tr></tbody>
+    </table></div>
   </div></section>
 
-  <section class="notes"><div class="wrap cols">
+  <section class="band" id="work" aria-labelledby="workHead"><div class="wrap">
+    <div class="head"><div><h2 id="workHead">The work, day by day</h2><p>Newest first. Each day matches a folder in the vault: YYYY/MM/DD/, with an index.json listing what was made.</p></div></div>
+    <div class="controls">
+      <div class="chips" id="chips" role="group" aria-label="Filter by type"></div>
+      <label class="field" for="fModel">Model <select id="fModel"></select></label>
+      <label class="field" for="fSort">Sort <select id="fSort"><option value="date">By date</option><option value="rating">Highest rated</option><option value="cheap">Cheapest</option><option value="dear">Most expensive</option></select></label>
+      <label class="field" for="fSearch">Search <input id="fSearch" type="search" placeholder="Prompt, title, model"></label>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+    <div id="timeline"></div>
+  </div></section>
+
+  <section class="band" aria-labelledby="notesHead"><div class="wrap cols">
     <div>
-      <h2>What it costs</h2>
-      <div class="tablebox"><table id="costTable"><thead><tr><th scope="col">Output</th><th scope="col">Model</th><th scope="col" style="text-align:right">Credits</th></tr></thead><tbody></tbody></table></div>
+      <h2 id="notesHead">What it costs</h2>
+      <div class="tablebox"><table>
+        <thead><tr><th scope="col">Output</th><th scope="col">Model</th><th scope="col" class="n">Credits</th></tr></thead>
+        <tbody id="costBody"></tbody>
+      </table></div>
+      <p class="status">Every credit is also logged by hand in <a href="/data/spend.json">data/spend.json</a>.</p>
     </div>
     <div>
       <h2>What we learnt</h2>
-      <ul class="rules" id="learnt"></ul>
-      <h2 style="margin-top:28px">House rules</h2>
-      <ul class="rules" id="rules"></ul>
+      <ul class="notes" id="learnt"></ul>
+      <h2 style="margin-top:1.8rem">House rules</h2>
+      <ul class="notes" id="rules"></ul>
+    </div>
+    <div>
+      <h2>Open the vault yourself</h2>
+      <div class="keybox">
+        The media lives only in an encrypted sgit vault, never in Git. This is its public read key: it opens everything and can change nothing.
+        <code>sgit_public_read_85892e1a11587c875a9e046e4a39176e718a4761404bdc60371b12ff995ec5ef:556k0zqh</code>
+        <a class="btn ghost" href="https://dev.vault.sgraph.ai/#sgit_public_read_85892e1a11587c875a9e046e4a39176e718a4761404bdc60371b12ff995ec5ef%3A556k0zqh">Open it in the vault viewer</a>
+        <p>Or read <a href="/data/lab-vault.json">data/lab-vault.json</a> for the server, the clone command and the folder layout.</p>
+      </div>
     </div>
   </div></section>
 </main>
 
-<footer><div class="wrap">
-<p id="foot">Media on this page is stored encrypted in an sgit vault and decrypted in your browser.</p>
+<dialog class="sheet" id="sheet" aria-labelledby="sTitle">
+  <div class="media" id="sMedia"><button class="btn ghost close" id="sClose" type="button">Close</button></div>
+  <div class="info">
+    <div>
+      <div class="mark" id="sKind"></div>
+      <h2 id="sTitle">Piece</h2>
+      <p class="verdict" id="sVerdict"></p>
+      <div class="label"><span>Prompt</span><button type="button" id="sCopy">Copy</button></div>
+      <pre class="prompt" id="sPrompt"></pre>
+      <div id="sHowBox"><div class="label"><span>How it was made</span></div><p id="sHow"></p></div>
+    </div>
+    <div>
+      <dl class="facts" id="sFacts"></dl>
+      <div class="label"><span>Built from</span></div>
+      <div class="chain" id="sInputs"></div>
+    </div>
+  </div>
+</dialog>
+
+<footer class="site"><div class="wrap">
 <nav class="site-links" aria-label="About this site">
   <a href="/start/">Start here</a>
   <a href="/agents/">Use with your AI</a>
   <a href="/admin/">How this site was made</a>
   <a href="/policy/">How this site is governed</a>
 </nav>
-A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/Site__Platform__Higgsfield">github.com/SovereignWebsite/Site__Platform__Higgsfield</a>.
+Unofficial: not made or endorsed by Higgsfield. A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/Site__Platform__Higgsfield">github.com/SovereignWebsite/Site__Platform__Higgsfield</a>.
 </div></footer>
-
-<div class="sheet" id="sheet" hidden>
-  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="dTitle">
-    <div class="media" id="dMedia"><button class="btn ghost close" id="dClose" type="button">Close</button></div>
-    <div class="info">
-      <div>
-        <div class="eyebrow" id="dKind"></div>
-        <h2 id="dTitle">Piece</h2>
-        <p class="verdict" id="dVerdict"></p>
-        <div class="label">Prompt</div>
-        <pre class="prompt" id="dPrompt"></pre>
-        <div id="dHowBox"><div class="label">How it was made</div><p id="dHow" style="margin:0"></p></div>
-      </div>
-      <div>
-        <dl class="facts" id="dFacts"></dl>
-        <div class="label">Built from</div>
-        <div class="related" id="dRelated"></div>
-      </div>
-    </div>
-  </div>
-</div>
-<script src="/assets/vault/reader.js"></script>
-<script src="/assets/portfolio.js" defer></script>
+<script src="/assets/portfolio/lab.js" defer></script>
 </body>
 </html>
