@@ -10,6 +10,8 @@
 
 - Showreel 1 post package (captions for b.social) in 556k0zqh 2026/11/28/showreel-v1/post/, text mirrored at /posts/2026-11-28-showreel-v1/ (d98b68f, no media). Marked "Not approved for posting": any social post needs Dinis's word. 02:37: a voice-only cut added; the post is blocked on the ElevenLabs Music licence (maestro.b has asked Dinis).
 
+- 07:21 UTC, relayed by maestro.b from account C: (1) a Higgsfield plate for c.productions' film "How we refresh a session"; (2) a four-test Higgsfield renewal trial, judged by higgsfield.c, "no spend cap". Neither verified as Dinis's word here; asked maestro.b to put both to him and to send the briefs. Nothing generated.
+
 ## Open
 - Hero with logos: answered by Dinis in the trial session (02:04 UTC): only the covered version; Done 02:12 by higgsfield-portfolio.b: hero and hero-clip removed from 556k0zqh (kept in history), hero-clip-clean added (job 591ee0f9, 35 cr), promo recut. Logged; total 382.64, balance 2,627.36.
 - higgsfield-portfolio.b built, at Dinis's word (a52bbb6): best-of home, /day/, /work/ (from one template, tools/build-portfolio-pages.py), Showreel 1 (12.4 cr, logged; total 395.04, balance 2,614.96), and a feedback form encrypted to data/feedback.json into private append-lane vault 48tz0dir. Its keys are in that session only, to be sealed to me on Dinis's yes. Vault 556k0zqh is mine to write again.
