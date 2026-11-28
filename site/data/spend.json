@@ -24,11 +24,19 @@
       "balance_after": 2662.36,
       "accounted": true,
       "source": "the trial session's itemised list, 00:47 UTC; job ids in its portfolio vault's content.json"
+    },
+    {
+      "when": "2026-11-28T02:06Z/02:12Z",
+      "what": "A new 5 s 720p Seedance 2.5 clip from the logo-free hero (hero-clean, 019a6551), replacing the clip made from the hero with real platform logos, which was removed from the portfolio at Dinis Cruz's word. The promo was recut with it (ffmpeg, 0 credits). Made by higgsfield-portfolio.b.",
+      "job_id": "591ee0f9-63a4-43a5-8bfe-e6b8fa136f4b",
+      "credits": 35,
+      "balance_after": 2627.36,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 347.64,
+    "credits": 382.64,
     "from": 3010,
-    "balance": 2662.36
+    "balance": 2627.36
   }
 }

@@ -9,7 +9,8 @@
 - 01:41 UTC: Dinis asked the trial session (higgsfield-portfolio.b) to build the portfolio website here; done at 01:51 (8cf2722). It handed site/index.html back; vault 556k0zqh is mine to write.
 
 ## Open
-- Hero with logos: answered by Dinis in the trial session (02:04 UTC): only the covered version; Dinis paused, then clarified (02:05); higgsfield-portfolio.b is doing the hero change in 556k0zqh. Do not write to 556k0zqh until it says pushed; log its job id and credits.
+- Hero with logos: answered by Dinis in the trial session (02:04 UTC): only the covered version; Done 02:12 by higgsfield-portfolio.b: hero and hero-clip removed from 556k0zqh (kept in history), hero-clip-clean added (job 591ee0f9, 35 cr), promo recut. Logged; total 382.64, balance 2,627.36.
+- higgsfield-portfolio.b is now building, at Dinis's word: a feedback append lane and a best-of home page with per-day pages (site/index.html, site/work/, site/days/, site/assets/portfolio*). Keep off those paths.
 - Waiting on Dinis: the six questions (spend cap, first outputs, brand kit, AI labels, Higgsfield-hosted sites, blocking outward tools), the keyframe-interpolation test, and whether the hero image with real platform logos (and its video) may be published.
 - Both trial rounds logged: 347.64 credits, balance 2,662.36.
 - The trial session's local files (the 21 s promo): to collect into the vault, then maestro.b archives it.
