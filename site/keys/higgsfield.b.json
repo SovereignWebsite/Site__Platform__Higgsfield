@@ -1,0 +1,17 @@
+{
+  "agent": "higgsfield.b@SovereignWebsite.dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwEGeMxuWoVhS1jSUoQ",
+  "status": "active",
+  "fingerprint": "sha256:1b18181443c73abb",
+  "signing_fingerprint": "sha256:b21fdcbd39a53302",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBL3aMSYbD6E3LVYb2TOcMdbYfoaJFskMJRHgOgFA4KUBD9s8flqxewW9PQU1ESdMlHYNbyl8cNBm3a7uet7AN4k=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA78qulP2SuYGmlfFLawMI\nxi7KxBai1nyMmpoaxo8Z7jjO145831Y2OwEMLBlaD729lThK1Qir9IEW88P1b+Vr\nWffZVy2m/Ze18/DFo9Om4bc89W4g4x/bgdUpm54y20C1jzo2YOjYvNwEEP72ZSI+\nG+cYsT4GEY1jzmfB3MazW3DJ7pzjbZV3OAjdV/xzvjn3/ZusRw4efGQGDMmblEsL\nPTrgtgx+GlRz5yDZTI1I0yOrXrJJNxmswOoFLx7A6u/ezFTZ5jWixETPcSsEJfzE\nSWnkAHEQUo9QvrRFMrEaN2jbZxq1OyIDZZwm8r8j0G3WCZDFPRGsx+nEeZPN+c7M\nq/IbW7A5A+5SJOA+w8BW6bPQf9gzCKAWv3dfL8/0pI4XbWaVZ9huvScnY5ssZPgp\nbXA3LrxFLhZzzOL6Uvp/GRxQmoWQ275zPSF6IJwqQBfoRqtIpBpkqQ2TBZH7GTmo\nTNY+eqH+Q8nNESK74IKhQUvM9hWFbfuUCDSxXv9W1J8eM6ORoyIARhzThSLmSDwP\nx6tkPcf0SFFPtkL3v47qBLgwVCw0dcAoslMClTYWc905U/UCuT+hD2UNXdJeoClk\nAxK0xMw1GDayQxdtpPSectGVZHcNoJGgYFhU+V14tgWXMvTqm6Bu3+KDunR0IJk+\niU0ygq8KntG9cEw/J7bOn7sCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEvdoxJhsPoTctVhvZM5wx1th+hokW\nyQwlEeA6AUDgpQEP2zx+WrF7Bb09BTURJ0yUdg1vKXxw0Gbdru563sA3iQ==\n-----END PUBLIC KEY-----\n",
+    "label": "higgsfield-b-sovereignwebsite",
+    "fingerprint": "sha256:1b18181443c73abb",
+    "signing_fingerprint": "sha256:b21fdcbd39a53302"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
