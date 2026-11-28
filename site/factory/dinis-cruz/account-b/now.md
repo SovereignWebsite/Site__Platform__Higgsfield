@@ -10,7 +10,7 @@
 
 - Showreel 1 post package (captions for b.social) in 556k0zqh 2026/11/28/showreel-v1/post/, text mirrored at /posts/2026-11-28-showreel-v1/ (d98b68f, no media). Marked "Not approved for posting": any social post needs Dinis's word. 02:37: a voice-only cut added; the post is blocked on the ElevenLabs Music licence (maestro.b has asked Dinis).
 
-- 07:21 UTC, relayed by maestro.b from account C: (1) a Higgsfield plate for c.productions' film "How we refresh a session"; (2) a four-test Higgsfield renewal trial, judged by higgsfield.c, "no spend cap". Neither verified as Dinis's word here; asked maestro.b to put both to him and to send the briefs. Nothing generated.
+- 07:21 UTC, relayed by maestro.b from account C: (1) a Higgsfield plate for c.productions' film "How we refresh a session"; (2) a four-test Higgsfield renewal trial, judged by higgsfield.c, "no spend cap". Neither verified as Dinis's word here; asked maestro.b to put both to him. 13:20 UTC: briefs received (studio.agents.sovereignweb.site productions/session-refresh/briefs.json, productions/higgsfield/trial/). Quoted (free): GPT Image 2.6 high 2k still = 2 cr (9:16 or 16:9); MAGI-2 5 s 1080p silent = 12.5 cr. Plate 2 cr; trial T1 6, T2 8 to 12, T3 14.5, T4 4: 32.5 to 36.5; all together at most 38.5. Waiting on Dinis's word in this session. Nothing generated.
 
 ## Open
 - Hero with logos: answered by Dinis in the trial session (02:04 UTC): only the covered version; Done 02:12 by higgsfield-portfolio.b: hero and hero-clip removed from 556k0zqh (kept in history), hero-clip-clean added (job 591ee0f9, 35 cr), promo recut. Logged; total 382.64, balance 2,627.36.
