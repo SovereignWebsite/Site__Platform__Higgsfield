@@ -5,5 +5,6 @@
 - Push to dev only, never main. Sign every commit with your own key, published by you at site/keys/<name>.json in this repository (never in the Factory's team/keys.json); add `Agent:` and `Claude-Session:` trailers.
 - Before every push, run `bash tools/check.sh`: it runs each check the deploy runs (build, link previews, quality, HTML validity, accessibility). Every new page needs its Open Graph and Twitter tags (copy the head of an existing page), or the deploy fails.
 - Never print, commit or read a private key or token. Never name a private person without their consent. Never invent a fact, a price or a customer.
+- Never push images or videos to Git. They go only to the vault (see site/data/vault.json), and the site shares its public read-only key. Dinis Cruz, 28 Nov 2026, in the trial session (relayed by maestro.b at 00:48 UTC): "add to your agent behavior policy never to push any images or videos to Git, only Vault, and then you share the public, basically the read-only key."
 - Plain British English, no em dashes. The site is static files in site/: no server code, no cookies, no tracking.
 - This repository is the owner's: its files, its history and its address can move anywhere, at any time.

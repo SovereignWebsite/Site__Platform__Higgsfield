@@ -32,7 +32,8 @@
         "print, commit or read a private key or token",
         "name a private person without their consent",
         "invent a fact, a price or a customer",
-        "add a server, cookies or tracking"
+        "add a server, cookies or tracking",
+        "push any images or videos to Git: they go only to a vault, whose public read-only key the site shares"
       ]
     },
     "factory": {

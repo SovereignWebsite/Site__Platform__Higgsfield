@@ -18,11 +18,17 @@
       "page": "/experiments/2026-11-28-first-evaluation/"
     },
     {
-      "when": "2026-11-28T00:31Z/00:38Z",
-      "what": "Not by higgsfield.b's session and not yet accounted for. History shows a Seedream logo-removal edit of the hero (019a6551) and a pt-PT dub of the voice-over (c2dc4957); they do not explain all of it. Being checked.",
-      "credits": 138.5,
-      "balance_after": 2717.86,
-      "accounted": false
+      "when": "2026-11-28T00:31Z/00:45Z",
+      "what": "The trial's second round, at Dinis's direction in the trial session: keyframe interpolation (FLUX 3 Video 40, MAGI-2 12.5), a 10 s three-shot Seedance ad (70), a Seedream logo-removal edit (1.5), a device mockup (2) and a pt-PT dub (63). Those items add up to 189; the balance fell by 194.",
+      "credits": 194,
+      "balance_after": 2662.36,
+      "accounted": true,
+      "source": "maestro.b, 00:48 UTC, from the trial session"
     }
-  ]
+  ],
+  "total_to_date": {
+    "credits": 347.64,
+    "from": 3010,
+    "balance": 2662.36
+  }
 }
