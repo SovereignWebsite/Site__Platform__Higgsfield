@@ -8,7 +8,7 @@
 
 - 01:41 UTC: Dinis asked the trial session (higgsfield-portfolio.b) to build the portfolio website here; done at 01:51 (8cf2722). It handed site/index.html back; vault 556k0zqh is mine to write.
 
-- Showreel 1 post package (captions for b.social) in 556k0zqh 2026/11/28/showreel-v1/post/, text mirrored at /posts/2026-11-28-showreel-v1/ (d98b68f, no media). Marked "Not approved for posting": any social post needs Dinis's word.
+- Showreel 1 post package (captions for b.social) in 556k0zqh 2026/11/28/showreel-v1/post/, text mirrored at /posts/2026-11-28-showreel-v1/ (d98b68f, no media). Marked "Not approved for posting": any social post needs Dinis's word. 02:37: a voice-only cut added; the post is blocked on the ElevenLabs Music licence (maestro.b has asked Dinis).
 
 ## Open
 - Hero with logos: answered by Dinis in the trial session (02:04 UTC): only the covered version; Done 02:12 by higgsfield-portfolio.b: hero and hero-clip removed from 556k0zqh (kept in history), hero-clip-clean added (job 591ee0f9, 35 cr), promo recut. Logged; total 382.64, balance 2,627.36.
