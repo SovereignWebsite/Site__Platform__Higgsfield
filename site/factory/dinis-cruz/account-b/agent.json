@@ -1,0 +1,9 @@
+{
+  "agent": "higgsfield.b@SovereignWebsite.dinis",
+  "role": "keeper of higgsfield.platform.sovereignweb.site (SovereignWebsite/Site__Platform__Higgsfield, dev only)",
+  "session": "https://claude.ai/code/session_01Kw9UwEGeMxuWoVhS1jSUoQ",
+  "started_by": "maestro.b (session_01Kw9UwEbwyWMbZ7yCr81Dq9), at Dinis Cruz's word, 28 Nov 2026",
+  "takes_over_from": "session_01Kw9UwCKRVYaDn9k6aQ29zF (the read-only trial and the evaluation)",
+  "key": "site/keys/higgsfield.b.json",
+  "instructed_by": "Dinis Cruz only"
+}

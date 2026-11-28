@@ -63,6 +63,7 @@ code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
 @media (max-width:599px){footer,.family-credit,.family,.site-links{font-size:15px}}
 table{width:100%;border-collapse:collapse;font-size:.95rem;margin:0 0 1.2rem}th,td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;white-space:nowrap}
 .wrap{overflow-x:auto}
+.gallery{display:grid;gap:1.25rem;margin:1rem 0 1.5rem}.vf{margin:0}.vf img,.vf video{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;border-radius:6px;background:rgba(127,127,127,.08)}.vf audio{width:100%}.vf figcaption{font-size:.9rem;color:var(--muted);margin-top:.35rem}.vault-status{font-size:.9rem}
 </style>
 </head>
 <body>
@@ -174,7 +175,23 @@ table{width:100%;border-collapse:collapse;font-size:.95rem;margin:0 0 1.2rem}th,
 </ul>
 
 <h2>The media</h2>
-<p>The images, videos and audio from these tests are not in this site&#39;s repository. They will be kept in a vault whose read key this page will publish, and shown here once the vault is set up.</p>
+<p>The images, videos and audio are not in this site&#39;s repository. They are kept, encrypted, in a vault on sgit, and this page opens them in your browser with the vault&#39;s read key, which the site publishes in <a href="/data/vault.json">data/vault.json</a>. Everything in the vault is public. The images shown are smaller WebP copies; the originals, with their C2PA manifests, are in the vault beside them.</p>
+<p>All of it was made with AI on Higgsfield. The hero image and the video made from it are held back for now, because the model drew real platform logos into the picture.</p>
+<noscript><p>This page needs JavaScript to open the vault. Or clone it with sgit and the read key in data/vault.json.</p></noscript>
+<div class="gallery">
+<figure class="vf" data-vault="images/web/studio-still-cinema-studio-2-5.webp" data-kind="img" data-alt="A cinematic still of a desk by a rainy night window, with a laptop and a lamp"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>Cinematic studio still, Cinema Studio 2.5, 2 credits.</figcaption></figure>
+<figure class="vf" data-vault="video/studio-5s-1080p-audio-seedance-2-5.mp4" data-kind="video" data-alt="A 5 second video: a slow push towards the laptop as rain runs down the window"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>5 s from the still, 1080p with audio, Seedance 2.5, 80 credits. The best of the tests.</figcaption></figure>
+<figure class="vf" data-vault="video/reel-9x16-1080p-audio-magi-2.mp4" data-kind="video" data-alt="A vertical 5 second reel of hands typing as a website builds on screen"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>5 s vertical reel from text, 1080p with audio, MAGI-2, 12.5 credits. Best value.</figcaption></figure>
+<figure class="vf" data-vault="images/web/instagram-4x5-gpt-image-2-6.webp" data-kind="img" data-alt="An Instagram post with the headline Your website. Your rules. and a key turning in a browser-shaped lock"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>Instagram 4:5 headline post, GPT Image 2.6 high, 2 credits. Text perfect.</figcaption></figure>
+<figure class="vf" data-vault="video/instagram-3x4-grok-lite.mp4" data-kind="video" data-alt="A 5 second animation of the Instagram post, in which the key morphs"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>5 s from the Instagram post, Grok Lite, 5 credits. Text stable, key morphs.</figcaption></figure>
+<figure class="vf" data-vault="images/web/youtube-thumbnail-gpt-image-2-6.webp" data-kind="img" data-alt="A YouTube thumbnail reading OWN YOUR WEBSITE, with a hand holding a golden key before a laptop"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>YouTube thumbnail, GPT Image 2.6 high, 2 credits.</figcaption></figure>
+<figure class="vf" data-vault="images/web/explainer-rented-owned-nano-banana-flash.webp" data-kind="img" data-alt="A two-panel explainer: a website chained inside a platform building, and a website as a house with its own key"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>Rented-versus-owned explainer, Nano Banana (ran as flash), 2 credits. Clear, clumsy labels.</figcaption></figure>
+<figure class="vf" data-vault="images/logo-recraft-vector.svg" data-kind="img" data-alt="A draft logo mark: a browser window merged with a shield"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>Logo draft, SVG, Recraft vector, 2.5 credits. Cyan, not the teal we asked for.</figcaption></figure>
+<figure class="vf" data-vault="images/icon-animated-gpt-image-2-6.gif" data-kind="img" data-alt="An animated icon of a browser page building itself"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>Animated GIF icon, GPT Image 2.6 medium, 1 credit.</figcaption></figure>
+<figure class="vf" data-vault="audio/voice-over-21s-elevenlabs-v4.mp3" data-kind="audio" data-alt="Voice-over, ElevenLabs v4"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>21 s voice-over, ElevenLabs v4, about 2.5 credits. Broadcast quality.</figcaption></figure>
+<figure class="vf" data-vault="audio/voice-over-27s-seed-audio.mp3" data-kind="audio" data-alt="The same script, Seed Audio"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>The same script, Seed Audio, 0.7 credits. Less natural.</figcaption></figure>
+<figure class="vf" data-vault="audio/music-bed-30s-elevenlabs-music-2-5.mp3" data-kind="audio" data-alt="Instrumental music bed, ElevenLabs Music v2.5"><div class="vault-media"><p class="vault-status">Loading from the vault&hellip;</p></div><figcaption>30 s instrumental music bed, ElevenLabs Music v2.5, 4.4 credits.</figcaption></figure>
+</div>
 
 <h2>Spend log</h2>
 <div class="wrap"><table>
@@ -183,6 +200,7 @@ table{width:100%;border-collapse:collapse;font-size:.95rem;margin:0 0 1.2rem}th,
 <tbody>
 <tr><td>28 Nov 2026, before 00:15</td><td>Read-only trial: quotes only</td><td class="n">0</td><td class="n">3,010</td></tr>
 <tr><td>28 Nov 2026, 00:15 to 00:31</td><td>The 14 tests above</td><td class="n">about 154</td><td class="n">2,856.36</td></tr>
+<tr><td>28 Nov 2026, after 00:31, before 00:38</td><td>Not by this site&#39;s keeper and not yet accounted for: the account&#39;s history shows a logo-removal edit of the hero image and a Portuguese dub of the voice-over, which do not explain all of it. Being checked.</td><td class="n">138.50</td><td class="n">2,717.86</td></tr>
 </tbody></table></div>
 <p>The same log, for machines: <a href="/data/spend.json">data/spend.json</a>.</p>
 
@@ -198,5 +216,6 @@ table{width:100%;border-collapse:collapse;font-size:.95rem;margin:0 0 1.2rem}th,
 </nav>
 A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/Site__Platform__Higgsfield">github.com/SovereignWebsite/Site__Platform__Higgsfield</a>.</footer>
 </main>
+<script src="/assets/vault/reader.js" defer></script>
 </body>
 </html>

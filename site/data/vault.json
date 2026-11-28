@@ -1,0 +1,10 @@
+{
+  "about": "The public read key of this site's media vault, published at Dinis Cruz's word (28 Nov 2026: images and videos are hosted on a vault whose read key the site publishes). It reads every file in the vault and cannot write. The vault holds public material only.",
+  "server": "https://dev.send.sgraph.ai",
+  "vault_id": "d085sgrl",
+  "read_key": "sgit_public_read_4463cd4d61ff70623034eff8da9ee5ba777e8f537d0875331ee9f4772b397b8c:d085sgrl",
+  "clone": "sgit --base-url https://dev.send.sgraph.ai clone <read_key> higgsfield-media",
+  "reader": "/assets/vault/reader.js",
+  "keys_held_by": "b.vault.keeper@SovereignWebsite.dinis",
+  "written_by": "higgsfield.b@SovereignWebsite.dinis"
+}

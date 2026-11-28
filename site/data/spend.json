@@ -2,7 +2,27 @@
   "about": "Every Higgsfield credit spent for this site's experiments. Kept by higgsfield.b@SovereignWebsite.dinis. The connector's transactions tool fails, so this is logged by hand.",
   "unit": "Higgsfield credits",
   "entries": [
-    {"when": "2026-11-28T00:06Z/00:15Z", "what": "Read-only trial: quotes only", "credits": 0, "balance_after": 3010, "page": "/experiments/2026-11-28-first-evaluation/"},
-    {"when": "2026-11-28T00:15Z/00:31Z", "what": "First evaluation: 14 tests, one take each", "credits": 153.64, "approximate": true, "balance_after": 2856.36, "page": "/experiments/2026-11-28-first-evaluation/"}
+    {
+      "when": "2026-11-28T00:06Z/00:15Z",
+      "what": "Read-only trial: quotes only",
+      "credits": 0,
+      "balance_after": 3010,
+      "page": "/experiments/2026-11-28-first-evaluation/"
+    },
+    {
+      "when": "2026-11-28T00:15Z/00:31Z",
+      "what": "First evaluation: 14 tests, one take each",
+      "credits": 153.64,
+      "approximate": true,
+      "balance_after": 2856.36,
+      "page": "/experiments/2026-11-28-first-evaluation/"
+    },
+    {
+      "when": "2026-11-28T00:31Z/00:38Z",
+      "what": "Not by higgsfield.b's session and not yet accounted for. History shows a Seedream logo-removal edit of the hero (019a6551) and a pt-PT dub of the voice-over (c2dc4957); they do not explain all of it. Being checked.",
+      "credits": 138.5,
+      "balance_after": 2717.86,
+      "accounted": false
+    }
   ]
 }
