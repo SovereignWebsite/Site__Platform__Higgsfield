@@ -9,6 +9,7 @@
 - 01:41 UTC: Dinis asked the trial session (higgsfield-portfolio.b) to build the portfolio website here; done at 01:51 (8cf2722). It handed site/index.html back; vault 556k0zqh is mine to write.
 
 ## Open
+- Hero with logos: answered by Dinis in the trial session (02:04 UTC): only the covered version; higgsfield-portfolio.b is removing the original and hero-clip from 556k0zqh and recutting the promo. Do not write to 556k0zqh until it says pushed.
 - Waiting on Dinis: the six questions (spend cap, first outputs, brand kit, AI labels, Higgsfield-hosted sites, blocking outward tools), the keyframe-interpolation test, and whether the hero image with real platform logos (and its video) may be published.
 - Both trial rounds logged: 347.64 credits, balance 2,662.36.
 - The trial session's local files (the 21 s promo): to collect into the vault, then maestro.b archives it.
