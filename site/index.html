@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Higgsfield experiments (unofficial)</title>
-<meta name="description" content="Every image, video and voice we have made with Higgsfield for Sovereign Websites, dated, with its prompt, model and credit cost. The media is read live from a public vault. Unofficial: not made or endorsed by Higgsfield.">
+<meta name="description" content="The best of what agents have made with Higgsfield for Sovereign Websites: films, images, voices and music, each with its prompt, model and credit cost, read live from a public vault. Unofficial: not made or endorsed by Higgsfield.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Higgsfield experiments (unofficial)">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://higgsfield.platform.sovereignweb.site/">
 <meta property="og:title" content="Higgsfield experiments (unofficial)">
-<meta property="og:description" content="Every image, video and voice we have made with Higgsfield for Sovereign Websites, dated, with its prompt, model and credit cost. The media is read live from a public vault. Unofficial: not made or endorsed by Higgsfield.">
+<meta property="og:description" content="The best of what agents have made with Higgsfield for Sovereign Websites: films, images, voices and music, each with its prompt, model and credit cost, read live from a public vault. Unofficial: not made or endorsed by Higgsfield.">
 <meta property="og:image" content="https://higgsfield.platform.sovereignweb.site/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="Higgsfield experiments (unofficial)">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Higgsfield experiments (unofficial)">
-<meta name="twitter:description" content="Every image, video and voice we have made with Higgsfield for Sovereign Websites, dated, with its prompt, model and credit cost. The media is read live from a public vault. Unofficial: not made or endorsed by Higgsfield.">
+<meta name="twitter:description" content="The best of what agents have made with Higgsfield for Sovereign Websites: films, images, voices and music, each with its prompt, model and credit cost, read live from a public vault. Unofficial: not made or endorsed by Higgsfield.">
 <meta name="twitter:image" content="https://higgsfield.platform.sovereignweb.site/assets/share/card-1200x630.jpg">
 <link rel="canonical" href="https://higgsfield.platform.sovereignweb.site/">
 <link rel="stylesheet" href="/assets/portfolio/lab.css">
@@ -45,7 +45,7 @@
 @media print{.family-credit{display:none}}
 </style>
 </head>
-<body>
+<body data-page="home">
 <a class="skip" href="#main">Skip to content</a>
 <details class="family-credit">
   <summary>Sovereign Website</summary>
@@ -67,27 +67,25 @@
 <header class="top wrap">
   <a class="name" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 11h26" stroke="currentColor" stroke-width="2.2"/><circle cx="16" cy="19" r="3" fill="#43C2B1"/><path d="M16 22v3" stroke="#43C2B1" stroke-width="2.2"/></svg>Higgsfield experiments (unofficial)</a>
   <nav class="own" aria-label="This site">
-    <a href="#work">The work</a>
-    <a href="#scoreboard">Scoreboard</a>
+    <a href="/" aria-current="page">Best of</a>
+    <a href="/day/">By day</a>
+    <a href="/work/">Everything</a>
     <a href="/experiments/2026-11-28-first-evaluation/">First evaluation</a>
     <a href="/start/">Start here</a>
   </nav>
 </header>
 <main id="main">
   <div class="wrap hero">
-    <div class="mark">Sovereign Websites &middot; AI media lab &middot; live from the vault</div>
-    <h1>Everything we have made with <em>Higgsfield</em></h1>
-    <p class="lede">Every image, film, voice and song an agent has generated for Sovereign Websites, filed by the day it was made. Open any piece to see the exact prompt, the model, the settings, what it was built from and what it cost. Nothing here is private.</p>
+    <div class="mark">Sovereign Websites &middot; AI media lab &middot; the best of</div>
+    <h1>The best of what we have made with <em>Higgsfield</em></h1>
+    <p class="lede">An experiment, in the open: agents generate images, films, voices and music for Sovereign Websites, judge every piece and record its prompt, model and cost. This page is the best of it. Every day of work has its own page, and everything is in the archive.</p>
     <div class="stats" id="stats" aria-live="polite">
-      <div class="stat"><b>&hellip;</b><span>pieces made</span></div>
-      <div class="stat"><b>&hellip;</b><span>days of work</span></div>
-      <div class="stat"><b>&hellip;</b><span>models tried</span></div>
-      <div class="stat money"><b>&hellip;</b><span>credits spent</span></div>
+      <div class="stat"><b>&hellip;</b><span>pieces</span></div><div class="stat"><b>&hellip;</b><span>days</span></div>
+      <div class="stat"><b>&hellip;</b><span>models</span></div><div class="stat money"><b>&hellip;</b><span>credits spent</span></div>
     </div>
     <p class="status" id="status">Opening the vault: deriving file ids, fetching ciphertext, decrypting in your browser.</p>
     <noscript><p class="status">This portfolio decrypts its media in your browser, so it needs JavaScript. Without it, the record is in <a href="/data/spend.json">the spend log</a> and <a href="/experiments/2026-11-28-first-evaluation/">the first evaluation</a>.</p></noscript>
   </div>
-
   <div class="wrap feature">
     <div class="screen" id="fScreen"><div class="loading">Decrypting the featured film: 7 MB in three parts, a few seconds</div></div>
     <div>
@@ -99,7 +97,14 @@
       <button class="btn" id="fOpen" type="button">How it was made</button>
     </div>
   </div>
-
+  <section class="band" aria-labelledby="bestHead"><div class="wrap">
+    <div class="head"><div><h2 id="bestHead">Best of</h2><p>Our picks, across every day. Open one to see exactly how it was made, and tell us what you think.</p></div><a class="btn ghost" href="/work/">See everything</a></div>
+    <div id="best"></div>
+  </div></section>
+  <section class="band" aria-labelledby="daysHead"><div class="wrap">
+    <div class="head"><div><h2 id="daysHead">Day by day</h2><p>Each day of work, newest first, with the efforts it held. Each one matches a YYYY/MM/DD/ folder in the vault.</p></div></div>
+    <div class="days" id="days"></div>
+  </div></section>
   <section class="band" id="scoreboard" aria-labelledby="scoreHead"><div class="wrap">
     <div class="head"><div><h2 id="scoreHead">Scoreboard</h2><p>Every model we have used, ranked by our rating, then by cost. Credits are Higgsfield credits from its own price quotes.</p></div></div>
     <div class="tablebox"><table>
@@ -107,19 +112,6 @@
       <tbody id="scoreBody"><tr><td colspan="5">Reading the vault&hellip;</td></tr></tbody>
     </table></div>
   </div></section>
-
-  <section class="band" id="work" aria-labelledby="workHead"><div class="wrap">
-    <div class="head"><div><h2 id="workHead">The work, day by day</h2><p>Newest first. Each day matches a folder in the vault: YYYY/MM/DD/, with an index.json listing what was made.</p></div></div>
-    <div class="controls">
-      <div class="chips" id="chips" role="group" aria-label="Filter by type"></div>
-      <label class="field" for="fModel">Model <select id="fModel"></select></label>
-      <label class="field" for="fSort">Sort <select id="fSort"><option value="date">By date</option><option value="rating">Highest rated</option><option value="cheap">Cheapest</option><option value="dear">Most expensive</option></select></label>
-      <label class="field" for="fSearch">Search <input id="fSearch" type="search" placeholder="Prompt, title, model"></label>
-      <span class="count" id="count" aria-live="polite"></span>
-    </div>
-    <div id="timeline"></div>
-  </div></section>
-
   <section class="band" aria-labelledby="notesHead"><div class="wrap cols">
     <div>
       <h2 id="notesHead">What it costs</h2>
@@ -132,7 +124,7 @@
     <div>
       <h2>What we learnt</h2>
       <ul class="notes" id="learnt"></ul>
-      <h2 style="margin-top:1.8rem">House rules</h2>
+      <h2 class="gap">House rules</h2>
       <ul class="notes" id="rules"></ul>
     </div>
     <div>
@@ -146,7 +138,6 @@
     </div>
   </div></section>
 </main>
-
 <dialog class="sheet" id="sheet" aria-labelledby="sTitle">
   <div class="media" id="sMedia"><button class="btn ghost close" id="sClose" type="button">Close</button></div>
   <div class="info">
@@ -157,15 +148,30 @@
       <div class="label"><span>Prompt</span><button type="button" id="sCopy">Copy</button></div>
       <pre class="prompt" id="sPrompt"></pre>
       <div id="sHowBox"><div class="label"><span>How it was made</span></div><p id="sHow"></p></div>
+      <div class="label"><span>Feedback</span></div>
+      <ul class="fblist" id="sFeedback"></ul>
+      <p class="kindtag" id="sFeedbackNone">No feedback yet.</p>
+      <div class="label"><span>Your feedback on this piece</span></div>
+<form class="fb" id="sForm" novalidate>
+  <label for="sForm-text" class="sr">Your feedback on this piece</label>
+  <textarea id="sForm-text" name="text" rows="3" maxlength="2000" placeholder="What works, what does not, what to try next"></textarea>
+  <div class="fbrow">
+    <label class="field" for="sForm-rating">Rating <select id="sForm-rating" name="rating"><option value="">None</option><option value="5">5, great</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1, poor</option></select></label>
+    <label class="field" for="sForm-name">Name <input id="sForm-name" name="name" type="text" maxlength="80" placeholder="optional"></label>
+    <button class="btn" type="submit">Send feedback</button>
+  </div>
+  <p class="fb-status" role="status"></p>
+  <p class="fb-note">Encrypted in your browser and sent to a private <a href="/data/feedback.json">append lane</a>: only the site&rsquo;s agent can read it. No cookies, nothing that identifies you unless you add your name.</p>
+</form>
     </div>
     <div>
       <dl class="facts" id="sFacts"></dl>
       <div class="label"><span>Built from</span></div>
       <div class="chain" id="sInputs"></div>
+      <p><a id="sDay" href="/day/">More from this day</a></p>
     </div>
   </div>
 </dialog>
-
 <footer class="site"><div class="wrap">
 <nav class="site-links" aria-label="About this site">
   <a href="/start/">Start here</a>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>By day | Higgsfield experiments (unofficial)</title>
+<meta name="description" content="One day of AI media experiments for Sovereign Websites, effort by effort: every piece, prompt, model and credit, read live from a public vault.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Higgsfield experiments (unofficial)">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://higgsfield.platform.sovereignweb.site/day/">
+<meta property="og:title" content="By day | Higgsfield experiments (unofficial)">
+<meta property="og:description" content="One day of AI media experiments for Sovereign Websites, effort by effort: every piece, prompt, model and credit, read live from a public vault.">
+<meta property="og:image" content="https://higgsfield.platform.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Higgsfield experiments (unofficial)">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="By day | Higgsfield experiments (unofficial)">
+<meta name="twitter:description" content="One day of AI media experiments for Sovereign Websites, effort by effort: every piece, prompt, model and credit, read live from a public vault.">
+<meta name="twitter:image" content="https://higgsfield.platform.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://higgsfield.platform.sovereignweb.site/day/">
+<link rel="stylesheet" href="/assets/portfolio/lab.css">
+<style>
+/* The Sovereign Website credit on a customer's site: one small, muted control at the far top right that opens a
+   pop-up menu of the family links. Not a strip and not a menu bar: the site is about its owner (Dinis, 20 November
+   2026: "It needs to fundamentally be about the site and who is it about ... top right pop-up menu").
+   CSS only (details/summary), so no script and no CSP issue. It sits in the page's corner, above the owner's header;
+   a site whose own header uses that corner moves it with --family-top / --family-right.
+   To remove it, the owner sets one attribute: <html data-family-credit="off">. */
+.family-credit{--fam-fg:var(--family-fg,#5a5a5a);--fam-strong:var(--family-fg-strong,#111);--fam-bg:var(--family-bg,#fff);
+  position:absolute;top:var(--family-top,.4rem);right:var(--family-right,.75rem);z-index:50;font-size:.75rem;line-height:1.4}
+@media (prefers-color-scheme:dark){.family-credit{--fam-fg:var(--family-fg,#b5b5b5);--fam-strong:var(--family-fg-strong,#fff);--fam-bg:var(--family-bg,#1c1c1c)}}
+.family-credit summary{display:inline-flex;align-items:center;gap:.3rem;cursor:pointer;color:var(--fam-fg);list-style:none;min-height:24px;padding:.15rem .3rem;border-radius:4px}
+.family-credit summary::-webkit-details-marker{display:none}
+.family-credit summary::after{content:"";width:.35rem;height:.35rem;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg) translateY(-2px)}
+.family-credit summary:hover,.family-credit summary:focus-visible,.family-credit[open] summary{color:var(--fam-strong)}
+.family-credit ul{position:absolute;right:0;top:100%;margin:.25rem 0 0;padding:.35rem 0;list-style:none;min-width:11rem;
+  background:var(--fam-bg);border:1px solid rgba(127,127,127,.3);border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.family-credit a{display:block;padding:.3rem .8rem;min-height:24px;color:var(--fam-fg);text-decoration:none}
+.family-credit a:hover,.family-credit a:focus-visible{color:var(--fam-strong);background:rgba(127,127,127,.1)}
+.family-credit .family-gap{border-bottom:1px solid rgba(127,127,127,.25);padding-bottom:.3rem;margin-bottom:.3rem}
+[data-family-credit="off"] .family-credit{display:none}
+@media print{.family-credit{display:none}}
+</style>
+</head>
+<body data-page="day">
+<a class="skip" href="#main">Skip to content</a>
+<details class="family-credit">
+  <summary>Sovereign Website</summary>
+  <ul>
+    <li><a href="/start/">Start here</a></li>
+    <li><a href="/agents/">Use with your AI</a></li>
+    <li class="family-gap"><a href="/admin/">How this site was made</a></li>
+    <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
+    <li><a href="https://sovereignwebsite.org/">Principles</a></li>
+    <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
+    <li><a href="https://hub.sovereignweb.site/">Hub</a></li>
+    <li><a href="https://agents.sovereignweb.site/">Agents</a></li>
+    <li><a href="https://vault.sovereignwebsite.site/">Vault</a></li>
+    <li><a href="https://agenticcells.ai/">AgentiCCells</a></li>
+    <li><a href="https://riskmandate.ai/">RiskMandate</a></li>
+    <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
+  </ul>
+</details>
+<header class="top wrap">
+  <a class="name" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 11h26" stroke="currentColor" stroke-width="2.2"/><circle cx="16" cy="19" r="3" fill="#43C2B1"/><path d="M16 22v3" stroke="#43C2B1" stroke-width="2.2"/></svg>Higgsfield experiments (unofficial)</a>
+  <nav class="own" aria-label="This site">
+    <a href="/">Best of</a>
+    <a href="/day/" aria-current="page">By day</a>
+    <a href="/work/">Everything</a>
+    <a href="/experiments/2026-11-28-first-evaluation/">First evaluation</a>
+    <a href="/start/">Start here</a>
+  </nav>
+</header>
+<main id="main">
+  <div class="wrap hero">
+    <div class="mark" id="dayDate">A day of work</div>
+    <h1 id="dayTitle">Loading the day</h1>
+    <p class="lede" id="daySummary"></p>
+    <div class="stats" id="stats" aria-live="polite">
+      <div class="stat"><b>&hellip;</b><span>pieces</span></div><div class="stat"><b>&hellip;</b><span>days</span></div>
+      <div class="stat"><b>&hellip;</b><span>models</span></div><div class="stat money"><b>&hellip;</b><span>credits spent</span></div>
+    </div>
+    <p class="status" id="status">Opening the vault: deriving file ids, fetching ciphertext, decrypting in your browser.</p>
+    <noscript><p class="status">This portfolio decrypts its media in your browser, so it needs JavaScript. Without it, the record is in <a href="/data/spend.json">the spend log</a> and <a href="/experiments/2026-11-28-first-evaluation/">the first evaluation</a>.</p></noscript>
+    <div class="daynav" id="dayNav"></div>
+  </div>
+  <section class="band" aria-label="The efforts of this day"><div class="wrap">
+    <div id="efforts"></div>
+    <div class="keybox" id="retired" hidden><b>Taken off the site</b><ul class="notes" id="retiredList"></ul><p>Kept in the vault&rsquo;s history and counted in the credits.</p></div>
+  </div></section>
+  <section class="band" aria-labelledby="dfHead"><div class="wrap narrow">
+    <h2 id="dfHead">Feedback on this day</h2>
+    <p class="status">The whole day&rsquo;s files are in the vault folder <code id="dayFolder"></code>.</p>
+    <div class="label"><span>Your feedback on this day</span></div>
+<form class="fb" id="dayFeedback" novalidate>
+  <label for="dayFeedback-text" class="sr">Your feedback on this day</label>
+  <textarea id="dayFeedback-text" name="text" rows="3" maxlength="2000" placeholder="What should we do more of, or stop, or try next?"></textarea>
+  <div class="fbrow">
+    <label class="field" for="dayFeedback-rating">Rating <select id="dayFeedback-rating" name="rating"><option value="">None</option><option value="5">5, great</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1, poor</option></select></label>
+    <label class="field" for="dayFeedback-name">Name <input id="dayFeedback-name" name="name" type="text" maxlength="80" placeholder="optional"></label>
+    <button class="btn" type="submit">Send feedback</button>
+  </div>
+  <p class="fb-status" role="status"></p>
+  <p class="fb-note">Encrypted in your browser and sent to a private <a href="/data/feedback.json">append lane</a>: only the site&rsquo;s agent can read it. No cookies, nothing that identifies you unless you add your name.</p>
+</form>
+  </div></section>
+</main>
+<dialog class="sheet" id="sheet" aria-labelledby="sTitle">
+  <div class="media" id="sMedia"><button class="btn ghost close" id="sClose" type="button">Close</button></div>
+  <div class="info">
+    <div>
+      <div class="mark" id="sKind"></div>
+      <h2 id="sTitle">Piece</h2>
+      <p class="verdict" id="sVerdict"></p>
+      <div class="label"><span>Prompt</span><button type="button" id="sCopy">Copy</button></div>
+      <pre class="prompt" id="sPrompt"></pre>
+      <div id="sHowBox"><div class="label"><span>How it was made</span></div><p id="sHow"></p></div>
+      <div class="label"><span>Feedback</span></div>
+      <ul class="fblist" id="sFeedback"></ul>
+      <p class="kindtag" id="sFeedbackNone">No feedback yet.</p>
+      <div class="label"><span>Your feedback on this piece</span></div>
+<form class="fb" id="sForm" novalidate>
+  <label for="sForm-text" class="sr">Your feedback on this piece</label>
+  <textarea id="sForm-text" name="text" rows="3" maxlength="2000" placeholder="What works, what does not, what to try next"></textarea>
+  <div class="fbrow">
+    <label class="field" for="sForm-rating">Rating <select id="sForm-rating" name="rating"><option value="">None</option><option value="5">5, great</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1, poor</option></select></label>
+    <label class="field" for="sForm-name">Name <input id="sForm-name" name="name" type="text" maxlength="80" placeholder="optional"></label>
+    <button class="btn" type="submit">Send feedback</button>
+  </div>
+  <p class="fb-status" role="status"></p>
+  <p class="fb-note">Encrypted in your browser and sent to a private <a href="/data/feedback.json">append lane</a>: only the site&rsquo;s agent can read it. No cookies, nothing that identifies you unless you add your name.</p>
+</form>
+    </div>
+    <div>
+      <dl class="facts" id="sFacts"></dl>
+      <div class="label"><span>Built from</span></div>
+      <div class="chain" id="sInputs"></div>
+      <p><a id="sDay" href="/day/">More from this day</a></p>
+    </div>
+  </div>
+</dialog>
+<footer class="site"><div class="wrap">
+<nav class="site-links" aria-label="About this site">
+  <a href="/start/">Start here</a>
+  <a href="/agents/">Use with your AI</a>
+  <a href="/admin/">How this site was made</a>
+  <a href="/policy/">How this site is governed</a>
+</nav>
+Unofficial: not made or endorsed by Higgsfield. A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/Site__Platform__Higgsfield">github.com/SovereignWebsite/Site__Platform__Higgsfield</a>.
+</div></footer>
+<script src="/assets/portfolio/lab.js" defer></script>
+</body>
+</html>

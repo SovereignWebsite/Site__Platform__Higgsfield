@@ -1,0 +1,16 @@
+{
+ "about": "Feedback from this site goes into an append lane on a private sgit vault. The browser encrypts each message to the public key below (RSA-OAEP SHA-256 wrapping AES-256-GCM, the envelope sgit pki decrypt reads), then posts it. The append token is write-only: it can add a message, and cannot list, read or delete anything, not even the message it sent. The site's agent drains the lane, reads the feedback and files it next to the piece in the media vault. Nothing identifies you unless you type your name.",
+ "server": "https://dev.send.sgraph.ai",
+ "write_route": "/api/vault/append/write/48tz0dir",
+ "vault_id": "48tz0dir",
+ "append_token": "9f3de028e42ec35a02055286b4cde9f6239d0b05e49d8d0c18b054f6f93939ed",
+ "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAwzOlx7G60tD1hYVx2zeO\nWZRq7kBrcJAR5fzZmU79ZMuyqEUky0bsy/5MMIA+/rDCjjLA/+NNVFWc7/cvDamN\ncbDq9p8+Uprfa2oZeI5GV/iFSjCfKaOkeWcHYRJpdy5MeAq6t2oZsPS7HKUo/U2C\ngfdhOqBuZgAWlOu18ui1eS5tm8idseIQOGYyP13FzcktyA9MkFvfNjaLd7t4jxWS\n0ysYv2IIrrYUZCWMHj/hwFRrsDYKPOlfkRJz+vW455YvTQ5oeAPmp49s41LmcUTf\nPw+1fci8jSgpq/qR/mFKJBPNqFTEuX3YX5jbM11uttGoBOLEl+trImtl1IcjCE6D\nnuarLggGBtK8bRG8+OfzLSAoQJa+O6L3PWTbSkWNVBCLsns1zsHOpK71C5OYxg6J\n0+Q7UKNmgxnL4u66Th/LpwETlZ0zhM6hKXezjUFuXmfsj5GKGW49aZnbGqRvBsDp\nuyxsBowJV4DkjHem5jwakQ5XKmn20TZMTImR7N2AjWmnpSyDjWm+4i4uIyE7l7Jg\np3Qav3US85mpFuU3c12cGrBJbAZ1l7lmue/dWus1p0HjV1Az9mQ2LYHaBbjqF7Vb\nOJ3zQLqBO2DmrOpqFBCGV50gndCwZLHPIt4a33k+EPGxlv8hpdUZvt09YJuiakQt\ngs9OdQWe9wcu4trwm5Y74g0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+ "fingerprint": "sha256:323fe01db0823565",
+ "label": "higgsfield-feedback",
+ "limits": {
+  "max_chars": 2000,
+  "per_hour": 10
+ },
+ "drained_by": "higgsfield.b@SovereignWebsite.dinis (keys sealed from higgsfield-portfolio.b, 28 Nov 2026)",
+ "written_by": "higgsfield-portfolio.b@SovereignWebsite.dinis"
+}
