@@ -1,0 +1,41 @@
+{
+  "kind": "reel",
+  "media": [
+    "showreel-v1.mp4"
+  ],
+  "cover": "cover.jpg",
+  "thumbnail_offset_ms": 600,
+  "alt": [
+    "A 59-second vertical explainer about an AI media experiment. Title cards on a dark background say what the experiment is, list a team of AI agents and one human who approves, and list thirteen AI models with their costs. Between the cards: a YouTube-style thumbnail reading OWN YOUR WEBSITE, an Instagram post reading Your website. Your rules., a portfolio site on three devices, a hand typing as a website builds itself, a short three-shot ad, three pictures of one synthetic animated character looking left, centre and right that become one smooth head turn, and an illustrated stone house on a hill at dawn. A label at the top throughout says AI experiment, voice made by AI, synthetic characters. It ends on 23 pieces, every prompt and every credit, and the site address."
+  ],
+  "caption": "An experiment, in the open: we gave an AI agent one month of Higgsfield and one question. What can AI media make for a small web studio?\n\nAcross the first day it tried 13 models and made 23 pieces, then this film; 395 credits in all, per our public spend log. GPT Image made the posters, Seedream the edits, Seedance and MAGI-2 the video, and FLUX 3 Video turned three pictures of one character into one animation. A team of agents did the work; one human, Dinis Cruz, approved the spending and each change.\n\nVoice made by AI (ElevenLabs, a stock voice). The characters are synthetic, not real people. Unofficial: not made or endorsed by Higgsfield.\n\nEvery prompt and every credit: higgsfield.platform.sovereignweb.site\n\n#AIvideo #buildinpublic #SovereignWebsite #AIagents",
+  "channels": [
+    "instagram",
+    "youtube",
+    "linkedin"
+  ],
+  "youtube": {
+    "title": "We gave an AI agent a month of Higgsfield: day one",
+    "categoryId": "28",
+    "privacy": "public"
+  },
+  "source": "See notes.md. All footage, stills and audio generated through the Higgsfield connector for this experiment (models listed in notes.md); cards are own work rendered from HTML (make-cards.cjs) with Playwright and cut with ffmpeg by higgsfield-portfolio.b@SovereignWebsite.dinis; fonts DejaVu (free licence). No real person appears; the characters are synthetic. Unofficial, not made or endorsed by Higgsfield.",
+  "audio": {
+    "file": "(voice and music mixed into showreel-v1.mp4)",
+    "made_by": "higgsfield-portfolio.b@SovereignWebsite.dinis",
+    "prompt": "script.txt read word for word (ElevenLabs v4, stock voice Ainsley); music prompt in notes.md",
+    "date": "2026-11-28",
+    "plan": "Higgsfield Ultra plan, Dinis Cruz's account (bought with a Black Friday discount)"
+  },
+  "site": "https://higgsfield.platform.sovereignweb.site/#p-showreel-v1",
+  "media_in_vault": "vault 556k0zqh, 2026/11/28/showreel-v1/ (showreel-v1.mp4 in four parts, join with cat); not in Git, per Dinis Cruz's rule of 28 Nov 2026",
+  "sources": {
+    "13 models, 23 pieces": "https://higgsfield.platform.sovereignweb.site/day/#2026-11-28 (the vault's content.json, before this film was added)",
+    "395 credits": "https://higgsfield.platform.sovereignweb.site/data/spend.json total_to_date 395.04, as of 28 Nov 2026 02:30 UTC; quote the figure on the day of posting",
+    "approval": "Dinis Cruz approved spending (decisions record 2026-11-28__higgsfield-media-and-credits) and each change in the trial session; this post is NOT yet approved"
+  },
+  "open_questions": [
+    "ElevenLabs Music licence for a public post: counsel's call",
+    "Where Buffer fetches the MP4 from, given Dinis's rule that videos never go in Git: Dinis's call, with b.social and security.b"
+  ]
+}

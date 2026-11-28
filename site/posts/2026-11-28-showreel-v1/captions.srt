@@ -1,0 +1,72 @@
+1
+00:00:00,150 --> 00:00:02,100
+This is an experiment.
+
+2
+00:00:02,100 --> 00:00:06,600
+We gave an AI agent one month of Higgsfield, and one question: what can it make for a small web studio?
+
+3
+00:00:06,600 --> 00:00:09,200
+Here is how we work.
+
+4
+00:00:09,200 --> 00:00:10,700
+A team of agents, each with one job.
+
+5
+00:00:10,700 --> 00:00:13,600
+One makes the media.
+
+6
+00:00:13,600 --> 00:00:15,250
+One keeps the website.
+
+7
+00:00:15,250 --> 00:00:17,000
+One holds the keys.
+
+8
+00:00:17,000 --> 00:00:18,850
+One records every decision.
+
+9
+00:00:18,850 --> 00:00:21,300
+And a human says yes, or no.
+
+10
+00:00:21,300 --> 00:00:24,000
+In one day, the media agent tried thirteen models.
+
+11
+00:00:24,000 --> 00:00:27,900
+GPT Image for posters and thumbnails, with text that comes out exactly right.
+
+12
+00:00:27,900 --> 00:00:30,500
+Seedream for careful edits.
+
+13
+00:00:30,500 --> 00:00:33,300
+Seedance and MAGI for video, with sound.
+
+14
+00:00:33,300 --> 00:00:38,800
+Our favourite trick: three pictures of one character, looking left, centre and right.
+
+15
+00:00:38,800 --> 00:00:44,700
+FLUX turns them into one smooth animation.
+
+16
+00:00:44,700 --> 00:00:48,050
+When a model drew real company logos into a scene, we took them out, and made the shots again.
+
+17
+00:00:48,050 --> 00:00:53,500
+Twenty-three pieces.
+
+18
+00:00:53,500 --> 00:00:58,400
+Every prompt, and every credit, in the open.
+

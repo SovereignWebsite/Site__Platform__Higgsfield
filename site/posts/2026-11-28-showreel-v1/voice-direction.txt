@@ -1,0 +1,1 @@
+ElevenLabs v4 through Higgsfield, stock preset voice 'Ainsley' (a library voice, not a clone of anyone). Read word for word, one take, no direction beyond the text. Music: ElevenLabs Music v2.5, 60 s instrumental, at 16% under the voice; mix normalised to -14 LUFS, true peak -1.5 dB.
