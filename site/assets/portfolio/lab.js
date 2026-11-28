@@ -89,7 +89,7 @@
 
   function renderStats() {
     const items = visible(), days = new Set(items.map((i) => i.date)), models = new Set(counted().map(modelName));
-    const spent = counted().reduce((s, i) => s + (i.credits || 0), 0);
+    const spent = counted().reduce((s, i) => s + (i.credits || 0), 0) + (data.retired || []).reduce((s, r) => s + (r.credits || 0), 0);
     const vals = [[items.length, 'pieces made'], [days.size, days.size === 1 ? 'day of work' : 'days of work'], [models.size, 'models tried'], [cr(spent), 'credits spent']];
     const box = $('stats'); box.replaceChildren();
     vals.forEach(([v, l], n) => { const d = el('div', { class: 'stat' + (n === 3 ? ' money' : '') }); d.appendChild(el('b', null, String(v))); d.appendChild(el('span', null, l)); box.appendChild(d); });
