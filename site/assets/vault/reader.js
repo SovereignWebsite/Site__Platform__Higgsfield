@@ -1,8 +1,10 @@
-// Reads this site's media from its public sgit vault, in the browser, with the read key the site publishes in
+// Reads this site's media from its public sgit vaults, in the browser, with the read keys the site publishes in
 // /data/vault.json. The vault server only ever sees ciphertext; this script decrypts with WebCrypto (AES-256-GCM)
-// and shows each file through a blob: URL. A port of the read path of sgit-ai 0.27.0 (Vault__Crypto, the branch
-// index, refs, commits and trees). No third-party code. Written by higgsfield.b, 28 Nov 2026.
-// Markup: <figure data-vault="images/web/x.webp" data-kind="img|video|audio" data-alt="..."> ... </figure>
+// and hands back Blobs. A port of the read path of sgit-ai 0.27.0 (Vault__Crypto, the branch index, refs, commits
+// and trees). No third-party code. Written by higgsfield.b, 28 Nov 2026.
+//   SgitVault.open({server, read_key})  ->  { has(path), blob(path, parts?) }
+// Files over 4 MB are stored as numbered parts (name.part00, name.part01 ...); blob() joins them.
+// Pages may also mark figures: <figure data-vault="images/x.webp" data-kind="img|video|audio" data-alt="...">
 (() => {
   const enc = new TextEncoder(), dec = new TextDecoder();
   const hex = (h) => Uint8Array.from(h.match(/../g), (x) => parseInt(x, 16));
@@ -22,8 +24,7 @@
   }
 
   async function open(cfg) {
-    const k = cfg.read_key.replace(/^sgit_public_read_/, '');
-    const [h, vid] = k.split(':');
+    const [h, vid] = cfg.read_key.replace(/^sgit_public_read_/, '').split(':');
     const raw = hex(h);
     const aes = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
     const mac = await crypto.subtle.importKey('raw', raw, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
@@ -31,7 +32,7 @@
       .map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 12);
     const get = async (path) => {
       const r = await fetch(`${cfg.server}/api/vault/read/${vid}/${encodeURIComponent(path)}`);
-      if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return decrypt(aes, new Uint8Array(await r.arrayBuffer()));
     };
     const json = async (path) => JSON.parse(dec.decode(await get(path)));
@@ -43,41 +44,54 @@
     const commit = await json(`bare/data/${ref.commit_id}`);
     const files = new Map();
     const walk = async (treeId, prefix) => {
-      for (const e of (await json(`bare/data/${treeId}`)).entries) {
+      const entries = (await json(`bare/data/${treeId}`)).entries;
+      await Promise.all(entries.map(async (e) => {
         const name = prefix + await meta(e.name_enc);
-        if (e.tree_id) await walk(e.tree_id, name + '/');
-        else files.set(name, { blob: e.blob_id, type: e.content_type_enc ? await meta(e.content_type_enc) : 'application/octet-stream' });
-      }
+        if (e.tree_id) return walk(e.tree_id, name + '/');
+        files.set(name, { blob: e.blob_id, type: e.content_type_enc ? await meta(e.content_type_enc) : 'application/octet-stream' });
+      }));
     };
     await walk(commit.tree_id, '');
-    return async (path) => {
-      const f = files.get(path);
-      if (!f) throw new Error(`${path} is not in the vault`);
-      return new Blob([await get(`bare/data/${f.blob}`)], { type: f.type });
+    const bytes = (path) => { const f = files.get(path); if (!f) throw new Error(`${path} is not in the vault`); return get(`bare/data/${f.blob}`); };
+    const typeOf = (path) => (files.get(path) || files.get(`${path}.part00`) || {}).type;
+    const MIME = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', gif: 'image/gif', webp: 'image/webp', svg: 'image/svg+xml', mp4: 'video/mp4', mp3: 'audio/mpeg', wav: 'audio/wav' };
+    return {
+      has: (path) => files.has(path),
+      list: () => [...files.keys()],
+      async blob(path, parts) {
+        const list = parts && parts.length ? parts : [path];
+        const chunks = await Promise.all(list.map(bytes));
+        const t = (!parts || !parts.length) && typeOf(path);
+        return new Blob(chunks, { type: (t && t !== 'application/octet-stream') ? t : (MIME[path.split('.').pop().toLowerCase()] || 'application/octet-stream') });
+      },
     };
   }
 
-  async function main() {
+  let cfgP = null;
+  const config = () => (cfgP ||= fetch('/data/vault.json').then((r) => r.json()));
+  const opened = {};
+  // SVG is only ever shown through <img> from a blob: URL, never inline, so a script inside it cannot run.
+  window.SgitVault = {
+    open,
+    named: (name) => (opened[name] ||= config().then((c) => open(name && c.vaults ? c.vaults[name] : c))),
+  };
+
+  async function figures() {
     const figs = [...document.querySelectorAll('[data-vault]')];
     if (!figs.length) return;
     const status = (fig, text) => { const s = fig.querySelector('.vault-status'); if (s) s.textContent = text; };
-    let read;
-    try {
-      const cfg = await (await fetch('/data/vault.json')).json();
-      read = await open(cfg);
-    } catch (e) { figs.forEach((f) => status(f, `Could not open the vault (${e.message}).`)); return; }
     for (const fig of figs) {
       try {
-        const url = URL.createObjectURL(await read(fig.dataset.vault));
+        const v = await window.SgitVault.named(fig.dataset.vaultName || 'media');
+        const url = URL.createObjectURL(await v.blob(fig.dataset.vault));
         const kind = fig.dataset.kind || 'img';
         const el = document.createElement(kind);
         el.src = url;
         if (kind === 'img') { el.alt = fig.dataset.alt || ''; el.loading = 'lazy'; }
         else { el.controls = true; el.preload = 'metadata'; if (fig.dataset.alt) el.setAttribute('aria-label', fig.dataset.alt); }
-        const slot = fig.querySelector('.vault-media');
-        slot.replaceChildren(el);
+        fig.querySelector('.vault-media').replaceChildren(el);
       } catch (e) { status(fig, `Could not load this file (${e.message}).`); }
     }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', main); else main();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', figures); else figures();
 })();

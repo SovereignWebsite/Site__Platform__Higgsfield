@@ -1,0 +1,14 @@
+{
+  "about": "Site overrides for the home page portfolio. The pieces, prompts, costs and media come live from content.json in vault 556k0zqh (read key in data/vault.json); these fields replace or add to it on this site. Edit the vault for the pieces, this file for the site's own wording.",
+  "vault": "portfolio",
+  "content": "content.json",
+  "set": {
+    "eyebrow": "Sovereign Websites · AI media experiments · 28 November 2026",
+    "headline": "What Higgsfield can make for us",
+    "footer": "Images, video and audio on this page are stored encrypted in a public sgit vault and decrypted in your browser with the vault's published read key (data/vault.json). None of it is in this site's Git repository. Credits are Higgsfield credits: per-piece figures come from Higgsfield's own quotes, the total from the account balance. Made with AI on Higgsfield; unofficial, not made or endorsed by Higgsfield."
+  },
+  "append_verdict": {
+    "hero-clip": " It still shows the real platform logos of the original hero.",
+    "promo": " Its third shot still shows the real platform logos of the original hero."
+  }
+}

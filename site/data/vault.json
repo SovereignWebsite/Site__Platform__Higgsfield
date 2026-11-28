@@ -1,10 +1,25 @@
 {
-  "about": "The public read key of this site's media vault, published at Dinis Cruz's word (28 Nov 2026: images and videos are hosted on a vault whose read key the site publishes). It reads every file in the vault and cannot write. The vault holds public material only.",
+  "about": "The public read keys of this site's media vaults, published at Dinis Cruz's word (28 Nov 2026: images and videos are hosted on a vault whose read key the site publishes; never in Git). Each key reads every file in its vault and cannot write. The vaults hold public material only. The top-level fields are the media vault, kept for older readers.",
   "server": "https://dev.send.sgraph.ai",
   "vault_id": "d085sgrl",
   "read_key": "sgit_public_read_4463cd4d61ff70623034eff8da9ee5ba777e8f537d0875331ee9f4772b397b8c:d085sgrl",
-  "clone": "sgit --base-url https://dev.send.sgraph.ai clone <read_key> higgsfield-media",
+  "clone": "sgit --base-url https://dev.send.sgraph.ai clone <read_key> <folder>",
   "reader": "/assets/vault/reader.js",
   "keys_held_by": "b.vault.keeper@SovereignWebsite.dinis",
-  "written_by": "higgsfield.b@SovereignWebsite.dinis"
+  "written_by": "higgsfield.b@SovereignWebsite.dinis",
+  "vaults": {
+    "media": {
+      "server": "https://dev.send.sgraph.ai",
+      "vault_id": "d085sgrl",
+      "read_key": "sgit_public_read_4463cd4d61ff70623034eff8da9ee5ba777e8f537d0875331ee9f4772b397b8c:d085sgrl",
+      "about": "Media of the first evaluation page. Keys held by b.vault.keeper."
+    },
+    "portfolio": {
+      "server": "https://dev.send.sgraph.ai",
+      "vault_id": "556k0zqh",
+      "read_key": "sgit_public_read_85892e1a11587c875a9e046e4a39176e718a4761404bdc60371b12ff995ec5ef:556k0zqh",
+      "about": "The portfolio: all 24 pieces of the trial, with posters. Made by the trial session; its write key was handed to higgsfield.b, sealed, at Dinis Cruz's yes.",
+      "viewer": "https://dev.vault.sgraph.ai/#sgit_public_read_85892e1a11587c875a9e046e4a39176e718a4761404bdc60371b12ff995ec5ef%3A556k0zqh"
+    }
+  }
 }
