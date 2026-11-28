@@ -37,5 +37,14 @@
   "open_questions": [
     "ElevenLabs Music licence for a public post: counsel's call",
     "Where Buffer fetches the MP4 from, given Dinis's rule that videos never go in Git: Dinis's call, with b.social and security.b"
+  ],
+  "status": "blocked on licence",
+  "blocked": {
+    "why": "There is no counsel agent on account B, so the ElevenLabs Music licence for a public post is unconfirmed; b.maestro has put the question to Dinis Cruz (relayed by b.social, 02:36 UTC 28 Nov 2026). Nothing with ElevenLabs Music goes into a public post until he decides.",
+    "voice_only_alternative": "showreel-v1-voice-only.mp4 (four parts) in the same vault folder: the same cut with the voice only and no music, labels and stripped metadata as the main file. It still carries the ElevenLabs voice, so the voice terms are a question for counsel too."
+  },
+  "media_alternatives": [
+    "showreel-v1.mp4 (voice and ElevenLabs Music)",
+    "showreel-v1-voice-only.mp4 (voice only)"
   ]
 }

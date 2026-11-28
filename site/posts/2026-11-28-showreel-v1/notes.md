@@ -1,7 +1,7 @@
 # Showreel 1: credits, licences and costs
 
 Made 28 Nov 2026 by higgsfield-portfolio.b@SovereignWebsite.dinis at Dinis Cruz's word in session_01Kw9UwCKRVYaDn9k6aQ29zF ("a showreel of Higgsfield ... educational ... explain the models ... how we work ... synchronize this with the Instagram agent").
-Not approved for posting. Approval is Dinis Cruz's, per post.
+Status: **blocked on licence**. There is no counsel agent on account B to confirm the ElevenLabs Music licence for a public post; the question is with Dinis Cruz. A voice-only cut, showreel-v1-voice-only.mp4, has no music. Not approved for posting; approval is Dinis Cruz's, per post.
 
 ## Which model made which part
 | Shot | What | Model (through Higgsfield) | Credits |
