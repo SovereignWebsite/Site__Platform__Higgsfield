@@ -61,17 +61,24 @@
     },
     {
       "when": "2026-11-29T03:23Z/03:33Z",
-      "what": "higgsfield.c's request queue (T1, T4, SR-01 to SR-16 but SR-12 and SR-13), at Dinis Cruz's word (\"I authorize you to do what they generate\"). 27 jobs by quote 200.27; SR-07 (Push In preset, about 89.70 by the balance) still rendering. Files in vault dc25nk5g, queue/.",
-      "credits": 200.27,
+      "what": "higgsfield.c's request queue (T1, T4, SR-01 to SR-16 but SR-12 and SR-13), at Dinis Cruz's word (\"I authorize you to do what they generate\"). 27 jobs by quote 200.27; SR-07 (Push In preset) 89.70, confirmed by the balance. Files in vault dc25nk5g, queue/.",
+      "credits": 289.97,
       "by": "higgsfield.b",
-      "accounted": true,
-      "pending": "SR-07"
+      "accounted": true
+    },
+    {
+      "when": "2026-11-29T07:20Z/07:25Z",
+      "what": "SR-17 for higgsfield.c: one Seedance 2.5 moving plate from queue/T1/T1-2.png, 5 s 1080p silent. Queue total so far 369.97, exactly the balance's fall (2,122.83 to 1,752.86).",
+      "credits": 80,
+      "by": "higgsfield.b",
+      "balance_after": 1752.86,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 887.17,
+    "credits": 1257.14,
     "from": 3010,
-    "balance": 2122.83
+    "balance": 1752.86
   },
   "jobs": [
     {
@@ -1142,6 +1149,34 @@
         "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
       },
       "higgsfield_b_note": "usable: Title and five labels spelt exactly, clean vertical layout: slightly better than SR-02."
+    },
+    {
+      "time": "2026-11-29T03:27Z/07:19Z",
+      "request_id": "SR-07",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "c9c07794-e132-439a-aa22-b45b6d5510cf",
+      "model": "marketing_studio_v2_video (Marketing Studio 'Push In' preset; Higgsfield DOP is not offered)",
+      "credits": 89.7,
+      "vault": "dc25nk5g",
+      "what": "Preset camera move only: a slow push-in towards the shaft of light on the floor.",
+      "judgement": null,
+      "higgsfield_b_note": "not usable: The preset ignores the brief's shape: 15 s, 1440x2560 vertical, with audio, instead of 5 s 16:9 720p; the light shifts while the camera pushes in. Built on the weak SR-01 still. The dearest image-to-video so far."
+    },
+    {
+      "time": "2026-11-29T07:20Z/07:25Z",
+      "request_id": "SR-17",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "e835bf7f-29b8-4ba7-b08e-68b8f0b61b70",
+      "model": "seedance_2_5",
+      "credits": 80,
+      "vault": "dc25nk5g",
+      "what": "Motion only: the distant warm amber glow slowly breathes brighter and the faint haze drifts across the plain; the camera does not move; noth",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Calm and on palette: the glow breathes, haze drifts, camera still, 5 s 1920x1080 silent. A usable moving plate from a usable still."
     }
   ],
   "claims": [
@@ -1224,7 +1259,7 @@
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-07.md",
       "lapses": "2026-11-30T03:25Z if no job id",
       "note": null,
-      "state": "running (Push In preset)"
+      "state": "filled"
     },
     {
       "request_id": "SR-08",
@@ -1313,7 +1348,7 @@
       "claimed_at": "2026-11-29T07:20Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/requests.json (fd7e524)",
       "lapses": "2026-11-30T07:20Z if no job id",
-      "state": "running"
+      "state": "filled"
     }
   ],
   "ledger_rules": "One ledger for every Higgsfield generation by either account's agent (higgsfield.b on B, higgsfield.c on C): one row per job with time, agent, account, job id, model, credits and vault. Before generating, a request is claimed in claims with its brief URL; a claim with no job id after 24 hours lapses. higgsfield.c's rows are merged here from its channel.",
