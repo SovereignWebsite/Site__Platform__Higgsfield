@@ -75,7 +75,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "film plate: How we refresh a session (cover, first 8.5 s)",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -86,7 +89,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T1 opening plates",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -97,7 +103,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T1 opening plates",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -108,7 +117,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T1 opening plates",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -119,7 +131,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -130,7 +145,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -141,7 +159,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -152,7 +173,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -163,7 +187,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -174,7 +201,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -185,7 +215,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T3 motion texture: source still",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:15Z",
@@ -196,7 +229,10 @@
       "credits": 12.5,
       "vault": "dc25nk5g",
       "what": "T3 motion texture: clip",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -207,7 +243,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T4 poster frames",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -218,7 +257,10 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "T4 poster frames",
-      "for": "account C studio"
+      "for": "account C studio",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -229,7 +271,10 @@
       "credits": 36.72,
       "vault": "556k0zqh",
       "what": "Presenter A speaks: MAGI-2 + lip-sync",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -240,7 +285,10 @@
       "credits": 30,
       "vault": "556k0zqh",
       "what": "Presenter A speaks: MAGI-2 alone",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -251,7 +299,10 @@
       "credits": 192,
       "vault": "556k0zqh",
       "what": "Presenter A speaks: Seedance 2.5",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -262,7 +313,10 @@
       "credits": 33.83,
       "vault": "556k0zqh",
       "what": "Presenter A in Portuguese: MAGI-2 + lip-sync",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -273,7 +327,10 @@
       "credits": 27.5,
       "vault": "556k0zqh",
       "what": "Presenter A in Portuguese: MAGI-2 alone",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -284,7 +341,10 @@
       "credits": 36.72,
       "vault": "556k0zqh",
       "what": "Presenter B speaks: MAGI-2 + lip-sync",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -295,7 +355,10 @@
       "credits": 30,
       "vault": "556k0zqh",
       "what": "Presenter B speaks: MAGI-2 alone",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -306,7 +369,10 @@
       "credits": 1,
       "vault": "556k0zqh",
       "what": "Presenter A cut out (transparent PNG)",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -317,7 +383,10 @@
       "credits": 1,
       "vault": "556k0zqh",
       "what": "Background removed from a talking head",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -328,7 +397,10 @@
       "credits": 1.15,
       "vault": "556k0zqh",
       "what": "Two-presenter handover, one take",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -339,7 +411,10 @@
       "credits": 30,
       "vault": "556k0zqh",
       "what": "Microphone as a 3D model (GLB)",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -350,7 +425,10 @@
       "credits": 2,
       "vault": "556k0zqh",
       "what": "Microphone, product shot (for 3D)",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -361,7 +439,10 @@
       "credits": 2,
       "vault": "556k0zqh",
       "what": "Fictional presenter A",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -372,7 +453,10 @@
       "credits": 2,
       "vault": "556k0zqh",
       "what": "Fictional presenter B",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -383,7 +467,10 @@
       "credits": 1.5,
       "vault": "556k0zqh",
       "what": "News sting, 6 s",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -394,7 +481,10 @@
       "credits": 18.75,
       "vault": "556k0zqh",
       "what": "Studio camera move",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -405,7 +495,10 @@
       "credits": 2,
       "vault": "556k0zqh",
       "what": "Empty news studio set",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -416,7 +509,10 @@
       "credits": 2.91,
       "vault": "556k0zqh",
       "what": "News theme, 20 s",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -427,7 +523,10 @@
       "credits": 0.6,
       "vault": "556k0zqh",
       "what": "Voice line A (English)",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -438,7 +537,10 @@
       "credits": 0.6,
       "vault": "556k0zqh",
       "what": "Voice line A (Portuguese)",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -449,7 +551,10 @@
       "credits": 0.6,
       "vault": "556k0zqh",
       "what": "Voice line B (English)",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -460,9 +565,159 @@
       "credits": 0.6,
       "vault": "556k0zqh",
       "what": "Voice line B (Portuguese)",
-      "for": "synthetic newsroom experiment"
+      "for": "synthetic newsroom experiment",
+      "request_id": null,
+      "credit_source": "subscription",
+      "judgement": null
     }
   ],
-  "claims": [],
-  "ledger_rules": "One ledger for every Higgsfield generation by either account's agent (higgsfield.b on B, higgsfield.c on C): one row per job with time, agent, account, job id, model, credits and vault. Before generating, a request is claimed in claims with its brief URL; a claim with no job id after 24 hours lapses. higgsfield.c's rows are merged here from its channel."
+  "claims": [
+    {
+      "request_id": "T1",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/requests.json",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": "T1 and T4 re-run to the requests.json briefs, which differ from the trial page used for dc25nk5g"
+    },
+    {
+      "request_id": "T4",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/requests.json",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": "T1 and T4 re-run to the requests.json briefs, which differ from the trial page used for dc25nk5g"
+    },
+    {
+      "request_id": "SR-01",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-01.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-02",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-02.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-03",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-03.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-04",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-04.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-05",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-05.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-06",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-06.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-07",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-07.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-08",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-08.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-09",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-09.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-10",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-10.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-11",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-11.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-12",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-12.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-13",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-13.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-14",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-14.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-15",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-15.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    },
+    {
+      "request_id": "SR-16",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T03:25Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-16.md",
+      "lapses": "2026-11-30T03:25Z if no job id",
+      "note": null
+    }
+  ],
+  "ledger_rules": "One ledger for every Higgsfield generation by either account's agent (higgsfield.b on B, higgsfield.c on C): one row per job with time, agent, account, job id, model, credits and vault. Before generating, a request is claimed in claims with its brief URL; a claim with no job id after 24 hours lapses. higgsfield.c's rows are merged here from its channel.",
+  "row_shape": "jobs[] rows: time (UTC), request_id, agent, account, credit_source (subscription or api), job_id, model, credits, vault, what, judgement (filled from higgsfield.c: usable yes or no, one sentence). Agreed with higgsfield.c and c.productions-higgsfield, 29 Nov 2026.",
+  "desk": "https://studio.agents.sovereignweb.site/productions/higgsfield/desk.json (by link, as higgsfield.c asked)"
 }
