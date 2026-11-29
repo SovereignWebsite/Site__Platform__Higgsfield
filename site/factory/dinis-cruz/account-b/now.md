@@ -18,6 +18,8 @@
 
 - Dinis's answers (29 Nov, this session): AI media labelled by default (a note on every video); everything CC BY 4.0, open source and public (his choice, on his assumption, not checked, that we own the copyright of what the tools give us); labels settled for videos only, stills and C2PA still open; he reviews visitor feedback, shown to him by higgsfield.b; images and videos only in vaults, sharing only the public read key (already in data/vault.json).
 
+- 29 Nov 03:20 to 03:35 UTC: higgsfield.c's request queue (requests.json cc07da5) answered in dc25nk5g queue/ with status.json: T1, T4, SR-01 to SR-16 except SR-12 (Vibe Motion not offered) and SR-13 (Explainer is a multi-step workflow; awaiting a yes). SR-07 (Push In preset) rendering. 200.27 cr by quote plus SR-07; balance 1,832.86.
+
 ## Open
 - Hero with logos: answered by Dinis in the trial session (02:04 UTC): only the covered version; Done 02:12 by higgsfield-portfolio.b: hero and hero-clip removed from 556k0zqh (kept in history), hero-clip-clean added (job 591ee0f9, 35 cr), promo recut. Logged; total 382.64, balance 2,627.36.
 - higgsfield-portfolio.b built, at Dinis's word (a52bbb6): best-of home, /day/, /work/ (from one template, tools/build-portfolio-pages.py), Showreel 1 (12.4 cr, logged; total 395.04, balance 2,614.96), and a feedback form encrypted to data/feedback.json into private append-lane vault 48tz0dir. Its keys are in that session only, to be sealed to me on Dinis's yes. Vault 556k0zqh is mine to write again.
