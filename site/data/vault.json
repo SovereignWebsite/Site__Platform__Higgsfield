@@ -20,6 +20,12 @@
       "read_key": "sgit_public_read_85892e1a11587c875a9e046e4a39176e718a4761404bdc60371b12ff995ec5ef:556k0zqh",
       "about": "The portfolio: all 24 pieces of the trial, with posters. Made by the trial session; its write key was handed to higgsfield.b, sealed, at Dinis Cruz's yes.",
       "viewer": "https://dev.vault.sgraph.ai/#sgit_public_read_85892e1a11587c875a9e046e4a39176e718a4761404bdc60371b12ff995ec5ef%3A556k0zqh"
+    },
+    "studio": {
+      "server": "https://dev.send.sgraph.ai",
+      "vault_id": "dc25nk5g",
+      "read_key": "sgit_public_read_889b4bc9fcb715d73b36231a3533e847d65bbaba63622587cc68356d9efe33d0:dc25nk5g",
+      "about": "For account C's studio: the cover plate for How we refresh a session and renewal-trial tests T1 to T4, with a per-job ledger and the untouched originals (C2PA). Made by higgsfield.b at Dinis Cruz's word in its session, 29 Nov 2026. Public material only; write key held by higgsfield.b."
     }
   }
 }

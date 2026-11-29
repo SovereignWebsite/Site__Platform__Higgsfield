@@ -14,6 +14,8 @@
 
 - 29 Nov 02:10 UTC, Dinis in this session: "go to town ... I authorize you to do what they generate ... Don't worry about the cost ... a whole bunch of examples ... synthetic voice, synthetic people ... newsroom style". Done: plate and trial T1 to T4 for account C (38.5 cr, vault dc25nk5g, keys in ~/.sw-secret/studio-vault-*); synthetic newsroom (453.63 cr), 37 pieces on 2026/11/29 in 556k0zqh, live on /day/#2026-11-29. Balance 2,122.83. Asked maestro.b for the studio briefing (WebGL formats).
 
+- dc25nk5g: originals with C2PA added (originals/), read link published in data/vault.json (vaults.studio), sent to b.vault.keeper for the register. Sync with higgsfield.c through files (maestro.b's proposal, 02:21): one ledger here in data/spend.json, desk.json mirrored, claims before generating.
+
 ## Open
 - Hero with logos: answered by Dinis in the trial session (02:04 UTC): only the covered version; Done 02:12 by higgsfield-portfolio.b: hero and hero-clip removed from 556k0zqh (kept in history), hero-clip-clean added (job 591ee0f9, 35 cr), promo recut. Logged; total 382.64, balance 2,627.36.
 - higgsfield-portfolio.b built, at Dinis's word (a52bbb6): best-of home, /day/, /work/ (from one template, tools/build-portfolio-pages.py), Showreel 1 (12.4 cr, logged; total 395.04, balance 2,614.96), and a feedback form encrypted to data/feedback.json into private append-lane vault 48tz0dir. Its keys are in that session only, to be sealed to me on Dinis's yes. Vault 556k0zqh is mine to write again.
