@@ -84,7 +84,7 @@
       "vault": "dc25nk5g",
       "what": "film plate: How we refresh a session (cover, first 8.5 s)",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "plate",
       "credit_source": "subscription",
       "judgement": null
     },
@@ -98,9 +98,13 @@
       "vault": "dc25nk5g",
       "what": "T1 opening plates",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T1",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "3 of 3 usable as opening plates; T1-2 (calm centre, low amber horizon) is the best fit for a title. Next: composite under the opening title in a lab scene and score against the plain opening. Made twice: a first pass, then again to the queue's brief; both counted."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -112,9 +116,13 @@
       "vault": "dc25nk5g",
       "what": "T1 opening plates",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T1",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "3 of 3 usable as opening plates; T1-2 (calm centre, low amber horizon) is the best fit for a title. Next: composite under the opening title in a lab scene and score against the plain opening. Made twice: a first pass, then again to the queue's brief; both counted."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -126,9 +134,13 @@
       "vault": "dc25nk5g",
       "what": "T1 opening plates",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T1",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "3 of 3 usable as opening plates; T1-2 (calm centre, low amber horizon) is the best fit for a title. Next: composite under the opening title in a lab scene and score against the plain opening. Made twice: a first pass, then again to the queue's brief; both counted."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -140,9 +152,13 @@
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T2",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "5 of 6 usable as storyboard references; the waterfall (frame 3) and the process setting hard (frame 5) are strong enough to brief a scene; the crates for 'twice a year' (frame 4) do not read."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -154,9 +170,13 @@
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T2",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "5 of 6 usable as storyboard references; the waterfall (frame 3) and the process setting hard (frame 5) are strong enough to brief a scene; the crates for 'twice a year' (frame 4) do not read."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -168,9 +188,13 @@
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T2",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "5 of 6 usable as storyboard references; the waterfall (frame 3) and the process setting hard (frame 5) are strong enough to brief a scene; the crates for 'twice a year' (frame 4) do not read."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -182,9 +206,13 @@
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T2",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "5 of 6 usable as storyboard references; the waterfall (frame 3) and the process setting hard (frame 5) are strong enough to brief a scene; the crates for 'twice a year' (frame 4) do not read."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -196,9 +224,13 @@
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T2",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "5 of 6 usable as storyboard references; the waterfall (frame 3) and the process setting hard (frame 5) are strong enough to brief a scene; the crates for 'twice a year' (frame 4) do not read."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -210,9 +242,13 @@
       "vault": "dc25nk5g",
       "what": "T2 storyboard key frames (The story of Agile)",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T2",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "5 of 6 usable as storyboard references; the waterfall (frame 3) and the process setting hard (frame 5) are strong enough to brief a scene; the crates for 'twice a year' (frame 4) do not read."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -224,9 +260,13 @@
       "vault": "dc25nk5g",
       "what": "T3 motion texture: source still",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T3",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "Mist source, 4.5 s loop and 48-frame sprite sheet with its json are on palette and fit render(t). Not yet compared with a coded mist shader."
+      }
     },
     {
       "time": "2026-11-29T02:15Z",
@@ -238,9 +278,13 @@
       "vault": "dc25nk5g",
       "what": "T3 motion texture: clip",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T3",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "Mist source, 4.5 s loop and 48-frame sprite sheet with its json are on palette and fit render(t). Not yet compared with a coded mist shader."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -252,9 +296,13 @@
       "vault": "dc25nk5g",
       "what": "T4 poster frames",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T4",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "2 of 2 usable: the Agile poster is the brief exactly (one warm page in a teal city); the galaxy poster reads well. Made twice: a first pass, then again to the queue's brief; both counted."
+      }
     },
     {
       "time": "2026-11-29T02:13Z",
@@ -266,9 +314,13 @@
       "vault": "dc25nk5g",
       "what": "T4 poster frames",
       "for": "account C studio",
-      "request_id": null,
+      "request_id": "T4",
       "credit_source": "subscription",
-      "judgement": null
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "2 of 2 usable: the Agile poster is the brief exactly (one warm page in a teal city); the galaxy poster reads well. Made twice: a first pass, then again to the queue's brief; both counted."
+      }
     },
     {
       "time": "2026-11-29T02:14Z/02:26Z",
@@ -589,7 +641,12 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "vast dark space, one slow warm amber light, heavy and slow; centre third dark",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "3 of 3 usable as opening plates; T1-2 (calm centre, low amber horizon) is the best fit for a title. Next: composite under the opening title in a lab scene and score against the plain opening. Made twice: a first pass, then again to the queue's brief; both counted.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Calm, dark centre third, one warm light: fits the brief."
     },
     {
@@ -603,7 +660,12 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "variation: distant amber glow on a dark plain",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "3 of 3 usable as opening plates; T1-2 (calm centre, low amber horizon) is the best fit for a title. Next: composite under the opening title in a lab scene and score against the plain opening. Made twice: a first pass, then again to the queue's brief; both counted.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Fits; the most minimal of the three."
     },
     {
@@ -617,7 +679,12 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "variation: column of amber light onto heavy stone",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "3 of 3 usable as opening plates; T1-2 (calm centre, low amber horizon) is the best fit for a title. Next: composite under the opening title in a lab scene and score against the plain opening. Made twice: a first pass, then again to the queue's brief; both counted.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Fits; strongest sense of weight."
     },
     {
@@ -631,7 +698,12 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "(a) small warm page of light in a vast teal city of identical towers",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "2 of 2 usable: the Agile poster is the brief exactly (one warm page in a teal city); the galaxy poster reads well. Made twice: a first pass, then again to the queue's brief; both counted.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Exactly the picture asked for; crop 6 px for 1200x630."
     },
     {
@@ -645,7 +717,12 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "(b) six warm suns with planets of light on navy",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "2 of 2 usable: the Agile poster is the brief exactly (one warm page in a teal city); the galaxy poster reads well. Made twice: a first pass, then again to the queue's brief; both counted.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Six suns, linked; fits."
     },
     {
@@ -659,7 +736,12 @@
       "credits": 0.12,
       "vault": "dc25nk5g",
       "what": "vast dark hall from low down, one amber shaft across an empty floor",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "Neither run is a usable film plate: run 1 is an off-palette pink streak, run 2 a dark smear with a stray teal block. Cheap (0.36 credits for three).",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "not usable: The single reference took over: it redrew the reference cascade, no hall."
     },
     {
@@ -673,7 +755,12 @@
       "credits": 0.12,
       "vault": "dc25nk5g",
       "what": "same prompt at 21:9",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "Neither run is a usable film plate: run 1 is an off-palette pink streak, run 2 a dark smear with a stray teal block. Cheap (0.36 credits for three).",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "not usable: Same failure at 21:9."
     },
     {
@@ -687,7 +774,12 @@
       "credits": 0.12,
       "vault": "dc25nk5g",
       "what": "same prompt",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "Neither run is a usable film plate: run 1 is an off-palette pink streak, run 2 a dark smear with a stray teal block. Cheap (0.36 credits for three).",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "not usable: Weak: very dark, a shaft and a small teal block, no hall. Used as the base for SR-05, SR-07 and SR-14 because it is the only on-brief composition."
     },
     {
@@ -701,7 +793,12 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "infographic \"How a film is made here\", five exact labels",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "Title and five labels spelt exactly; title glow slightly soft. Note Higgsfield ran Nano Banana 2, not Pro. Internal.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: All five labels and the title spelt exactly; the title breaks over two lines. Note the model substitution."
     },
     {
@@ -715,7 +812,12 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "poster with the title exactly \"The story of Agile\"",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "'The story of Agile' set cleanly over the teal city: a usable poster with a title. Internal.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Title spelt exactly, clean serif, top left."
     },
     {
@@ -729,7 +831,12 @@
       "credits": 10,
       "vault": "dc25nk5g",
       "what": "six line icons in a row",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "Six clean vector icons in our palette, delivered as SVG as well: directly usable in code-drawn scenes. Best value of the batch.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Six consistent icons in the palette, as SVG; crop to a strip. Dear for icons: 10 credits."
     },
     {
@@ -743,7 +850,12 @@
       "credits": 80,
       "vault": "dc25nk5g",
       "what": "the shaft slowly widens, haze drifts left, camera still",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "Moving plate built on the weak SR-01 still, with the stray teal block; 80 credits, the most expensive result and not usable.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Does exactly the motion asked, camera still; as good as its weak source still."
     },
     {
@@ -757,7 +869,12 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "source still: mist with grain over near-black navy, faint amber",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "The loop is not seamless in look: a blue and white smoke burst mid-clip, off palette. Veo limited it to 8 s, 720p with pinned frames.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Clean source."
     },
     {
@@ -771,7 +888,12 @@
       "credits": 12,
       "vault": "dc25nk5g",
       "what": "the mist drifts and returns to where it began",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "The loop is not seamless in look: a blue and white smoke burst mid-clip, off palette. Veo limited it to 8 s, 720p with pinned frames.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: The pinned-loop method works: first and last frames differ by 1.04 of 255 on average. But 8 s and 720p, not 4 s and 1080p."
     },
     {
@@ -785,7 +907,12 @@
       "credits": 9,
       "vault": "dc25nk5g",
       "what": "one sweep of amber light left to right",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "A band that fades in place; the 9:16 request was ignored. Code does this in minutes.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "not usable: A horizontal band that fades out in place, not a sweep across the frame."
     },
     {
@@ -799,7 +926,12 @@
       "credits": 9,
       "vault": "dc25nk5g",
       "what": "same",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "A band that fades in place; the 9:16 request was ignored. Code does this in minutes.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "not usable: Came back 1280x720 (16:9): the 9:16 request was ignored."
     },
     {
@@ -813,7 +945,12 @@
       "credits": 0.12,
       "vault": "dc25nk5g",
       "what": "fictional newsroom presenter, plain navy backdrop",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "internal",
+        "why": "Works as a test of the chain (still, AI voice, lip sync), word for word, with 'Made by AI, not a real person' in every frame. The still baked gibberish text and a fake name badge despite the prompt. Internal only; not for any public use.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "not usable: Soul 2.0 baked gibberish text and a fake name badge into the frame, against the prompt. INTERNAL ONLY."
     },
     {
@@ -827,7 +964,12 @@
       "credits": 0.3,
       "vault": "dc25nk5g",
       "what": "\"Good evening. This presenter is not a real person. It was made by AI, as a test.\"",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "internal",
+        "why": "Works as a test of the chain (still, AI voice, lip sync), word for word, with 'Made by AI, not a real person' in every frame. The still baked gibberish text and a fake name badge despite the prompt. Internal only; not for any public use.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Clear; transcribes word for word."
     },
     {
@@ -841,7 +983,12 @@
       "credits": 20,
       "vault": "dc25nk5g",
       "what": "presenter speaks the line",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "internal",
+        "why": "Works as a test of the chain (still, AI voice, lip sync), word for word, with 'Made by AI, not a real person' in every frame. The still baked gibberish text and a fake name badge despite the prompt. Internal only; not for any public use.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "not usable: Intermediate: MAGI-2 alone re-voices lines (see 29 Nov newsroom tests), so it was lip-synced next. Not kept."
     },
     {
@@ -855,7 +1002,12 @@
       "credits": 24.24,
       "vault": "dc25nk5g",
       "what": "(lip-sync)",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "internal",
+        "why": "Works as a test of the chain (still, AI voice, lip sync), word for word, with 'Made by AI, not a real person' in every frame. The still baked gibberish text and a fake name badge despite the prompt. Internal only; not for any public use.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Word for word (\"Good evening. This presenter is not a real person. It was made by AI as a test.\"). Viewing copy has \"Made by AI, not a real person\" in every frame. INTERNAL ONLY; the gibberish on the still remains."
     },
     {
@@ -869,7 +1021,12 @@
       "credits": 1.25,
       "vault": "dc25nk5g",
       "what": "source still: glowing paper lantern with two short legs, side view",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "A 16-frame sprite sheet with json, made with GPT Image (AutoSprite not offered); cartoon style off our look, but the method works for code scenes.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Clean character on a flat background."
     },
     {
@@ -883,7 +1040,12 @@
       "credits": 1,
       "vault": "dc25nk5g",
       "what": "idle: the lantern sways and its light breathes",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "A 16-frame sprite sheet with json, made with GPT Image (AutoSprite not offered); cartoon style off our look, but the method works for code scenes.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: 16 consistent frames; background keyed to alpha locally (0 credits), tiled 16x1 with a json (frame = floor(t*10) mod 16)."
     },
     {
@@ -897,7 +1059,12 @@
       "credits": 9,
       "vault": "dc25nk5g",
       "what": "(from the lantern still)",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "A valid glTF 2.0 model (one textured mesh, about 57,000 vertices, 2.5 MB): loadable in three.js. Not yet viewed in a scene.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: 19,136 triangles, PBR (base colour, metallic-roughness), 2.6 MB; loads and renders in three.js 0.160 GLTFLoader. The best 3D result so far."
     },
     {
@@ -911,7 +1078,12 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "(no prompt)",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "Upscale and new angle are technically fine but start from the weak SR-01 still, so nothing usable.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: 4096x2304 master; faithful, cannot add detail the source lacks."
     },
     {
@@ -925,7 +1097,12 @@
       "credits": 2.5,
       "vault": "dc25nk5g",
       "what": "the same hall seen from higher up, looking down at the light",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "Upscale and new angle are technically fine but start from the weak SR-01 still, so nothing usable.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "not usable: Barely a new view: the shaft rotates a little; no sense of a higher camera."
     },
     {
@@ -939,7 +1116,12 @@
       "credits": 1.5,
       "vault": "dc25nk5g",
       "what": "a slow river of amber lights through a dark teal valley, in the references' style",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "Our look learnt from our frames: a winding amber path through teal low-poly mountains, on palette. Strong.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Keeps the low-poly, geometric look and palette of our code frames convincingly: usable for storyboards in our style."
     },
     {
@@ -953,7 +1135,12 @@
       "credits": 2,
       "vault": "dc25nk5g",
       "what": "the SR-02 infographic prompt",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "GPT Image: title and five labels exact, crisper and better laid out than SR-02. GPT Image wins the infographic comparison. Internal.",
+        "source": "Site__Agent__Studio site/productions/higgsfield/ledger.json (e90ef09 and later)"
+      },
       "higgsfield_b_note": "usable: Title and five labels spelt exactly, clean vertical layout: slightly better than SR-02."
     }
   ],
@@ -1091,7 +1278,7 @@
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-13.md",
       "lapses": "2026-11-30T03:25Z if no job id",
       "note": null,
-      "state": "not run: Explainer is only a multi-step faceless-video workflow; awaiting a yes to run it that way"
+      "state": "running: faceless-video Explainer workflow (requests.json fd7e524)"
     },
     {
       "request_id": "SR-14",
@@ -1119,9 +1306,18 @@
       "lapses": "2026-11-30T03:25Z if no job id",
       "note": null,
       "state": "filled"
+    },
+    {
+      "request_id": "SR-17",
+      "claimed_by": "higgsfield.b",
+      "claimed_at": "2026-11-29T07:20Z",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/requests.json (fd7e524)",
+      "lapses": "2026-11-30T07:20Z if no job id",
+      "state": "running"
     }
   ],
   "ledger_rules": "One ledger for every Higgsfield generation by either account's agent (higgsfield.b on B, higgsfield.c on C): one row per job with time, agent, account, job id, model, credits and vault. Before generating, a request is claimed in claims with its brief URL; a claim with no job id after 24 hours lapses. higgsfield.c's rows are merged here from its channel.",
   "row_shape": "jobs[] rows: time (UTC), request_id, agent, account, credit_source (subscription or api), job_id, model, credits, vault, what, judgement (filled from higgsfield.c: usable yes or no, one sentence). Agreed with higgsfield.c and c.productions-higgsfield, 29 Nov 2026.",
-  "desk": "https://studio.agents.sovereignweb.site/productions/higgsfield/desk.json (by link, as higgsfield.c asked)"
+  "desk": "https://studio.agents.sovereignweb.site/productions/higgsfield/desk.json (by link, as higgsfield.c asked)",
+  "sync": "Agreed on both sides, 29 Nov 2026: one ledger (here), desk by link, register first, claims before generating with a 24 h lapse."
 }
