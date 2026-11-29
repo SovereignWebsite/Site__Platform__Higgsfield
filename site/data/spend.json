@@ -1,5 +1,5 @@
 {
-  "about": "Every Higgsfield credit spent for this site's experiments. Kept by higgsfield.b@SovereignWebsite.dinis. The connector's transactions tool fails, so this is logged by hand.",
+  "about": "Every Higgsfield credit spent for this site's experiments. Kept by higgsfield.b@SovereignWebsite.dinis, for both accounts. The connector's transactions tool fails, so this is logged by hand.",
   "unit": "Higgsfield credits",
   "entries": [
     {
@@ -64,5 +64,405 @@
     "credits": 887.17,
     "from": 3010,
     "balance": 2122.83
-  }
+  },
+  "jobs": [
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "db5bd67d-c9db-4a3b-8099-dad87d39b3f8",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "film plate: How we refresh a session (cover, first 8.5 s)",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "c39b0dcb-2146-4e6c-8df8-dfadbd573a94",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T1 opening plates",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "222061e0-96e6-40dd-86ed-da853c388dc7",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T1 opening plates",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "644f7fd3-9675-466b-8121-cad10d539cd6",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T1 opening plates",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "95aee42a-f589-4bef-b326-f85f20f4f71a",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T2 storyboard key frames (The story of Agile)",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "053a81cb-d87b-46bf-bb07-3dd31ede5f8a",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T2 storyboard key frames (The story of Agile)",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "22d6f061-f4d5-4acf-9357-b413e1d215cf",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T2 storyboard key frames (The story of Agile)",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "9526e62e-273a-45d7-ba07-719a07cca79a",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T2 storyboard key frames (The story of Agile)",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "d4f4987a-add4-4ccc-9a5e-b3928fc48984",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T2 storyboard key frames (The story of Agile)",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "5e2c3327-2fac-4c2e-9df4-14f4b2a0aaa3",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T2 storyboard key frames (The story of Agile)",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "e2a031e9-400d-4944-8cdf-f72c3abdef58",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T3 motion texture: source still",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:15Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "02d2d6ae-1165-4285-9982-922ae223590d",
+      "model": "magi_2",
+      "credits": 12.5,
+      "vault": "dc25nk5g",
+      "what": "T3 motion texture: clip",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "71280bc6-cd1d-4455-9d5b-3273c7151527",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T4 poster frames",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:13Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "1eacc3b0-ae99-4c7b-9052-b572bdacc55e",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "T4 poster frames",
+      "for": "account C studio"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "ff919b53-c12d-47a9-9dd7-d98f0e3791dc",
+      "model": "sync_so",
+      "credits": 36.72,
+      "vault": "556k0zqh",
+      "what": "Presenter A speaks: MAGI-2 + lip-sync",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "5a9e18ad-9fe1-4e51-9845-ad878d9472b7",
+      "model": "magi_2",
+      "credits": 30,
+      "vault": "556k0zqh",
+      "what": "Presenter A speaks: MAGI-2 alone",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "2f7a885b-cce8-4969-8255-a5d093750af9",
+      "model": "seedance_2_5",
+      "credits": 192,
+      "vault": "556k0zqh",
+      "what": "Presenter A speaks: Seedance 2.5",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "639b5cf7-7e4c-47b0-874d-ca6a6a97330d",
+      "model": "sync_so",
+      "credits": 33.83,
+      "vault": "556k0zqh",
+      "what": "Presenter A in Portuguese: MAGI-2 + lip-sync",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "5d307813-d0c6-4c09-8a0e-48e31e9238fd",
+      "model": "magi_2",
+      "credits": 27.5,
+      "vault": "556k0zqh",
+      "what": "Presenter A in Portuguese: MAGI-2 alone",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "0dcc9a31-5bda-476a-b872-21feb332ebc0",
+      "model": "sync_so",
+      "credits": 36.72,
+      "vault": "556k0zqh",
+      "what": "Presenter B speaks: MAGI-2 + lip-sync",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "bf7de778-c964-4bc9-b329-6ea5e2b47118",
+      "model": "magi_2",
+      "credits": 30,
+      "vault": "556k0zqh",
+      "what": "Presenter B speaks: MAGI-2 alone",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "24c73543-1dbb-4c3c-84da-29dded47b9f4",
+      "model": "image_background_remover",
+      "credits": 1,
+      "vault": "556k0zqh",
+      "what": "Presenter A cut out (transparent PNG)",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "8fd99b33-75e9-47a8-aa86-f9fbadbd1db4",
+      "model": "video_background_remover",
+      "credits": 1,
+      "vault": "556k0zqh",
+      "what": "Background removed from a talking head",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "c7d801df-fa19-4576-a02f-eb0fca9f20da",
+      "model": "elevenlabs_v4",
+      "credits": 1.15,
+      "vault": "556k0zqh",
+      "what": "Two-presenter handover, one take",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "33f53c5f-0382-4f29-9abc-91d2cf5caec8",
+      "model": "image_to_3d",
+      "credits": 30,
+      "vault": "556k0zqh",
+      "what": "Microphone as a 3D model (GLB)",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "823cdd1a-bfd0-4bfe-b07a-f099a0d4c8d8",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Microphone, product shot (for 3D)",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "a44db88d-a38f-4985-81ec-9fa31b4cb407",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Fictional presenter A",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "c290a908-8429-4e4c-99fc-1a6a45e7531d",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Fictional presenter B",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "17b85354-e8dd-47c7-a8ec-44865ce76109",
+      "model": "mirelo_text_to_audio",
+      "credits": 1.5,
+      "vault": "556k0zqh",
+      "what": "News sting, 6 s",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "0c9cbe80-07eb-49b6-9820-5008917a22f7",
+      "model": "kling4_0",
+      "credits": 18.75,
+      "vault": "556k0zqh",
+      "what": "Studio camera move",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "e42f67bf-e488-4152-93c3-aaf09802c7d9",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Empty news studio set",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "c260e0f5-3ee8-4f92-8cab-6bc28b9153cb",
+      "model": "elevenlabs_music_v2_5",
+      "credits": 2.91,
+      "vault": "556k0zqh",
+      "what": "News theme, 20 s",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "bf6857bb-669e-4486-adbe-10a99a634c47",
+      "model": "text2speech_v2",
+      "credits": 0.6,
+      "vault": "556k0zqh",
+      "what": "Voice line A (English)",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "af391a37-5a95-4895-b1de-89e95b4bb18f",
+      "model": "text2speech_v2",
+      "credits": 0.6,
+      "vault": "556k0zqh",
+      "what": "Voice line A (Portuguese)",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "0743565f-5ad4-4697-963f-675e7723e039",
+      "model": "text2speech_v2",
+      "credits": 0.6,
+      "vault": "556k0zqh",
+      "what": "Voice line B (English)",
+      "for": "synthetic newsroom experiment"
+    },
+    {
+      "time": "2026-11-29T02:14Z/02:26Z",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "job_id": "a3eeb02e-3fe8-4f76-b764-ff47116a78dc",
+      "model": "text2speech_v2",
+      "credits": 0.6,
+      "vault": "556k0zqh",
+      "what": "Voice line B (Portuguese)",
+      "for": "synthetic newsroom experiment"
+    }
+  ],
+  "claims": [],
+  "ledger_rules": "One ledger for every Higgsfield generation by either account's agent (higgsfield.b on B, higgsfield.c on C): one row per job with time, agent, account, job id, model, credits and vault. Before generating, a request is claimed in claims with its brief URL; a claim with no job id after 24 hours lapses. higgsfield.c's rows are merged here from its channel."
 }
