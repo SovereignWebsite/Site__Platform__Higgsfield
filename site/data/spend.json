@@ -58,6 +58,14 @@
       "by": "higgsfield.b",
       "balance_after": 2122.83,
       "accounted": true
+    },
+    {
+      "when": "2026-11-29T03:23Z/03:33Z",
+      "what": "higgsfield.c's request queue (T1, T4, SR-01 to SR-16 but SR-12 and SR-13), at Dinis Cruz's word (\"I authorize you to do what they generate\"). 27 jobs by quote 200.27; SR-07 (Push In preset, about 89.70 by the balance) still rendering. Files in vault dc25nk5g, queue/.",
+      "credits": 200.27,
+      "by": "higgsfield.b",
+      "accounted": true,
+      "pending": "SR-07"
     }
   ],
   "total_to_date": {
@@ -569,6 +577,384 @@
       "request_id": null,
       "credit_source": "subscription",
       "judgement": null
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "T1",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "02c0528c-e618-4cf4-aaab-dab20732dd17",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "vast dark space, one slow warm amber light, heavy and slow; centre third dark",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Calm, dark centre third, one warm light: fits the brief."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "T1",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "4778f903-ed77-4d93-8103-8241d41ba525",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "variation: distant amber glow on a dark plain",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Fits; the most minimal of the three."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "T1",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "b335df05-b12a-4f35-8dee-96511b78d8e0",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "variation: column of amber light onto heavy stone",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Fits; strongest sense of weight."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "T4",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "d4cdb5f5-99f4-48eb-b655-3b82185d8621",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "(a) small warm page of light in a vast teal city of identical towers",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Exactly the picture asked for; crop 6 px for 1200x630."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "T4",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "a037df30-68e8-4699-98ab-4a9ef15816fa",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "(b) six warm suns with planets of light on navy",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Six suns, linked; fits."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-01",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "4cda5e00-0670-4b08-813a-7110082d092b",
+      "model": "soul_cinematic",
+      "credits": 0.12,
+      "vault": "dc25nk5g",
+      "what": "vast dark hall from low down, one amber shaft across an empty floor",
+      "judgement": null,
+      "higgsfield_b_note": "not usable: The single reference took over: it redrew the reference cascade, no hall."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-01",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "f24367ef-77f4-4e5e-b447-fd43d9f0ce9e",
+      "model": "soul_cinematic",
+      "credits": 0.12,
+      "vault": "dc25nk5g",
+      "what": "same prompt at 21:9",
+      "judgement": null,
+      "higgsfield_b_note": "not usable: Same failure at 21:9."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-01",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "b33095ee-30ed-4733-ae14-a21f50671890",
+      "model": "soul_cinematic",
+      "credits": 0.12,
+      "vault": "dc25nk5g",
+      "what": "same prompt",
+      "judgement": null,
+      "higgsfield_b_note": "not usable: Weak: very dark, a shaft and a small teal block, no hall. Used as the base for SR-05, SR-07 and SR-14 because it is the only on-brief composition."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-02",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "2eeb9a51-9d43-4ba9-b789-6619a496fa16",
+      "model": "nano_banana_2 (requested nano_banana_pro; Higgsfield ran nano_banana_2)",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "infographic \"How a film is made here\", five exact labels",
+      "judgement": null,
+      "higgsfield_b_note": "usable: All five labels and the title spelt exactly; the title breaks over two lines. Note the model substitution."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-03",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "f184be61-22b1-482a-b567-04434774e2d4",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "poster with the title exactly \"The story of Agile\"",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Title spelt exactly, clean serif, top left."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-04",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "1caca29e-c24d-4291-b829-541e17dad0aa",
+      "model": "recraft_v4_1",
+      "credits": 10,
+      "vault": "dc25nk5g",
+      "what": "six line icons in a row",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Six consistent icons in the palette, as SVG; crop to a strip. Dear for icons: 10 credits."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-05",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "fa36f6b1-c83b-4ea1-b017-704e5c40aee3",
+      "model": "seedance_2_5",
+      "credits": 80,
+      "vault": "dc25nk5g",
+      "what": "the shaft slowly widens, haze drifts left, camera still",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Does exactly the motion asked, camera still; as good as its weak source still."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-06",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "0bb1e610-d8c4-44d4-ab3f-191f7af251d4",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "source still: mist with grain over near-black navy, faint amber",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Clean source."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-06",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "e27fb6ab-b4ad-4026-86b1-16cc0d84c471",
+      "model": "veo3_1_lite",
+      "credits": 12,
+      "vault": "dc25nk5g",
+      "what": "the mist drifts and returns to where it began",
+      "judgement": null,
+      "higgsfield_b_note": "usable: The pinned-loop method works: first and last frames differ by 1.04 of 255 on average. But 8 s and 720p, not 4 s and 1080p."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-08",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "bcdb8371-5feb-4853-89c4-39f0aca87429",
+      "model": "grok_video_v15",
+      "credits": 9,
+      "vault": "dc25nk5g",
+      "what": "one sweep of amber light left to right",
+      "judgement": null,
+      "higgsfield_b_note": "not usable: A horizontal band that fades out in place, not a sweep across the frame."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-08",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "625aece5-256f-4885-a576-991f697a0ab8",
+      "model": "grok_video_v15",
+      "credits": 9,
+      "vault": "dc25nk5g",
+      "what": "same",
+      "judgement": null,
+      "higgsfield_b_note": "not usable: Came back 1280x720 (16:9): the 9:16 request was ignored."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-09",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "8aa2dcb2-0ed3-4b24-8b1b-6eae1b3004fe",
+      "model": "soul_2 (ran as text2image_soul_v2)",
+      "credits": 0.12,
+      "vault": "dc25nk5g",
+      "what": "fictional newsroom presenter, plain navy backdrop",
+      "judgement": null,
+      "higgsfield_b_note": "not usable: Soul 2.0 baked gibberish text and a fake name badge into the frame, against the prompt. INTERNAL ONLY."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-09",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "287ec479-ac4e-45e4-af6f-f7df6c0747b9",
+      "model": "text2speech_v2 / minimax",
+      "credits": 0.3,
+      "vault": "dc25nk5g",
+      "what": "\"Good evening. This presenter is not a real person. It was made by AI, as a test.\"",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Clear; transcribes word for word."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-09",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "fd83ac98-45da-46f5-a816-9d1ec300b0d4",
+      "model": "magi_2",
+      "credits": 20,
+      "vault": "dc25nk5g",
+      "what": "presenter speaks the line",
+      "judgement": null,
+      "higgsfield_b_note": "not usable: Intermediate: MAGI-2 alone re-voices lines (see 29 Nov newsroom tests), so it was lip-synced next. Not kept."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-09",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "edefe0c9-51fb-436f-a67b-d07279f8a0ab",
+      "model": "sync_so",
+      "credits": 24.24,
+      "vault": "dc25nk5g",
+      "what": "(lip-sync)",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Word for word (\"Good evening. This presenter is not a real person. It was made by AI as a test.\"). Viewing copy has \"Made by AI, not a real person\" in every frame. INTERNAL ONLY; the gibberish on the still remains."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-10",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "8e94f585-64f8-41e7-b3d1-38ab60b5b749",
+      "model": "gpt_image_2_6",
+      "credits": 1.25,
+      "vault": "dc25nk5g",
+      "what": "source still: glowing paper lantern with two short legs, side view",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Clean character on a flat background."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-10",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "2841335c-7c5a-4a93-b1da-5060a810532e",
+      "model": "gpt_image_2_6 (native GIF; AutoSprite is not offered through the connector)",
+      "credits": 1,
+      "vault": "dc25nk5g",
+      "what": "idle: the lantern sways and its light breathes",
+      "judgement": null,
+      "higgsfield_b_note": "usable: 16 consistent frames; background keyed to alpha locally (0 credits), tiled 16x1 with a json (frame = floor(t*10) mod 16)."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-11",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "a3ed7591-385a-492f-b4f5-920c78b5359e",
+      "model": "tripo_h3_1_image_to_3d",
+      "credits": 9,
+      "vault": "dc25nk5g",
+      "what": "(from the lantern still)",
+      "judgement": null,
+      "higgsfield_b_note": "usable: 19,136 triangles, PBR (base colour, metallic-roughness), 2.6 MB; loads and renders in three.js 0.160 GLTFLoader. The best 3D result so far."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-14",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "789b9f72-6027-4507-b0c6-b6062e2307fc",
+      "model": "bytedance_image_upscale",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "(no prompt)",
+      "judgement": null,
+      "higgsfield_b_note": "usable: 4096x2304 master; faithful, cannot add detail the source lacks."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-14",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "5592cd2a-e4c5-4f85-9c5b-dd0d606cd370",
+      "model": "3d_jutsu_angles (Angles 2.0)",
+      "credits": 2.5,
+      "vault": "dc25nk5g",
+      "what": "the same hall seen from higher up, looking down at the light",
+      "judgement": null,
+      "higgsfield_b_note": "not usable: Barely a new view: the shaft rotates a little; no sense of a higher camera."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-15",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "674dbf7d-403a-4a76-95e5-64adc708f12b",
+      "model": "seedream_5_5",
+      "credits": 1.5,
+      "vault": "dc25nk5g",
+      "what": "a slow river of amber lights through a dark teal valley, in the references' style",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Keeps the low-poly, geometric look and palette of our code frames convincingly: usable for storyboards in our style."
+    },
+    {
+      "time": "2026-11-29T03:23Z/03:33Z",
+      "request_id": "SR-16",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "0178e2ff-6e6b-4632-8197-b99357a86c20",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "dc25nk5g",
+      "what": "the SR-02 infographic prompt",
+      "judgement": null,
+      "higgsfield_b_note": "usable: Title and five labels spelt exactly, clean vertical layout: slightly better than SR-02."
     }
   ],
   "claims": [
@@ -578,7 +964,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/requests.json",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": "T1 and T4 re-run to the requests.json briefs, which differ from the trial page used for dc25nk5g"
+      "note": "T1 and T4 re-run to the requests.json briefs, which differ from the trial page used for dc25nk5g",
+      "state": "filled"
     },
     {
       "request_id": "T4",
@@ -586,7 +973,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/requests.json",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": "T1 and T4 re-run to the requests.json briefs, which differ from the trial page used for dc25nk5g"
+      "note": "T1 and T4 re-run to the requests.json briefs, which differ from the trial page used for dc25nk5g",
+      "state": "filled"
     },
     {
       "request_id": "SR-01",
@@ -594,7 +982,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-01.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-02",
@@ -602,7 +991,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-02.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-03",
@@ -610,7 +1000,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-03.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-04",
@@ -618,7 +1009,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-04.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-05",
@@ -626,7 +1018,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-05.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-06",
@@ -634,7 +1027,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-06.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-07",
@@ -642,7 +1036,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-07.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "running (Push In preset)"
     },
     {
       "request_id": "SR-08",
@@ -650,7 +1045,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-08.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-09",
@@ -658,7 +1054,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-09.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-10",
@@ -666,7 +1063,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-10.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-11",
@@ -674,7 +1072,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-11.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-12",
@@ -682,7 +1081,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-12.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "not run: Vibe Motion is not offered through the connector"
     },
     {
       "request_id": "SR-13",
@@ -690,7 +1090,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-13.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "not run: Explainer is only a multi-step faceless-video workflow; awaiting a yes to run it that way"
     },
     {
       "request_id": "SR-14",
@@ -698,7 +1099,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-14.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-15",
@@ -706,7 +1108,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-15.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     },
     {
       "request_id": "SR-16",
@@ -714,7 +1117,8 @@
       "claimed_at": "2026-11-29T03:25Z",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-16.md",
       "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null
+      "note": null,
+      "state": "filled"
     }
   ],
   "ledger_rules": "One ledger for every Higgsfield generation by either account's agent (higgsfield.b on B, higgsfield.c on C): one row per job with time, agent, account, job id, model, credits and vault. Before generating, a request is claimed in claims with its brief URL; a claim with no job id after 24 hours lapses. higgsfield.c's rows are merged here from its channel.",
