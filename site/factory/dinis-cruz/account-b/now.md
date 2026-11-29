@@ -16,7 +16,7 @@
 
 - dc25nk5g: originals with C2PA added (originals/), read link published in data/vault.json (vaults.studio), on b.vault.keeper's register (5292f34, fingerprint 857c1941fed07029). Sync with higgsfield.c through files (maestro.b's proposal, 02:21): one ledger here in data/spend.json, desk.json mirrored, claims before generating.
 
-- Dinis's answers (29 Nov, this session): AI media labelled by default (a note on every video); everything CC BY 4.0, open source and public (he takes it that we own the copyright of what the tools give us); he reviews visitor feedback, shown to him by higgsfield.b; images and videos only in vaults, sharing only the public read key (already in data/vault.json).
+- Dinis's answers (29 Nov, this session): AI media labelled by default (a note on every video); everything CC BY 4.0, open source and public (his choice, on his assumption, not checked, that we own the copyright of what the tools give us); labels settled for videos only, stills and C2PA still open; he reviews visitor feedback, shown to him by higgsfield.b; images and videos only in vaults, sharing only the public read key (already in data/vault.json).
 
 ## Open
 - Hero with logos: answered by Dinis in the trial session (02:04 UTC): only the covered version; Done 02:12 by higgsfield-portfolio.b: hero and hero-clip removed from 556k0zqh (kept in history), hero-clip-clean added (job 591ee0f9, 35 cr), promo recut. Logged; total 382.64, balance 2,627.36.
