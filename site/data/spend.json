@@ -43,11 +43,26 @@
       "credits": 12.4,
       "balance_after": 2614.96,
       "accounted": true
+    },
+    {
+      "when": "2026-11-29T02:13Z/02:26Z",
+      "what": "For account C's studio, at Dinis Cruz's word in higgsfield.b's session (\"go to town ... I authorize you to do what they generate\"): the cover plate for How we refresh a session and renewal-trial tests T1 to T4 (13 GPT Image 2.6 stills at 2, one MAGI-2 5 s clip at 12.5). Delivered in vault dc25nk5g with a per-job ledger.",
+      "credits": 38.5,
+      "by": "higgsfield.b",
+      "accounted": true
+    },
+    {
+      "when": "2026-11-29T02:14Z/02:26Z",
+      "what": "A synthetic newsroom, at Dinis Cruz's word (\"a whole bunch of examples ... synthetic voice, synthetic people ... newsroom style\"): 4 stills (8), 7 voice and sound pieces (7.96), MAGI-2 talking heads (87.5), one Seedance 2.5 talking head (192), a Kling 4.0 studio move (18.75), three sync.so lip-syncs (107.27), two background removals (2), one image-to-3D GLB (30). Per-job figures in vault 556k0zqh, 2026/11/29. The quotes add up to 453.48; the balance fell 453.63, so 0.15 is not tied to a job.",
+      "credits": 453.63,
+      "by": "higgsfield.b",
+      "balance_after": 2122.83,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 395.04,
+    "credits": 887.17,
     "from": 3010,
-    "balance": 2614.96
+    "balance": 2122.83
   }
 }
