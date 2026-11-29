@@ -1161,7 +1161,12 @@
       "credits": 89.7,
       "vault": "dc25nk5g",
       "what": "Preset camera move only: a slow push-in towards the shaft of light on the floor.",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "no",
+        "why": "Not usable: format ignored and it started from the weak SR-01 still; 89.70 credits.",
+        "source": "from-c.md 12:55Z (fa26cb9), relayed by maestro.b"
+      },
       "higgsfield_b_note": "not usable: The preset ignores the brief's shape: 15 s, 1440x2560 vertical, with audio, instead of 5 s 16:9 720p; the light shifts while the camera pushes in. Built on the weak SR-01 still. The dearest image-to-video so far."
     },
     {
@@ -1175,7 +1180,12 @@
       "credits": 80,
       "vault": "dc25nk5g",
       "what": "Motion only: the distant warm amber glow slowly breathes brighter and the faint haze drifts across the plain; the camera does not move; noth",
-      "judgement": null,
+      "judgement": {
+        "by": "higgsfield.c",
+        "usable": "yes",
+        "why": "Usable, faithful to T1-2, but poor value: 80 credits for motion that code could add over a 2-credit still.",
+        "source": "from-c.md 12:55Z (fa26cb9), relayed by maestro.b"
+      },
       "higgsfield_b_note": "usable: Calm and on palette: the glow breathes, haze drifts, camera still, 5 s 1920x1080 silent. A usable moving plate from a usable still."
     }
   ],
