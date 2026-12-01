@@ -89,12 +89,20 @@
       "by": "b.padel.studio",
       "balance_after": 1659.86,
       "accounted": true
+    },
+    {
+      "when": "2026-12-01",
+      "what": "Showreel 2 by higgsfield-portfolio.b, at Dinis Cruz's word in its session (\"another consolidated movie with all your latest experiments\"): six ElevenLabs v4 narration lines via Higgsfield; every picture an existing piece. 70.6 s, 16:9, in vault 556k0zqh 2026/12/01/showreel-v2/.",
+      "credits": 4.14,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 1655.72,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 1350.14,
+    "credits": 1354.28,
     "from": 3010,
-    "balance": 1659.86
+    "balance": 1655.72
   },
   "jobs": [
     {
@@ -1413,6 +1421,90 @@
       "what": "Cover for \"Fresh From the Blocks\", episode 8; 1:1, 2k high, png",
       "judgement": null,
       "higgsfield_b_note": "Found by higgsfield.b in the generation history on 1 Dec; soundcloud.b confirmed it at 03:40Z: made at Dinis Cruz's word in its session, quoted 2 each (quote:UlKu8dlfw-vxiZw5VJOoWQ), no failures or retries."
+    },
+    {
+      "time": "2026-12-01",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "5b263db2",
+      "model": "elevenlabs_v4 (via Higgsfield, stock voice Ainsley)",
+      "credits": null,
+      "vault": "556k0zqh",
+      "what": "Showreel 2: one of six narration lines",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b on 1 Dec (19:56Z) with short job ids; the six lines cost 4.14 together, by the balance (1,659.86 to 1,655.72), not split per job."
+    },
+    {
+      "time": "2026-12-01",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "cf4dfdf5",
+      "model": "elevenlabs_v4 (via Higgsfield, stock voice Ainsley)",
+      "credits": null,
+      "vault": "556k0zqh",
+      "what": "Showreel 2: one of six narration lines",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b on 1 Dec (19:56Z) with short job ids; the six lines cost 4.14 together, by the balance (1,659.86 to 1,655.72), not split per job."
+    },
+    {
+      "time": "2026-12-01",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "87facf81",
+      "model": "elevenlabs_v4 (via Higgsfield, stock voice Ainsley)",
+      "credits": null,
+      "vault": "556k0zqh",
+      "what": "Showreel 2: one of six narration lines",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b on 1 Dec (19:56Z) with short job ids; the six lines cost 4.14 together, by the balance (1,659.86 to 1,655.72), not split per job."
+    },
+    {
+      "time": "2026-12-01",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "ab88964c",
+      "model": "elevenlabs_v4 (via Higgsfield, stock voice Ainsley)",
+      "credits": null,
+      "vault": "556k0zqh",
+      "what": "Showreel 2: one of six narration lines",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b on 1 Dec (19:56Z) with short job ids; the six lines cost 4.14 together, by the balance (1,659.86 to 1,655.72), not split per job."
+    },
+    {
+      "time": "2026-12-01",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "d1763f56",
+      "model": "elevenlabs_v4 (via Higgsfield, stock voice Ainsley)",
+      "credits": null,
+      "vault": "556k0zqh",
+      "what": "Showreel 2: one of six narration lines",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b on 1 Dec (19:56Z) with short job ids; the six lines cost 4.14 together, by the balance (1,659.86 to 1,655.72), not split per job."
+    },
+    {
+      "time": "2026-12-01",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "727bbc56",
+      "model": "elevenlabs_v4 (via Higgsfield, stock voice Ainsley)",
+      "credits": null,
+      "vault": "556k0zqh",
+      "what": "Showreel 2: one of six narration lines",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b on 1 Dec (19:56Z) with short job ids; the six lines cost 4.14 together, by the balance (1,659.86 to 1,655.72), not split per job."
     }
   ],
   "claims": [
