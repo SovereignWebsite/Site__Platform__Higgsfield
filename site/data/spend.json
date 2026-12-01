@@ -75,12 +75,20 @@
       "accounted": true
     },
     {
+      "when": "2026-11-30T01:42Z/08:56Z",
+      "what": "Nine GPT Image 2.6 square podcast and album covers (2k high), made on account B by an agent that has not reported them; found in the account's generation history. 18 credits, which closes the balance: 1,752.86 to 1,734.86 before b.padel.studio's first call at 03:22Z, 1 Dec.",
+      "credits": 18,
+      "by": "unknown",
+      "balance_after": 1734.86,
+      "accounted": true
+    },
+    {
       "when": "2026-12-01T03:24Z/03:40Z",
-      "what": "b.padel.studio used account B's Higgsfield directly, at Dinis Cruz's word in its session (~03:15Z, 1 Dec: \"you also have access to the Higgs field. So go to town\"): one Seedance 2.5 padel rally (70) and five GPT Image 2.6 hero images (5). Quotes 75. The balance fell 93 since 1,752.86 (1,659.86 at 03:32Z), so 18 credits are not yet tied to a job; asked b.padel.studio.",
-      "credits": 93,
+      "what": "b.padel.studio used account B's Higgsfield directly, at Dinis Cruz's word in its session (~03:15Z, 1 Dec: \"you also have access to the Higgs field. So go to town\"): one Seedance 2.5 padel rally (70) and five GPT Image 2.6 hero images (5). Quotes 75. Quotes 75; balance_after 1,659.86.",
+      "credits": 75,
       "by": "b.padel.studio",
       "balance_after": 1659.86,
-      "accounted": false
+      "accounted": true
     }
   ],
   "total_to_date": {
@@ -1279,6 +1287,132 @@
       "what": "Hero image for one of the padel studio's five designs; medium, 16:9, webp",
       "judgement": null,
       "higgsfield_b_note": "Not made by higgsfield.b: reported by b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa) at 03:31Z, 1 Dec; logged first in SovereignWebsite/Site__Sport__Padel docs/studio/spend.json. Credits are its quote."
+    },
+    {
+      "time": "2026-11-30T01:42Z",
+      "request_id": null,
+      "agent": "unknown (not yet identified)",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "450a33b5-2f14-4445-9294-6b697f27e971",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": null,
+      "what": "Square podcast or album cover, Swiss editorial style, 2k high, png",
+      "judgement": null,
+      "higgsfield_b_note": "Found by higgsfield.b in account B's generation history on 1 Dec; no agent reported it. Credits: 2 is the 2k high price this ledger has seen for gpt_image_2_6; together the nine close the balance exactly."
+    },
+    {
+      "time": "2026-11-30T01:42Z",
+      "request_id": null,
+      "agent": "unknown (not yet identified)",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "3d0b6e65-e7e3-4103-8367-1f094b1d1ebf",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": null,
+      "what": "Square podcast or album cover, Swiss editorial style, 2k high, png",
+      "judgement": null,
+      "higgsfield_b_note": "Found by higgsfield.b in account B's generation history on 1 Dec; no agent reported it. Credits: 2 is the 2k high price this ledger has seen for gpt_image_2_6; together the nine close the balance exactly."
+    },
+    {
+      "time": "2026-11-30T01:42Z",
+      "request_id": null,
+      "agent": "unknown (not yet identified)",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "fbdd7a75-d1c2-4614-97fa-4a782ac83428",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": null,
+      "what": "Square podcast or album cover, Swiss editorial style, 2k high, png",
+      "judgement": null,
+      "higgsfield_b_note": "Found by higgsfield.b in account B's generation history on 1 Dec; no agent reported it. Credits: 2 is the 2k high price this ledger has seen for gpt_image_2_6; together the nine close the balance exactly."
+    },
+    {
+      "time": "2026-11-30T01:42Z",
+      "request_id": null,
+      "agent": "unknown (not yet identified)",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "c28ffcb6-d956-4740-8f96-eeb6fa8fd816",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": null,
+      "what": "Square podcast or album cover, Swiss editorial style, 2k high, png",
+      "judgement": null,
+      "higgsfield_b_note": "Found by higgsfield.b in account B's generation history on 1 Dec; no agent reported it. Credits: 2 is the 2k high price this ledger has seen for gpt_image_2_6; together the nine close the balance exactly."
+    },
+    {
+      "time": "2026-11-30T01:42Z",
+      "request_id": null,
+      "agent": "unknown (not yet identified)",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "b7d36d18-3bdb-4b9d-8f70-f348ec02f9c1",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": null,
+      "what": "Square podcast or album cover, Swiss editorial style, 2k high, png",
+      "judgement": null,
+      "higgsfield_b_note": "Found by higgsfield.b in account B's generation history on 1 Dec; no agent reported it. Credits: 2 is the 2k high price this ledger has seen for gpt_image_2_6; together the nine close the balance exactly."
+    },
+    {
+      "time": "2026-11-30T01:42Z",
+      "request_id": null,
+      "agent": "unknown (not yet identified)",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "1e5bdff2-5f42-4c50-9bee-4f1cdeb8e55d",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": null,
+      "what": "Square podcast or album cover, Swiss editorial style, 2k high, png",
+      "judgement": null,
+      "higgsfield_b_note": "Found by higgsfield.b in account B's generation history on 1 Dec; no agent reported it. Credits: 2 is the 2k high price this ledger has seen for gpt_image_2_6; together the nine close the balance exactly."
+    },
+    {
+      "time": "2026-11-30T01:42Z",
+      "request_id": null,
+      "agent": "unknown (not yet identified)",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "f01457bd-8ad2-46f7-8e4a-3d1dabef2480",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": null,
+      "what": "Square podcast or album cover, Swiss editorial style, 2k high, png",
+      "judgement": null,
+      "higgsfield_b_note": "Found by higgsfield.b in account B's generation history on 1 Dec; no agent reported it. Credits: 2 is the 2k high price this ledger has seen for gpt_image_2_6; together the nine close the balance exactly."
+    },
+    {
+      "time": "2026-11-30T01:42Z",
+      "request_id": null,
+      "agent": "unknown (not yet identified)",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "78a0631b-071a-4209-ae0e-7e485005d8ea",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": null,
+      "what": "Square podcast or album cover, Swiss editorial style, 2k high, png",
+      "judgement": null,
+      "higgsfield_b_note": "Found by higgsfield.b in account B's generation history on 1 Dec; no agent reported it. Credits: 2 is the 2k high price this ledger has seen for gpt_image_2_6; together the nine close the balance exactly."
+    },
+    {
+      "time": "2026-11-30T08:56Z",
+      "request_id": null,
+      "agent": "unknown (not yet identified)",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "1a8b2cf3-8980-4e89-9b42-99ebc63a61a3",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": null,
+      "what": "Square podcast or album cover, Swiss editorial style, 2k high, png",
+      "judgement": null,
+      "higgsfield_b_note": "Found by higgsfield.b in account B's generation history on 1 Dec; no agent reported it. Credits: 2 is the 2k high price this ledger has seen for gpt_image_2_6; together the nine close the balance exactly."
     }
   ],
   "claims": [
