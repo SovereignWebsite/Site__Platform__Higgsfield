@@ -105,12 +105,29 @@
       "by": "higgsfield.b",
       "balance_after": 1588.47,
       "accounted": true
+    },
+    {
+      "when": "2026-12-01T23:00Z",
+      "what": "A casting sheet of eight synthetic presenters for the PrompTugal bulletins, at Dinis Cruz's word (\"yes to the casting sheet\"): eight GPT Image 2.6 stills, high 2k, one take each. Vault 556k0zqh, 2026/12/01/cast-01 to cast-08 and cast-sheet.",
+      "credits": 16,
+      "by": "higgsfield.b",
+      "balance_after": 1572.47,
+      "accounted": true
+    },
+    {
+      "when": "2026-12-01, between 22:34Z and 23:02Z",
+      "what": "The balance rose by 5,750 credits (1,572.47 expected after the casting sheet; 7,322.47 read at 23:02Z). Not a spend. Its source is not recorded here; asked Dinis Cruz.",
+      "credits": -5750,
+      "by": "unknown (a top-up or grant)",
+      "balance_after": 7322.47,
+      "accounted": false
     }
   ],
   "total_to_date": {
-    "credits": 1421.53,
-    "from": 3010,
-    "balance": 1588.47
+    "credits": 1437.53,
+    "from": 8760,
+    "balance": 7322.47,
+    "note": "from = the 3,010 credits at the start plus 5,750 added on 1 Dec (source not yet recorded)"
   },
   "jobs": [
     {
@@ -1667,6 +1684,118 @@
       "what": "SR-13 Explainer (faceless-video workflow, internal): narration line 3",
       "judgement": null,
       "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T23:00Z",
+      "request_id": null,
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "c539d2ac-13a7-4c82-9e06-47c01170bebe",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Casting sheet: synthetic presenter 1 (2026/12/01/cast-01/), high 2k 16:9",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted 2 (quote:WcW4h3UGqPhWDSCQN8Ytbg); one take; on brief, no text or logos."
+    },
+    {
+      "time": "2026-12-01T23:00Z",
+      "request_id": null,
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "5d20dcf4-4503-4c2c-bb82-5f4b83f98a6c",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Casting sheet: synthetic presenter 2 (2026/12/01/cast-02/), high 2k 16:9",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted 2 (quote:WcW4h3UGqPhWDSCQN8Ytbg); one take; on brief, no text or logos."
+    },
+    {
+      "time": "2026-12-01T23:00Z",
+      "request_id": null,
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "09fe0408-c6d4-4ee0-9a83-76793127044d",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Casting sheet: synthetic presenter 3 (2026/12/01/cast-03/), high 2k 16:9",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted 2 (quote:WcW4h3UGqPhWDSCQN8Ytbg); one take; on brief, no text or logos."
+    },
+    {
+      "time": "2026-12-01T23:00Z",
+      "request_id": null,
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "254ddcf6-90a9-447d-b0e3-aa86223c7ccc",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Casting sheet: synthetic presenter 4 (2026/12/01/cast-04/), high 2k 16:9",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted 2 (quote:WcW4h3UGqPhWDSCQN8Ytbg); one take; on brief, no text or logos."
+    },
+    {
+      "time": "2026-12-01T23:00Z",
+      "request_id": null,
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "46079684-e43e-479c-b351-bec32e74a282",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Casting sheet: synthetic presenter 5 (2026/12/01/cast-05/), high 2k 16:9",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted 2 (quote:WcW4h3UGqPhWDSCQN8Ytbg); one take; on brief, no text or logos."
+    },
+    {
+      "time": "2026-12-01T23:00Z",
+      "request_id": null,
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "9d827f8a-8bde-4934-8531-6791f3460758",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Casting sheet: synthetic presenter 6 (2026/12/01/cast-06/), high 2k 16:9",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted 2 (quote:WcW4h3UGqPhWDSCQN8Ytbg); one take; on brief, no text or logos."
+    },
+    {
+      "time": "2026-12-01T23:00Z",
+      "request_id": null,
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "abdf0047-158f-42bb-b6d7-371684743c32",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Casting sheet: synthetic presenter 7 (2026/12/01/cast-07/), high 2k 16:9",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted 2 (quote:WcW4h3UGqPhWDSCQN8Ytbg); one take; on brief, no text or logos."
+    },
+    {
+      "time": "2026-12-01T23:00Z",
+      "request_id": null,
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "046ab164-5d8a-47eb-a57d-9590b0ef296f",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Casting sheet: synthetic presenter 8 (2026/12/01/cast-08/), high 2k 16:9",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted 2 (quote:WcW4h3UGqPhWDSCQN8Ytbg); one take; on brief, no text or logos."
     }
   ],
   "claims": [
