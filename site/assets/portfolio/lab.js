@@ -145,18 +145,36 @@
   }
   function setStatus() { const s = $('status'); if (s) s.textContent = `Read live from vault ${data._vault} (commit ${vault.commit.replace('obj-cas-imm-', '')}), decrypted in your browser.`; }
 
+  // Only one tile plays at a time.
+  function pauseOthers(except) { document.querySelectorAll('.thumb video, .thumb audio').forEach((m) => { if (m !== except) m.pause(); }); }
+  // A video or audio tile plays in place: the poster is swapped for a player decrypted from the vault.
+  function playInTile(i, t, btn) {
+    btn.disabled = true; btn.setAttribute('aria-busy', 'true');
+    const note = el('span', { class: 'tilenote' }, i.parts && i.parts.length ? `Decrypting ${i.parts.length} parts…` : 'Decrypting…'); t.appendChild(note);
+    mediaUrl(i.file, i.parts).then((u) => {
+      const audio = i.media_kind === 'audio';
+      const m = el(audio ? 'audio' : 'video', { controls: '', playsinline: '', preload: 'auto', 'aria-label': i.title });
+      m.src = u; m.addEventListener('play', () => pauseOthers(m));
+      if (audio) { t.classList.add('audioplay'); t.appendChild(m); } else t.replaceChildren(m);
+      t.classList.add('playing'); note.remove(); btn.remove();
+      const p = m.play(); if (p && p.catch) p.catch(() => {});
+    }).catch((e) => { note.textContent = `Could not load (${e.message})`; btn.disabled = false; btn.removeAttribute('aria-busy'); });
+  }
   function card(i, big) {
-    const b = el('button', { type: 'button', class: 'card' + (big ? ' big' : ''), 'aria-label': `${i.title}, ${i.kind_label || i.kind}, ${cr(i.credits)}` });
+    const b = el('div', { class: 'card' + (big ? ' big' : '') });
     const t = el('div', { class: 'thumb' }); t.appendChild(el('span', { class: 'badge' }, i.kind_label || i.kind));
     if (i.poster) { const img = el('img', { alt: '' }); lazyImg(img, i.poster); t.insertBefore(img, t.firstChild); } else t.insertBefore(wave(), t.firstChild);
-    if (i.media_kind === 'video' || i.media_kind === 'audio') t.appendChild(el('span', { class: 'play', 'aria-hidden': 'true' }));
-    b.appendChild(t);
-    const body = el('div', { class: 'body' }); body.appendChild(el('h4', null, i.title)); body.appendChild(el('div', { class: 'model' }, `${i.model_label || i.model} · ${shortDate(i.date)}`));
+    const playable = i.media_kind === 'video' || i.media_kind === 'audio';
+    const tb = el('button', { type: 'button', class: 'thumbbtn', 'aria-label': playable ? `Play ${i.title} here` : `Open ${i.title}` });
+    if (playable) { tb.appendChild(el('span', { class: 'play', 'aria-hidden': 'true' })); tb.addEventListener('click', () => playInTile(i, t, tb)); }
+    else tb.addEventListener('click', () => openSheet(i.id));
+    t.appendChild(tb); b.appendChild(t);
+    const body = el('button', { type: 'button', class: 'body', 'aria-label': `${i.title}: how it was made, ${cr(i.credits)}` }); body.appendChild(el('h4', null, i.title)); body.appendChild(el('div', { class: 'model' }, `${i.model_label || i.model} · ${shortDate(i.date)}`));
     const row = el('div', { class: 'row' }); row.appendChild(el('span', { class: 'cost' }, i.derived ? `${cr(i.credits)} of inputs` : cr(i.credits)));
     const right = el('span', { class: 'right' }); if ((i.feedback || []).length) right.appendChild(el('span', { class: 'fbcount', title: 'Feedback' }, `${i.feedback.length} note${i.feedback.length > 1 ? 's' : ''}`));
     right.appendChild(el('span', { class: 'stars', 'aria-hidden': 'true' }, stars(i.rating || 0))); row.appendChild(right);
     body.appendChild(row); b.appendChild(body);
-    b.addEventListener('click', () => openSheet(i.id)); return b;
+    body.addEventListener('click', () => { pauseOthers(null); openSheet(i.id); }); return b;
   }
   const grid = (list, big) => { const g = el('div', { class: 'grid' + (big ? ' best' : '') }); list.forEach((i) => g.appendChild(card(i, big))); return g; };
 
