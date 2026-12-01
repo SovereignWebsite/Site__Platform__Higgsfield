@@ -121,12 +121,28 @@
       "by": "Dinis Cruz (purchase, by his own statement)",
       "balance_after": 7322.47,
       "accounted": true
+    },
+    {
+      "when": "2026-12-01T23:28Z",
+      "what": "Casting sheet presenter 9, a character typical of the Algarve, by higgsfield-portfolio.b at Dinis Cruz's word in its session. One GPT Image 2.6 still.",
+      "credits": 2,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 7319.12,
+      "accounted": true
+    },
+    {
+      "when": "2026-12-01T23:27Z",
+      "what": "SR-13 English narration re-takes (two text2speech_v2 jobs, ae86478d-9908-4ef3-9702-5c1aa1d71c15 and 51a34433-988a-4990-9d16-cf95ba115f32) by the SR-13 run, at Dinis Cruz's word (re-voice, half English, half European Portuguese). 1.35 by the balance (7,322.47 to 7,321.12); quoted 0.75 each. The Portuguese parts are on ElevenLabs, not Higgsfield. Rows follow when the run reports.",
+      "credits": 1.35,
+      "by": "higgsfield.b (SR-13 run)",
+      "balance_after": 7321.12,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 1437.53,
+    "credits": 1440.88,
     "from": 8760,
-    "balance": 7322.47,
+    "balance": 7319.12,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -1796,6 +1812,20 @@
       "what": "Casting sheet: synthetic presenter 8 (2026/12/01/cast-08/), high 2k 16:9",
       "judgement": null,
       "higgsfield_b_note": "Quoted 2 (quote:WcW4h3UGqPhWDSCQN8Ytbg); one take; on brief, no text or logos."
+    },
+    {
+      "time": "2026-12-01T23:28Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "7406b3d0-8ce1-4849-adf2-5ad394b3bdc9",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Casting sheet: presenter 9, a character typical of the Algarve (2026/12/01/cast-09/), high 2k 16:9, one take",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b: quoted 2, at Dinis Cruz's word in its session; balance 7,321.12 before, 7,319.12 after."
     }
   ],
   "claims": [
