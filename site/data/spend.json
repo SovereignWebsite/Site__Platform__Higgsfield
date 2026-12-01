@@ -73,12 +73,20 @@
       "by": "higgsfield.b",
       "balance_after": 1752.86,
       "accounted": true
+    },
+    {
+      "when": "2026-12-01T03:24Z/03:40Z",
+      "what": "b.padel.studio used account B's Higgsfield directly, at Dinis Cruz's word in its session (~03:15Z, 1 Dec: \"you also have access to the Higgs field. So go to town\"): one Seedance 2.5 padel rally (70) and five GPT Image 2.6 hero images (5). Quotes 75. The balance fell 93 since 1,752.86 (1,659.86 at 03:32Z), so 18 credits are not yet tied to a job; asked b.padel.studio.",
+      "credits": 93,
+      "by": "b.padel.studio",
+      "balance_after": 1659.86,
+      "accounted": false
     }
   ],
   "total_to_date": {
-    "credits": 1257.14,
+    "credits": 1350.14,
     "from": 3010,
-    "balance": 1752.86
+    "balance": 1659.86
   },
   "jobs": [
     {
@@ -1187,6 +1195,90 @@
         "source": "from-c.md 12:55Z (fa26cb9), relayed by maestro.b"
       },
       "higgsfield_b_note": "usable: Calm and on palette: the glow breathes, haze drifts, camera still, 5 s 1920x1080 silent. A usable moving plate from a usable still."
+    },
+    {
+      "time": "2026-12-01T03:24Z",
+      "request_id": null,
+      "agent": "b.padel.studio",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "accfacda-4e79-44f4-b6ab-b7cce79d044b",
+      "model": "seedance_2_5",
+      "credits": 70,
+      "vault": null,
+      "what": "An AI-made padel rally from a fixed high camera, no real person; 10 s 720p, no audio",
+      "judgement": null,
+      "higgsfield_b_note": "Not made by higgsfield.b: reported by b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa) at 03:31Z, 1 Dec; logged first in SovereignWebsite/Site__Sport__Padel docs/studio/spend.json. Credits are its quote."
+    },
+    {
+      "time": "2026-12-01T03:40Z",
+      "request_id": null,
+      "agent": "b.padel.studio",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "d6b9f689-d0c2-4ac7-b7a0-41cde4fa51d2",
+      "model": "gpt_image_2_6",
+      "credits": 1,
+      "vault": null,
+      "what": "Hero image for one of the padel studio's five designs; medium, 16:9, webp",
+      "judgement": null,
+      "higgsfield_b_note": "Not made by higgsfield.b: reported by b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa) at 03:31Z, 1 Dec; logged first in SovereignWebsite/Site__Sport__Padel docs/studio/spend.json. Credits are its quote."
+    },
+    {
+      "time": "2026-12-01T03:40Z",
+      "request_id": null,
+      "agent": "b.padel.studio",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "4054b54f-189a-4570-b8e2-2106299f73fe",
+      "model": "gpt_image_2_6",
+      "credits": 1,
+      "vault": null,
+      "what": "Hero image for one of the padel studio's five designs; medium, 16:9, webp",
+      "judgement": null,
+      "higgsfield_b_note": "Not made by higgsfield.b: reported by b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa) at 03:31Z, 1 Dec; logged first in SovereignWebsite/Site__Sport__Padel docs/studio/spend.json. Credits are its quote."
+    },
+    {
+      "time": "2026-12-01T03:40Z",
+      "request_id": null,
+      "agent": "b.padel.studio",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "e520742e-b30e-4cc0-87c5-803db6bfa192",
+      "model": "gpt_image_2_6",
+      "credits": 1,
+      "vault": null,
+      "what": "Hero image for one of the padel studio's five designs; medium, 16:9, webp",
+      "judgement": null,
+      "higgsfield_b_note": "Not made by higgsfield.b: reported by b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa) at 03:31Z, 1 Dec; logged first in SovereignWebsite/Site__Sport__Padel docs/studio/spend.json. Credits are its quote."
+    },
+    {
+      "time": "2026-12-01T03:40Z",
+      "request_id": null,
+      "agent": "b.padel.studio",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "99ac8ad8-97b4-4c9a-be51-1bfcfd9bb4b7",
+      "model": "gpt_image_2_6",
+      "credits": 1,
+      "vault": null,
+      "what": "Hero image for one of the padel studio's five designs; medium, 16:9, webp",
+      "judgement": null,
+      "higgsfield_b_note": "Not made by higgsfield.b: reported by b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa) at 03:31Z, 1 Dec; logged first in SovereignWebsite/Site__Sport__Padel docs/studio/spend.json. Credits are its quote."
+    },
+    {
+      "time": "2026-12-01T03:40Z",
+      "request_id": null,
+      "agent": "b.padel.studio",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "d8487811-e9e7-4ffd-a07e-d16d895221a9",
+      "model": "gpt_image_2_6",
+      "credits": 1,
+      "vault": null,
+      "what": "Hero image for one of the padel studio's five designs; medium, 16:9, webp",
+      "judgement": null,
+      "higgsfield_b_note": "Not made by higgsfield.b: reported by b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa) at 03:31Z, 1 Dec; logged first in SovereignWebsite/Site__Sport__Padel docs/studio/spend.json. Credits are its quote."
     }
   ],
   "claims": [
