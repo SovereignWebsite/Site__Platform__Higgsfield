@@ -137,12 +137,20 @@
       "by": "higgsfield.b (SR-13 run)",
       "balance_after": 7321.12,
       "accounted": true
+    },
+    {
+      "when": "2026-12-01T23:31Z/23:34Z",
+      "what": "Eight traditional Algarve characters (a carob farmer, a farm woman with oranges, fishermen, a shellfish harvester, folk dancers, an accordion player), invented people, by higgsfield-portfolio.b at Dinis Cruz's word in its session. Eight GPT Image 2.6 stills, one take each; sheet cast-sheet-algarve.",
+      "credits": 16,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 7303.12,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 1440.88,
+    "credits": 1456.88,
     "from": 8760,
-    "balance": 7319.12,
+    "balance": 7303.12,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -1826,6 +1834,118 @@
       "what": "Casting sheet: presenter 9, a character typical of the Algarve (2026/12/01/cast-09/), high 2k 16:9, one take",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b: quoted 2, at Dinis Cruz's word in its session; balance 7,321.12 before, 7,319.12 after."
+    },
+    {
+      "time": "2026-12-01T23:31Z/23:34Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "2a3df1f2-fb29-4c5b-8c3d-f63289cd4afc",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Traditional Algarve character: carob farmer (2026/12/01/cast-10/), high 2k 16:9, one take",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; 16.00 for the eight by the balance (7,319.12 to 7,303.12)."
+    },
+    {
+      "time": "2026-12-01T23:31Z/23:34Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "b75f9e0a-fb47-40f8-9010-476b295bbc8e",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Traditional Algarve character: farm woman with oranges (2026/12/01/cast-11/), high 2k 16:9, one take",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; 16.00 for the eight by the balance (7,319.12 to 7,303.12)."
+    },
+    {
+      "time": "2026-12-01T23:31Z/23:34Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "9186d816-0df4-440f-b727-c6db03d1d2c9",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Traditional Algarve character: fisherman mending nets (2026/12/01/cast-12/), high 2k 16:9, one take",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; 16.00 for the eight by the balance (7,319.12 to 7,303.12)."
+    },
+    {
+      "time": "2026-12-01T23:31Z/23:34Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "22443c22-6714-4265-9b2c-96d26afec8a1",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Traditional Algarve character: octopus fisherman (2026/12/01/cast-13/), high 2k 16:9, one take",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; 16.00 for the eight by the balance (7,319.12 to 7,303.12)."
+    },
+    {
+      "time": "2026-12-01T23:31Z/23:34Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "4969d269-1289-499d-bc61-a69c8000d5be",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Traditional Algarve character: shellfish harvester (2026/12/01/cast-14/), high 2k 16:9, one take",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; 16.00 for the eight by the balance (7,319.12 to 7,303.12)."
+    },
+    {
+      "time": "2026-12-01T23:31Z/23:34Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "fa9ce7cc-2fbd-4660-bba0-21fdf96b9281",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Traditional Algarve character: folk dancer (2026/12/01/cast-15/), high 2k 16:9, one take",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; 16.00 for the eight by the balance (7,319.12 to 7,303.12)."
+    },
+    {
+      "time": "2026-12-01T23:31Z/23:34Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "dc555e1f-e1ec-4b93-becc-59d304c3516a",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Traditional Algarve character: accordion player (2026/12/01/cast-16/), high 2k 16:9, one take",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; 16.00 for the eight by the balance (7,319.12 to 7,303.12)."
+    },
+    {
+      "time": "2026-12-01T23:31Z/23:34Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "10219231-69d6-4617-aeb9-4ad199932f0d",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "556k0zqh",
+      "what": "Traditional Algarve character: corridinho couple (2026/12/01/cast-17/), high 2k 16:9, one take",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; 16.00 for the eight by the balance (7,319.12 to 7,303.12)."
     }
   ],
   "claims": [
