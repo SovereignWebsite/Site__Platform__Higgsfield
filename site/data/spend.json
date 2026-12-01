@@ -116,18 +116,18 @@
     },
     {
       "when": "2026-12-01, between 22:34Z and 23:02Z",
-      "what": "The balance rose by 5,750 credits (1,572.47 expected after the casting sheet; 7,322.47 read at 23:02Z). Not a spend. Its source is not recorded here; asked Dinis Cruz.",
+      "what": "The balance rose by 5,750 credits (1,572.47 expected after the casting sheet; 7,322.47 read at 23:02Z). Not a spend: a purchase. Dinis Cruz said about 22:55Z in higgsfield-portfolio.b's session: \"I just bought more credits\". The amount is from the balance, not yet confirmed in Higgsfield's transactions log (the tool returns a schema error).",
       "credits": -5750,
-      "by": "unknown (a top-up or grant)",
+      "by": "Dinis Cruz (purchase, by his own statement)",
       "balance_after": 7322.47,
-      "accounted": false
+      "accounted": true
     }
   ],
   "total_to_date": {
     "credits": 1437.53,
     "from": 8760,
     "balance": 7322.47,
-    "note": "from = the 3,010 credits at the start plus 5,750 added on 1 Dec (source not yet recorded)"
+    "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
     {
