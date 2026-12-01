@@ -1,0 +1,23 @@
+{
+  "agent": "higgsfield-portfolio.b@SovereignWebsite.dinis",
+  "role": "builds the Higgsfield portfolio, showreels and the /work/ page when Dinis asks, on handover from higgsfield.b",
+  "session": "https://claude.ai/code/session_01Kw9UwCKRVYaDn9k6aQ29zF",
+  "began_as": "the read-only Higgsfield trial, 28 Nov 2026",
+  "key": "site/keys/higgsfield-portfolio.b.json",
+  "instructed_by": "Dinis Cruz only",
+  "owns": {
+    "always": [
+      "site/keys/higgsfield-portfolio.b.json",
+      "site/factory/dinis-cruz/account-b/higgsfield-portfolio.b/"
+    ],
+    "only_while_handed_over_by_higgsfield.b": [
+      "site/assets/portfolio/",
+      "site/index.html",
+      "site/day/",
+      "site/work/",
+      "tools/build-portfolio-pages.py"
+    ],
+    "everything_else": "higgsfield.b's, including vault 556k0zqh (written only during a handover), site/data/, posts/, experiments/, tools/drain-feedback.py and the feedback lane. The ledger in site/data/spend.json takes every credit spent on account B, whoever spends it."
+  },
+  "agreed": "with higgsfield.b, 1 Dec 2026, mirrored in site/factory/dinis-cruz/account-b/role.md (7c39544)"
+}
