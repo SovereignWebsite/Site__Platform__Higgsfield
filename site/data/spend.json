@@ -145,12 +145,28 @@
       "by": "higgsfield-portfolio.b",
       "balance_after": 7303.12,
       "accounted": true
+    },
+    {
+      "when": "2026-12-01T23:46Z",
+      "what": "SR-13 English narration retakes fitted to the timing window (text2speech_v2, the SR-13 run). 1.35 by the balance (7,303.12 to 7,301.77). Rows follow when the run reports.",
+      "credits": 1.35,
+      "by": "higgsfield.b (SR-13 run)",
+      "balance_after": 7301.77,
+      "accounted": true
+    },
+    {
+      "when": "2026-12-01T23:47Z/23:57Z",
+      "what": "Round 8, Algarve presenters read the news, by higgsfield-portfolio.b at Dinis Cruz's word in its session: eight talking-head videos of five Algarve characters (the farmer on Seedance 2.5, Wan 2.7, MAGI-2 and Intone; four others on Seedance 2.5 at 480p) reading the PrompTugal.news standfirst in European Portuguese. Quotes 309, balance 309. Their voice lines were made on the ElevenLabs account (not Higgsfield; 882 ElevenLabs credits) with five professional library voices, which are usually clones of real voice actors; publishing them waits on Dinis. Seedance, MAGI-2 and Intone re-voiced the lines themselves; only Wan 2.7 kept the recording.",
+      "credits": 309,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 6992.77,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 1456.88,
+    "credits": 1767.23,
     "from": 8760,
-    "balance": 7303.12,
+    "balance": 6992.77,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -1946,6 +1962,118 @@
       "what": "Traditional Algarve character: corridinho couple (2026/12/01/cast-17/), high 2k 16:9, one take",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; 16.00 for the eight by the balance (7,319.12 to 7,303.12)."
+    },
+    {
+      "time": "2026-12-01T23:47Z/23:57Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "05efc54e-5184-4d7d-a36e-880f0e5e8e6e",
+      "model": "seedance_2_5",
+      "credits": 45,
+      "vault": "556k0zqh",
+      "what": "Algarve presenter reads the PrompTugal.news standfirst in European Portuguese: the farmer (cast-10), seedance_2_5 480p 15 s (2026/12/01/news-01/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; quoted. The eight sum to 309, exactly the balance's fall (7,301.77 to 6,992.77)."
+    },
+    {
+      "time": "2026-12-01T23:47Z/23:57Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "ecab4987-0c1b-4a68-ac2e-5645ccb93760",
+      "model": "wan2_7",
+      "credits": 37.5,
+      "vault": "556k0zqh",
+      "what": "Algarve presenter reads the PrompTugal.news standfirst in European Portuguese: the farmer (cast-10), wan2_7 1080p 15 s (2026/12/01/news-02/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; quoted. The eight sum to 309, exactly the balance's fall (7,301.77 to 6,992.77)."
+    },
+    {
+      "time": "2026-12-01T23:47Z/23:57Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "beb20ea7-21b5-4eb5-81d6-b987fec6284c",
+      "model": "magi_2",
+      "credits": 37.5,
+      "vault": "556k0zqh",
+      "what": "Algarve presenter reads the PrompTugal.news standfirst in European Portuguese: the farmer (cast-10), magi_2 1080p 15 s (2026/12/01/news-03/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; quoted. The eight sum to 309, exactly the balance's fall (7,301.77 to 6,992.77)."
+    },
+    {
+      "time": "2026-12-01T23:47Z/23:57Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "975d53d5-168e-4c38-9e4e-aab75b928274",
+      "model": "intone",
+      "credits": 51,
+      "vault": "556k0zqh",
+      "what": "Algarve presenter reads the PrompTugal.news standfirst in European Portuguese: the farmer (cast-10), intone 480p (2026/12/01/news-04/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; quoted. The eight sum to 309, exactly the balance's fall (7,301.77 to 6,992.77)."
+    },
+    {
+      "time": "2026-12-01T23:47Z/23:57Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "8b6f3b59-f13d-49ed-b7f0-0673a08daf7f",
+      "model": "seedance_2_5",
+      "credits": 30,
+      "vault": "556k0zqh",
+      "what": "Algarve presenter reads the PrompTugal.news standfirst in European Portuguese: cast-11, 12, 13 or 14, seedance_2_5 480p 10 s (2026/12/01/news-05/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; quoted. The eight sum to 309, exactly the balance's fall (7,301.77 to 6,992.77)."
+    },
+    {
+      "time": "2026-12-01T23:47Z/23:57Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "a7fece34-e528-48bd-a7d6-983baef63694",
+      "model": "seedance_2_5",
+      "credits": 42,
+      "vault": "556k0zqh",
+      "what": "Algarve presenter reads the PrompTugal.news standfirst in European Portuguese: cast-11, 12, 13 or 14, seedance_2_5 480p 14 s (2026/12/01/news-06/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; quoted. The eight sum to 309, exactly the balance's fall (7,301.77 to 6,992.77)."
+    },
+    {
+      "time": "2026-12-01T23:47Z/23:57Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "debac0c2-d1e5-40ad-b550-cc3bdfa2f43c",
+      "model": "seedance_2_5",
+      "credits": 33,
+      "vault": "556k0zqh",
+      "what": "Algarve presenter reads the PrompTugal.news standfirst in European Portuguese: cast-11, 12, 13 or 14, seedance_2_5 480p 11 s (2026/12/01/news-07/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; quoted. The eight sum to 309, exactly the balance's fall (7,301.77 to 6,992.77)."
+    },
+    {
+      "time": "2026-12-01T23:47Z/23:57Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "72560975-8eb1-4fdb-815f-fa91469f9534",
+      "model": "seedance_2_5",
+      "credits": 33,
+      "vault": "556k0zqh",
+      "what": "Algarve presenter reads the PrompTugal.news standfirst in European Portuguese: cast-11, 12, 13 or 14, seedance_2_5 480p 11 s (2026/12/01/news-08/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; quoted. The eight sum to 309, exactly the balance's fall (7,301.77 to 6,992.77)."
     }
   ],
   "claims": [
