@@ -97,12 +97,20 @@
       "by": "higgsfield-portfolio.b",
       "balance_after": 1655.72,
       "accounted": true
+    },
+    {
+      "when": "2026-12-01T22:24Z/22:34Z",
+      "what": "SR-13 for higgsfield.c: the Higgsfield Explainer workflow, 30 s, 16:9: five Seedream 5.5 stills (5), three MiniMax H3 10 s 2K blocks (60), three ElevenLabs narration lines (2.25). Stopped before assembly: the narration missed the workflow's timing gate, and one take means no retry. Quotes 67.25; the balance fell to 1,588.47, which closes with the other agents' spend logged above.",
+      "credits": 67.25,
+      "by": "higgsfield.b",
+      "balance_after": 1588.47,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 1354.28,
+    "credits": 1421.53,
     "from": 3010,
-    "balance": 1655.72
+    "balance": 1588.47
   },
   "jobs": [
     {
@@ -1505,6 +1513,160 @@
       "what": "Showreel 2: one of six narration lines",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b on 1 Dec (19:56Z) with short job ids; the six lines cost 4.14 together, by the balance (1,659.86 to 1,655.72), not split per job."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "50966321-44ad-41b6-921b-0151cd7364e1",
+      "model": "seedream_5_5",
+      "credits": 1,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): style key, Isometric Flat Vector, navy/amber/teal",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "5461d2e7-b138-428e-9171-7d90d9ba8155",
+      "model": "seedream_5_5",
+      "credits": 1,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): location: grid plaza",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "b0dffac0-13c1-46db-bc3c-f54e467c3479",
+      "model": "seedream_5_5",
+      "credits": 1,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): location: archive hall",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "6d7c554e-7e0c-4539-87ce-c74059f9beb9",
+      "model": "seedream_5_5",
+      "credits": 1,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): location: domain zones",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "61159b24-ef78-405d-bbd9-dff3f6cffede",
+      "model": "seedream_5_5",
+      "credits": 1,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): prop: three amber hexagon tiles",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "95c4c2f7-dffd-4cdc-9665-4ec44f642374",
+      "model": "minimax_h3",
+      "credits": 20,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): block 1, 10 s 2K",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "0593aced-8aff-4bee-a406-d55e0c5b6843",
+      "model": "minimax_h3",
+      "credits": 20,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): block 2, 10 s 2K",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "d05fb80c-5bc6-44ab-8003-8c2538d2ef77",
+      "model": "minimax_h3",
+      "credits": 20,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): block 3, 10 s 2K",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "7a02a7ba-377e-4003-8b78-29797168e5e6",
+      "model": "text2speech_v2 (elevenlabs, voice Cillian)",
+      "credits": 0.75,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): narration line 1",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "6c1e137e-7259-41e2-8ac4-27b693b69539",
+      "model": "text2speech_v2 (elevenlabs, voice Cillian)",
+      "credits": 0.75,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): narration line 2",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
+    },
+    {
+      "time": "2026-12-01T22:24Z/22:34Z",
+      "request_id": "SR-13",
+      "agent": "higgsfield.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "1018bbef-96f6-4920-a494-d1c7089ec578",
+      "model": "text2speech_v2 (elevenlabs, voice Cillian)",
+      "credits": 0.75,
+      "vault": "dc25nk5g",
+      "what": "SR-13 Explainer (faceless-video workflow, internal): narration line 3",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted. Run stopped before assembly: the three narration takes missed the workflow's timing gate and retries were not allowed, so no final video yet."
     }
   ],
   "claims": [
@@ -1633,15 +1795,6 @@
       "lapses": "2026-11-30T03:25Z if no job id",
       "note": null,
       "state": "not run: Vibe Motion is not offered through the connector"
-    },
-    {
-      "request_id": "SR-13",
-      "claimed_by": "higgsfield.b",
-      "claimed_at": "2026-11-29T03:25Z",
-      "brief": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield-showreel/briefs/SR-13.md",
-      "lapses": "2026-11-30T03:25Z if no job id",
-      "note": null,
-      "state": "running: faceless-video Explainer workflow (requests.json fd7e524)"
     },
     {
       "request_id": "SR-14",
