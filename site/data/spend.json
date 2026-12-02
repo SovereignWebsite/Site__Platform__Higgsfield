@@ -233,12 +233,20 @@
       "by": "higgsfield-portfolio.b",
       "balance_after": 5889.77,
       "accounted": true
+    },
+    {
+      "when": "2026-12-02T04:00Z/04:10Z",
+      "what": "End-card gags for the news shorts, by higgsfield-portfolio.b at Dinis Cruz's request: five silent 4 s Seedance 2.5 clips, one per story (not the payment desk). 60 by the balance (5,889.77 to 5,829.77). Dinis to pick.",
+      "credits": 60,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 5829.77,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 2870.23,
+    "credits": 2930.23,
     "from": 8760,
-    "balance": 5889.77,
+    "balance": 5829.77,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -2790,6 +2798,76 @@
       "what": "News-reading experiment in English with a Portuguese accent, 10 s, omni reference, 480p with audio (kept as 2026/12/02/news-en-*, at Dinis Cruz's word)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b after submission (a quote-first notice crossed in the post), at Dinis Cruz's request (\"can you do the english version ... Portuguese speaking English\"); 3 a second; the six sum to 207, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T04:00Z/04:10Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "8ffbe1d4-46a1-4ac2-8426-11bd4f385421",
+      "model": "seedance_2_5",
+      "credits": 12,
+      "vault": null,
+      "what": "End-card gag for a news short: farmer riding the weeding robot, 4 s silent, omni reference, 480p (not yet in the vault; Dinis to pick)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request (\"a little clip of a couple of seconds with something really funny\"); the five sum to 60, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T04:00Z/04:10Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "10be08b3-1e3d-43b7-a2b9-8da6d0b8b12b",
+      "model": "seedance_2_5",
+      "credits": 12,
+      "vault": null,
+      "what": "End-card gag for a news short: farm woman with an orange abacus, 4 s silent, omni reference, 480p (not yet in the vault; Dinis to pick)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request (\"a little clip of a couple of seconds with something really funny\"); the five sum to 60, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T04:00Z/04:10Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "16a428b9-2141-48d5-bb17-520ab051769d",
+      "model": "seedance_2_5",
+      "credits": 12,
+      "vault": null,
+      "what": "End-card gag for a news short: fisherman douses the grill, sardine, 4 s silent, omni reference, 480p (not yet in the vault; Dinis to pick)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request (\"a little clip of a couple of seconds with something really funny\"); the five sum to 60, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T04:00Z/04:10Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "9e24d5bf-71f5-46cb-a1ba-7b7021371005",
+      "model": "seedance_2_5",
+      "credits": 12,
+      "vault": null,
+      "what": "End-card gag for a news short: harvester splashed by a fish, 4 s silent, omni reference, 480p (not yet in the vault; Dinis to pick)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request (\"a little clip of a couple of seconds with something really funny\"); the five sum to 60, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T04:00Z/04:10Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "97d894ab-6fca-4a37-aaca-814a380f4313",
+      "model": "seedance_2_5",
+      "credits": 12,
+      "vault": null,
+      "what": "End-card gag for a news short: farm woman scolds the cash machine, 4 s silent, omni reference, 480p (not yet in the vault; Dinis to pick)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request (\"a little clip of a couple of seconds with something really funny\"); the five sum to 60, the balance's fall."
     }
   ],
   "claims": [
