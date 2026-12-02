@@ -185,12 +185,20 @@
       "by": "higgsfield-portfolio.b",
       "balance_after": 6564.77,
       "accounted": true
+    },
+    {
+      "when": "2026-12-02T01:15Z/01:36Z",
+      "what": "Round 11, Seedance retries of showreel lines I and A1 (three takes) by higgsfield-portfolio.b, at Dinis Cruz's request in its session. 66 by the balance (6,564.77 to 6,498.77). Dinis to choose which to swap in.",
+      "credits": 66,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 6498.77,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 2195.23,
+    "credits": 2261.23,
     "from": 8760,
-    "balance": 6564.77,
+    "balance": 6498.77,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -2364,6 +2372,48 @@
       "what": "One clip per script line, PrompTugal.news showreel: line-j-harvester, 4 s, 480p 16:9 (2026/12/02/line-j-harvester/)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session (\"yes ... to them all\"); 3 credits a second; the eleven sum to 198, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T01:15Z/01:36Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "ec38dc5d-4c91-497d-9d00-c0195c40e385",
+      "model": "seedance_2_5",
+      "credits": 12,
+      "vault": null,
+      "what": "Showreel line I harvester retry, 4 s 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b: retries Dinis asked for in its session; the three sum to 66, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T01:15Z/01:36Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "25846b28-58e2-422b-9a1b-e1614e627bbe",
+      "model": "seedance_2_5",
+      "credits": 27,
+      "vault": null,
+      "what": "Showreel line A1 farmer retry a, 9 s 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b: retries Dinis asked for in its session; the three sum to 66, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T01:15Z/01:36Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "2b45a164-035d-4e46-912e-3a0ff212752b",
+      "model": "seedance_2_5",
+      "credits": 27,
+      "vault": null,
+      "what": "Showreel line A1 farmer retry b, 9 s 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b: retries Dinis asked for in its session; the three sum to 66, the balance's fall."
     }
   ],
   "claims": [
