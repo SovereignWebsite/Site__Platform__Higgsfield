@@ -265,12 +265,20 @@
       "by": "higgsfield-portfolio.b",
       "balance_after": 5706.77,
       "accounted": true
+    },
+    {
+      "when": "2026-12-02T12:30Z/12:54Z",
+      "what": "Three variations of the Monchique end-card gag, by higgsfield-portfolio.b at Dinis Cruz's request (the abacus take was hard to read and leaned on a stereotype; the characters should be the clever ones). Three Seedance 2.5 480p 5 s silent clips. 45 by the balance (5,706.77 to 5,661.77).",
+      "credits": 45,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 5661.77,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 3053.23,
+    "credits": 3098.23,
     "from": 8760,
-    "balance": 5706.77,
+    "balance": 5661.77,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -2948,6 +2956,48 @@
       "what": "Portuguese anchor remake: farm woman, Monchique, 12 s, 480p with the approved Portuguese audio (awaiting Dinis Cruz's word on replacing news-pt-anchor-farmwoman-monchique)",
       "judgement": null,
       "higgsfield_b_note": "Quoted 36, at Dinis Cruz's request; balance 5,742.77 to 5,706.77."
+    },
+    {
+      "time": "2026-12-02T12:30Z/12:54Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "f6830416-990d-40a6-91c2-2d6f48a9c209",
+      "model": "seedance_2_5",
+      "credits": 15,
+      "vault": null,
+      "what": "Monchique end-card gag variation, 5 s, 480p, silent (awaiting Dinis Cruz's pick)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported 45 for the three; balance 5,706.77 to 5,661.77, checked against the live balance."
+    },
+    {
+      "time": "2026-12-02T12:30Z/12:54Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "441605f8-f174-4362-bada-e55d47647aca",
+      "model": "seedance_2_5",
+      "credits": 15,
+      "vault": null,
+      "what": "Monchique end-card gag variation, 5 s, 480p, silent (awaiting Dinis Cruz's pick)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported 45 for the three; balance 5,706.77 to 5,661.77, checked against the live balance."
+    },
+    {
+      "time": "2026-12-02T12:30Z/12:54Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "adc549fc-3df9-4458-9dfb-a08f06ecf41d",
+      "model": "seedance_2_5",
+      "credits": 15,
+      "vault": null,
+      "what": "Monchique end-card gag variation, 5 s, 480p, silent (awaiting Dinis Cruz's pick)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported 45 for the three; balance 5,706.77 to 5,661.77, checked against the live balance."
     }
   ],
   "claims": [
