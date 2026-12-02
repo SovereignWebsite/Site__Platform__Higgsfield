@@ -2432,8 +2432,8 @@
       "job_id": "c2f63934-915c-481e-b147-71328038a323",
       "model": "seedance_2_5",
       "credits": 15,
-      "vault": null,
-      "what": "Showreel H1 farmer retry, with audio cut from the approved A1 recording, 5 s 480p",
+      "vault": "556k0zqh",
+      "what": "Showreel H1 farmer retry, with audio cut from the approved A1 recording, 5 s 480p (kept as line-h1-farmer)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; group scenes quoted 18 (estimate_video_cost), H1 at 3 a second; the four sum to 69, the balance's fall."
     },
@@ -2447,7 +2447,7 @@
       "model": "seedance_2_5",
       "credits": 18,
       "vault": null,
-      "what": "Showreel closing scene: four together waving in a village street, silent, 6 s 480p",
+      "what": "Showreel closing scene: four together waving in a village street, silent, 6 s 480p (not kept; only in Higgsfield's history)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; group scenes quoted 18 (estimate_video_cost), H1 at 3 a second; the four sum to 69, the balance's fall."
     },
@@ -2460,8 +2460,8 @@
       "job_id": "e39bcf94-f651-41dc-b3eb-fcaac03052f9",
       "model": "seedance_2_5",
       "credits": 18,
-      "vault": null,
-      "what": "Showreel closing scene: four chatting at a cafe table then waving, silent, 6 s 480p",
+      "vault": "556k0zqh",
+      "what": "Showreel closing scene: four chatting at a cafe table then waving, silent, 6 s 480p (kept as close-four-cafe)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; group scenes quoted 18 (estimate_video_cost), H1 at 3 a second; the four sum to 69, the balance's fall."
     },
@@ -2474,8 +2474,8 @@
       "job_id": "35e4737f-af91-4598-b668-5795d275aa5b",
       "model": "seedance_2_5",
       "credits": 18,
-      "vault": null,
-      "what": "Showreel closing scene: four walking the harbour quay then waving, silent, 6 s 480p",
+      "vault": "556k0zqh",
+      "what": "Showreel closing scene: four walking the harbour quay then waving, silent, 6 s 480p (kept as close-four-quay, Dinis's favourite)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; group scenes quoted 18 (estimate_video_cost), H1 at 3 a second; the four sum to 69, the balance's fall."
     }
