@@ -161,12 +161,20 @@
       "by": "higgsfield-portfolio.b",
       "balance_after": 6992.77,
       "accounted": true
+    },
+    {
+      "when": "2026-12-02T00:45Z/00:51Z",
+      "what": "Round 9, reels for the PrompTugal.news showreel, by higgsfield-portfolio.b at Dinis Cruz's word in its session, keeping the earlier voices: four Seedance 2.5 talking heads of the Algarve presenters and three silent 5 s cutaways (480p). Quotes 228, balance 228. Voice lines on the ElevenLabs account (817 ElevenLabs credits), professional library voices. Read by b.showreel from vault 556k0zqh.",
+      "credits": 228,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 6764.77,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 1767.23,
+    "credits": 1995.23,
     "from": 8760,
-    "balance": 6992.77,
+    "balance": 6764.77,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -2074,6 +2082,104 @@
       "what": "Algarve presenter reads the PrompTugal.news standfirst in European Portuguese: cast-11, 12, 13 or 14, seedance_2_5 480p 11 s (2026/12/01/news-08/)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session; quoted. The eight sum to 309, exactly the balance's fall (7,301.77 to 6,992.77)."
+    },
+    {
+      "time": "2026-12-02T00:45Z/00:51Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "9793b1d8-0c23-4748-b862-8b4d27c0cbba",
+      "model": "seedance_2_5",
+      "credits": 36,
+      "vault": "556k0zqh",
+      "what": "PrompTugal.news showreel reel: farmer, 12 s, 480p 16:9 (2026/12/02/reel-farmer/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session (\"can you proceed with creating those clips\", keeping the earlier voices); quoted; the seven sum to 228, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T00:45Z/00:51Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "225c1b30-3357-452c-8e61-1eb65113e712",
+      "model": "seedance_2_5",
+      "credits": 39,
+      "vault": "556k0zqh",
+      "what": "PrompTugal.news showreel reel: farm woman, 13 s, 480p 16:9 (2026/12/02/reel-farmwoman/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session (\"can you proceed with creating those clips\", keeping the earlier voices); quoted; the seven sum to 228, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T00:45Z/00:51Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "7e09abc0-0a1d-4101-856c-ac60ac2dc65d",
+      "model": "seedance_2_5",
+      "credits": 39,
+      "vault": "556k0zqh",
+      "what": "PrompTugal.news showreel reel: fisherman, 13 s, 480p 16:9 (2026/12/02/reel-fisherman/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session (\"can you proceed with creating those clips\", keeping the earlier voices); quoted; the seven sum to 228, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T00:45Z/00:51Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "cd982d2d-3ad5-4ca0-9972-23aa4fe730e3",
+      "model": "seedance_2_5",
+      "credits": 69,
+      "vault": "556k0zqh",
+      "what": "PrompTugal.news showreel reel: shellfish harvester, 23 s, 480p 16:9 (2026/12/02/reel-harvester/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session (\"can you proceed with creating those clips\", keeping the earlier voices); quoted; the seven sum to 228, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T00:45Z/00:51Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "d9219020-4052-4328-aa93-df4db565d59b",
+      "model": "seedance_2_5",
+      "credits": 15,
+      "vault": "556k0zqh",
+      "what": "PrompTugal.news showreel reel: corridinho couple cutaway, 5 s silent, 480p 16:9 (2026/12/02/reel-couple/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session (\"can you proceed with creating those clips\", keeping the earlier voices); quoted; the seven sum to 228, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T00:45Z/00:51Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "3ddbac32-53b2-4b4b-905d-b11c2a01d2a0",
+      "model": "seedance_2_5",
+      "credits": 15,
+      "vault": "556k0zqh",
+      "what": "PrompTugal.news showreel reel: folk dancer cutaway, 5 s silent, 480p 16:9 (2026/12/02/reel-dancer/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session (\"can you proceed with creating those clips\", keeping the earlier voices); quoted; the seven sum to 228, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T00:45Z/00:51Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "68381d7c-a22a-47bc-9f3d-a2032a405e4f",
+      "model": "seedance_2_5",
+      "credits": 15,
+      "vault": "556k0zqh",
+      "what": "PrompTugal.news showreel reel: accordion cutaway, 5 s silent, 480p 16:9 (2026/12/02/reel-accordion/)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word in its session (\"can you proceed with creating those clips\", keeping the earlier voices); quoted; the seven sum to 228, the balance's fall."
     }
   ],
   "claims": [
