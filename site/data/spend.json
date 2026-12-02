@@ -209,12 +209,20 @@
       "by": "higgsfield-portfolio.b",
       "balance_after": 6393.77,
       "accounted": true
+    },
+    {
+      "when": "2026-12-02T02:50Z/03:04Z",
+      "what": "Opening-scene experiments 2, by higgsfield-portfolio.b at Dinis Cruz's word: a doorway and a Ria Formosa sunrise with the four presenters (6 s each), and a one-by-one welcome (four 4 s clips). Seedance 2.5 omni reference, 480p, silent. 84 by the balance (6,393.77 to 6,309.77). Dinis to choose.",
+      "credits": 84,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 6309.77,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 2366.23,
+    "credits": 2450.23,
     "from": 8760,
-    "balance": 6393.77,
+    "balance": 6309.77,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -2514,6 +2522,90 @@
       "what": "Showreel opening scene \"come aboard\" (boat on the quay): the four presenters, 6 s silent, omni reference, 480p (not yet in the vault; Dinis to choose)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; quoted 18; the two sum to 36, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T02:50Z/03:04Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "bb25571a-e4aa-4a2f-b066-404e88d06822",
+      "model": "seedance_2_5",
+      "credits": 18,
+      "vault": null,
+      "what": "Showreel opening-scene experiment: doorway, four together, 6 s, silent, omni reference, 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word (\"yes can you do those 3 next experiments\"); the six sum to 84, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T02:50Z/03:04Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "dda576e8-3524-4e70-a915-5f562e3ad5b2",
+      "model": "seedance_2_5",
+      "credits": 18,
+      "vault": null,
+      "what": "Showreel opening-scene experiment: Ria Formosa sunrise, four together, 6 s, silent, omni reference, 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word (\"yes can you do those 3 next experiments\"); the six sum to 84, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T02:50Z/03:04Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "a541e455-9947-4b1c-a928-cc7ae45c1740",
+      "model": "seedance_2_5",
+      "credits": 12,
+      "vault": null,
+      "what": "Showreel opening-scene experiment: one-by-one welcome, farmer, 4 s, silent, omni reference, 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word (\"yes can you do those 3 next experiments\"); the six sum to 84, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T02:50Z/03:04Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "af63ca49-5fa8-4e91-8ad3-58557428b3b8",
+      "model": "seedance_2_5",
+      "credits": 12,
+      "vault": null,
+      "what": "Showreel opening-scene experiment: one-by-one welcome, farm woman, 4 s, silent, omni reference, 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word (\"yes can you do those 3 next experiments\"); the six sum to 84, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T02:50Z/03:04Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "312e40c7-e803-422f-bf32-dd4c35c01d20",
+      "model": "seedance_2_5",
+      "credits": 12,
+      "vault": null,
+      "what": "Showreel opening-scene experiment: one-by-one welcome, fisherman, 4 s, silent, omni reference, 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word (\"yes can you do those 3 next experiments\"); the six sum to 84, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T02:50Z/03:04Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "f80f3c2f-d123-4f4b-9f78-4ec9a1013c35",
+      "model": "seedance_2_5",
+      "credits": 12,
+      "vault": null,
+      "what": "Showreel opening-scene experiment: one-by-one welcome, harvester, 4 s, silent, omni reference, 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's word (\"yes can you do those 3 next experiments\"); the six sum to 84, the balance's fall."
     }
   ],
   "claims": [
