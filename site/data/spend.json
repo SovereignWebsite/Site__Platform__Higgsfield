@@ -201,12 +201,20 @@
       "by": "higgsfield-portfolio.b",
       "balance_after": 6429.77,
       "accounted": true
+    },
+    {
+      "when": "2026-12-02T02:30Z/02:50Z",
+      "what": "Two silent 6 s opening-scene ideas with the four Algarve presenters, by higgsfield-portfolio.b at Dinis Cruz's request: Seedance 2.5 omni reference, 480p. 36 by the balance (6,429.77 to 6,393.77). Dinis to choose.",
+      "credits": 36,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 6393.77,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 2330.23,
+    "credits": 2366.23,
     "from": 8760,
-    "balance": 6429.77,
+    "balance": 6393.77,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -2478,6 +2486,34 @@
       "what": "Showreel closing scene: four walking the harbour quay then waving, silent, 6 s 480p (kept as close-four-quay, Dinis's favourite)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; group scenes quoted 18 (estimate_video_cost), H1 at 3 a second; the four sum to 69, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T02:30Z/02:50Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "22150829-220a-4b29-ad87-9384f7648ef8",
+      "model": "seedance_2_5",
+      "credits": 18,
+      "vault": null,
+      "what": "Showreel opening scene \"come with us\" (village street): the four presenters, 6 s silent, omni reference, 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; quoted 18; the two sum to 36, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T02:30Z/02:50Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "349127ee-9774-4c6e-b0f8-c835b06864cf",
+      "model": "seedance_2_5",
+      "credits": 18,
+      "vault": null,
+      "what": "Showreel opening scene \"come aboard\" (boat on the quay): the four presenters, 6 s silent, omni reference, 480p (not yet in the vault; Dinis to choose)",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; quoted 18; the two sum to 36, the balance's fall."
     }
   ],
   "claims": [
