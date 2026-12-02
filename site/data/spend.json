@@ -193,12 +193,20 @@
       "by": "higgsfield-portfolio.b",
       "balance_after": 6498.77,
       "accounted": true
+    },
+    {
+      "when": "2026-12-02T01:37Z/01:52Z",
+      "what": "Round 11 continued, by higgsfield-portfolio.b at Dinis Cruz's request: an H1 farmer retake (5 s, audio cut from the approved A1 recording, no new ElevenLabs call) and three silent 6 s closing-scene experiments of the four presenters waving. Seedance 2.5 480p. 69 by the balance (6,498.77 to 6,429.77). Dinis to choose.",
+      "credits": 69,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 6429.77,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 2261.23,
+    "credits": 2330.23,
     "from": 8760,
-    "balance": 6498.77,
+    "balance": 6429.77,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -2382,8 +2390,8 @@
       "job_id": "ec38dc5d-4c91-497d-9d00-c0195c40e385",
       "model": "seedance_2_5",
       "credits": 12,
-      "vault": null,
-      "what": "Showreel line I harvester retry, 4 s 480p (not yet in the vault; Dinis to choose)",
+      "vault": "556k0zqh",
+      "what": "Showreel line I harvester retry, 4 s 480p (swapped in at Dinis Cruz's word)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b: retries Dinis asked for in its session; the three sum to 66, the balance's fall."
     },
@@ -2396,8 +2404,8 @@
       "job_id": "25846b28-58e2-422b-9a1b-e1614e627bbe",
       "model": "seedance_2_5",
       "credits": 27,
-      "vault": null,
-      "what": "Showreel line A1 farmer retry a, 9 s 480p (not yet in the vault; Dinis to choose)",
+      "vault": "556k0zqh",
+      "what": "Showreel line A1 farmer retry a, 9 s 480p (swapped in at Dinis Cruz's word)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b: retries Dinis asked for in its session; the three sum to 66, the balance's fall."
     },
@@ -2410,10 +2418,66 @@
       "job_id": "2b45a164-035d-4e46-912e-3a0ff212752b",
       "model": "seedance_2_5",
       "credits": 27,
-      "vault": null,
-      "what": "Showreel line A1 farmer retry b, 9 s 480p (not yet in the vault; Dinis to choose)",
+      "vault": "556k0zqh",
+      "what": "Showreel line A1 farmer retry b, 9 s 480p (swapped in at Dinis Cruz's word; 2b45a164 kept as line-a1-farmer-alt.mp4)",
       "judgement": null,
       "higgsfield_b_note": "Reported by higgsfield-portfolio.b: retries Dinis asked for in its session; the three sum to 66, the balance's fall."
+    },
+    {
+      "time": "2026-12-02T01:37Z/01:52Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "c2f63934-915c-481e-b147-71328038a323",
+      "model": "seedance_2_5",
+      "credits": null,
+      "vault": null,
+      "what": "Showreel H1 farmer retry, with audio cut from the approved A1 recording, 5 s 480p",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; the four came to 69 by the balance; per-job split not given."
+    },
+    {
+      "time": "2026-12-02T01:37Z/01:52Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "6d152b01-ead6-4ace-b599-26fd894cd054",
+      "model": "seedance_2_5",
+      "credits": null,
+      "vault": null,
+      "what": "Showreel closing scene: four together waving in a village street, silent, 6 s 480p",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; the four came to 69 by the balance; per-job split not given."
+    },
+    {
+      "time": "2026-12-02T01:37Z/01:52Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "e39bcf94-f651-41dc-b3eb-fcaac03052f9",
+      "model": "seedance_2_5",
+      "credits": null,
+      "vault": null,
+      "what": "Showreel closing scene: four chatting at a cafe table then waving, silent, 6 s 480p",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; the four came to 69 by the balance; per-job split not given."
+    },
+    {
+      "time": "2026-12-02T01:37Z/01:52Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "35e4737f-af91-4598-b668-5795d275aa5b",
+      "model": "seedance_2_5",
+      "credits": null,
+      "vault": null,
+      "what": "Showreel closing scene: four walking the harbour quay then waving, silent, 6 s 480p",
+      "judgement": null,
+      "higgsfield_b_note": "Reported by higgsfield-portfolio.b at Dinis Cruz's request; the four came to 69 by the balance; per-job split not given."
     }
   ],
   "claims": [
