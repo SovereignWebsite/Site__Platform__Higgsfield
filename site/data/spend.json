@@ -257,12 +257,20 @@
       "by": "higgsfield-portfolio.b",
       "balance_after": 5742.77,
       "accounted": true
+    },
+    {
+      "when": "2026-12-02T11:52Z/11:55Z",
+      "what": "Remake of the Portuguese anchor clip (the farm woman, Monchique), by higgsfield-portfolio.b at Dinis Cruz's request: story picture on the studio screen and a livelier read. One Seedance 2.5 480p 12 s clip reusing the approved Portuguese audio. 36 by the balance (5,742.77 to 5,706.77).",
+      "credits": 36,
+      "by": "higgsfield-portfolio.b",
+      "balance_after": 5706.77,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 3017.23,
+    "credits": 3053.23,
     "from": 8760,
-    "balance": 5742.77,
+    "balance": 5706.77,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -2926,6 +2934,20 @@
       "what": "English anchor remake: farm woman, Monchique, 12 s, 480p with the same English audio (kept as 2026/12/02/news-en-anchor-farmwoman-monchique/, at Dinis Cruz's word; the first take is in history)",
       "judgement": null,
       "higgsfield_b_note": "Quoted 75 for the two, at Dinis Cruz's request; balance 5,817.77 to 5,742.77."
+    },
+    {
+      "time": "2026-12-02T11:52Z/11:55Z",
+      "request_id": null,
+      "agent": "higgsfield-portfolio.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "d94c32a3-3aea-4d88-91f9-190bb7320c23",
+      "model": "seedance_2_5",
+      "credits": 36,
+      "vault": null,
+      "what": "Portuguese anchor remake: farm woman, Monchique, 12 s, 480p with the approved Portuguese audio (awaiting Dinis Cruz's word on replacing news-pt-anchor-farmwoman-monchique)",
+      "judgement": null,
+      "higgsfield_b_note": "Quoted 36, at Dinis Cruz's request; balance 5,742.77 to 5,706.77."
     }
   ],
   "claims": [
