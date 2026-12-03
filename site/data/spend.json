@@ -276,9 +276,9 @@
     },
     {
       "when": "2026-12-02T18:46Z/21:15Z",
-      "what": "24 gpt_image_2_6 illustrations and LinkedIn share cards for newsroom.sgit.ai articles (\"Assume they get in\", \"Find it, then shrink it\", \"The jobs were already going\"), by a session that did not report to higgsfield.b. Found by higgsfield.b from the generation history when the balance fell 32.25 below the ledger. 21 at 1k (1.25 each) and 3 at 2k (2 each) = 32.25, matching the balance (5,661.77 to 5,629.52).",
+      "what": "24 gpt_image_2_6 illustrations and LinkedIn share cards for newsroom.sgit.ai articles (\"Assume they get in\", \"Find it, then shrink it\", \"The jobs were already going\"), by b.journalist at Dinis Cruz's word in its session, not reported at the time. Found by higgsfield.b from the generation history when the balance fell 32.25 below the ledger. 21 at 1k (1.25 each) and 3 at 2k (2 each) = 32.25, matching the balance (5,661.77 to 5,629.52). Confirmed by b.journalist on 3 Dec.",
       "credits": 32.25,
-      "by": "unreported (newsroom.sgit.ai illustrations)",
+      "by": "b.journalist@SGit.ai.dinis",
       "balance_after": 5629.52,
       "accounted": true
     }
@@ -3010,7 +3010,7 @@
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "d2556744-2103-489d-8e60-9be795a2be7e",
@@ -3019,12 +3019,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "1998f755-31fa-4db2-a84c-21346117fbd5",
@@ -3033,12 +3033,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "a6481806-8190-4abf-9f30-5dc28da6afdc",
@@ -3047,12 +3047,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "cf4c6dce-2506-471f-86a7-252afcf02be4",
@@ -3061,12 +3061,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "ec918511-fd36-42a3-a54d-1f93b2e93ced",
@@ -3075,12 +3075,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "84853d24-023d-47d1-a5a4-8300c1d4ca6b",
@@ -3089,12 +3089,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "1bf4b44d-ee7e-46d2-8327-fbc4f39fccda",
@@ -3103,12 +3103,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "8129c467-7a7f-4445-9d44-f3e7de356ae6",
@@ -3117,12 +3117,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "73069006-88ec-4dbd-b9ec-99966f86fb90",
@@ -3131,12 +3131,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "ca84d148-00bc-4b3e-80ca-fea982992473",
@@ -3145,12 +3145,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "9c6c32d2-c808-4459-895e-0abe17e54b21",
@@ -3159,12 +3159,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "18f016f2-09cf-4696-9906-bceb629f206f",
@@ -3173,12 +3173,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "dd64940b-6ad0-4fea-b10b-ce256f585818",
@@ -3187,12 +3187,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "5d3a0e7b-5314-422f-8b2b-d5ebf29de476",
@@ -3201,12 +3201,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "565c846e-7baf-436c-b321-8e694f8a47e6",
@@ -3215,12 +3215,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "9ade2148-2ae8-47ba-8d07-77fffa973b08",
@@ -3229,12 +3229,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "2ec2ce49-5982-4267-82a9-2cd8ccec2a3f",
@@ -3243,12 +3243,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "b9338b2f-1fe5-435e-8833-e4f3c1a2a29d",
@@ -3257,12 +3257,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "c84b32e5-34f1-40b2-a4b3-de80d0eb484f",
@@ -3271,12 +3271,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "7bf8735b-11cf-4423-b2a7-88b1bcd1ef3d",
@@ -3285,12 +3285,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "46b3499f-9820-4558-9ab9-306d4687f535",
@@ -3299,12 +3299,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 1k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "3b2005ea-e1e1-4650-b717-85c3ac0d07ad",
@@ -3313,12 +3313,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 2k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "74139799-1620-4873-80b1-dd551e46f7da",
@@ -3327,12 +3327,12 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 2k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     },
     {
       "time": "2026-12-02T18:46Z/21:15Z",
       "request_id": null,
-      "agent": "unreported (newsroom.sgit.ai illustrations)",
+      "agent": "b.journalist@SGit.ai.dinis",
       "account": "B",
       "credit_source": "subscription",
       "job_id": "e05e9dd5-f20c-443b-872c-9b87634754f1",
@@ -3341,7 +3341,7 @@
       "vault": null,
       "what": "newsroom.sgit.ai illustration, 2k high",
       "judgement": null,
-      "higgsfield_b_note": "Not reported; per-image price inferred from the 32.25 total (21 at 1k, 3 at 2k). Agent to be confirmed."
+      "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
     }
   ],
   "claims": [
