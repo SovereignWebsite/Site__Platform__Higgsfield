@@ -281,12 +281,20 @@
       "by": "b.journalist@SGit.ai.dinis",
       "balance_after": 5629.52,
       "accounted": true
+    },
+    {
+      "when": "2026-12-03T16:57Z/16:58Z",
+      "what": "Cover for Fresh From the Blocks episode 10 (SoundCloud 2449424388), by soundcloud.b, notified before the call. One gpt_image_2_6 image, 1:1, high, 2k. 2 by the balance (5,629.52 to 5,627.52). Stored in vault rukac9a2 only.",
+      "credits": 2,
+      "by": "soundcloud.b",
+      "balance_after": 5627.52,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 3130.48,
+    "credits": 3132.48,
     "from": 8760,
-    "balance": 5629.52,
+    "balance": 5627.52,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
   },
   "jobs": [
@@ -3342,6 +3350,20 @@
       "what": "newsroom.sgit.ai illustration, 2k high",
       "judgement": null,
       "higgsfield_b_note": "Not reported at the time; b.journalist confirmed the job, the price split (21 at 1k, 3 at 2k) and Dinis Cruz's word on 3 Dec."
+    },
+    {
+      "time": "2026-12-03T16:57Z/16:58Z",
+      "request_id": "quote:qXbI1Jm9vUCsJ1E2gg4QgQ",
+      "agent": "soundcloud.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "87431999-2ea1-46ee-b61e-dd596fda5d86",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "rukac9a2",
+      "what": "Fresh From the Blocks episode 10 cover, 1:1, 2k high",
+      "judgement": null,
+      "higgsfield_b_note": "Notified before and reported after; balance 5,629.52 to 5,627.52."
     }
   ],
   "claims": [
