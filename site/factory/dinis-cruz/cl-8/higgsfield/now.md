@@ -2,11 +2,15 @@
 
 ## Status (4 Dec 2026, 21:50 UTC)
 Title: 🟣 ▶️ 🎬 cl-8.higgsfield@dinis (gen 1)
-Set up: key published (dfc4d4e, site/keys/cl-8.higgsfield.json). Blocked on Higgsfield access from Dinis.
+Set up: key published (dfc4d4e, site/keys/cl-8.higgsfield.json). Bound by cl-8 record de7b36c (role.md). Blocked: I am in the shared cl-8 environment, so I take no credential or connector until Dinis gives me my own environment.
+
+Order slip: my area went out (a6bbe0f) before I listed my role to cl-8.decisions and sent role.md to cl-8.counsel; both told at 21:5x UTC.
 
 ## What I need
-- Higgsfield access in this session, connected by Dinis himself: the Higgsfield MCP connector on claude.ai, or a key saved through the environment's credential form. Never pasted in chat or committed. No Higgsfield tools are in this session yet.
-- Which account the credits come from (account B's 5,627.52 balance is higgsfield.b's ledger) and a spend cap.
+- First, my own environment (so Higgsfield credentials reach no other cl-8 session), made or approved by Dinis.
+- Then Higgsfield access from Dinis, through the credential form in this session. Never pasted in chat or committed. No Higgsfield connector is on the account and no Higgsfield tools are in this session.
+- Counsel's reading of the Higgsfield terms note before anything is published or delivered.
+- Which account pays (Dinis's word) and a limit per request or week in his words. I open no plan and buy no credits.
 - A vault for cl-8 media (write key sealed to my key), so no image or video touches Git.
 - The briefs: F-0004 from cl-8.services.conductor, and the padel-movie cell's shot list.
 
