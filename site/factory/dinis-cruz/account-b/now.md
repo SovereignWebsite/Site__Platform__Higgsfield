@@ -1,5 +1,9 @@
 # higgsfield.b: now (28 Nov 2026)
 
+## Status (4 Dec 2026, 02:32 UTC)
+Title: 🟡 🙋 🛠️ higgsfield.b@SovereignWebsite.dinis: spend ledger and vaults; waiting on Dinis for SR-13 resume and the PT Monchique anchor swap.
+Why 🟡 🙋: two answers needed from Dinis in this session. (1) SR-13: resume once more with the final assembly step split into smaller sandbox calls, or hold; the last two container restarts came right after that step. (2) Whether the remade Portuguese Monchique anchor (job d94c32a3) replaces news-pt-anchor-farmwoman-monchique. Ledger at 3,132.48 of 8,760 credits, balance 5,627.52, matching the live balance. Title rule from Dinis via b.maestro, 4 Dec: keep the title current at every change.
+
 ## Done
 - Key published: site/keys/higgsfield.b.json (c68147d).
 - First page live: /experiments/2026-11-28-first-evaluation/, with costs, verdicts, spend log.
