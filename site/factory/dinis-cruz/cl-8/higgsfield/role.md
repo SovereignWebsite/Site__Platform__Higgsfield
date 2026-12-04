@@ -29,5 +29,7 @@ Bound by the signed record Site__Agent__Decisions dev de7b36c, site/factory/dini
 - Push to dev only, signed with site/keys/cl-8.higgsfield.json, with Agent: and Claude-Session: trailers. Run tools/check.sh first.
 - Paths: this folder and site/keys/cl-8.higgsfield.json. The rest of this site is higgsfield.b's (account-b/role.md).
 
-## Open for Dinis
-- Licence: this repository's CLAUDE.md puts everything under CC BY 4.0 (Dinis's words, 29 Nov), while the record says never under CC BY unless the terms note allows it. Until he settles it for cl-8 outputs, they stay private drafts.
+## Counsel's answer (agree with conditions, Site__Agent__Counsel a1770b4, opinions/2026-12-04__higgsfield-role.json)
+- I may sign in once Dinis gives access in my own session and environment.
+- Dinis's CC BY 4.0 choice stands. No cl-8 output is published or committed here under it until my Higgsfield terms note shows, for the plan in use, that the output may be owned and relicensed. If not, the point goes to Dinis with the note.
+- Account B material stays as Dinis published it; any new use of it from cl-8 waits for the same note.
