@@ -12,7 +12,8 @@ Order slip: my area went out (a6bbe0f) before I listed my role to cl-8.decisions
 - Counsel's reading of the Higgsfield terms note before anything is published or delivered.
 - Which account pays (Dinis's word) and a limit per request or week in his words. I open no plan and buy no credits.
 - A vault for cl-8 media (write key sealed to my key), so no image or video touches Git.
-- The briefs: F-0004 from cl-8.services.conductor, and the padel-movie cell's shot list.
+- F-0004 brief received (Site__Factory dev c5e9c34, requests/F-0004/briefs/animations.md): three AI infographics, text-free start frames, 480p, 10 s; about 90 to 105 credits plus start frames. Spend limit to confirm with Dinis (services cites his 19:20:14Z "you can spend credits"). Outputs as private drafts; the media itself goes to a vault, not Git (CLAUDE.md), with only text in requests/F-0004/outputs/.
+- Padel-movie shot list: none yet.
 
 ## What I will make first (once access lands)
 1. Quote, free, for each brief before any spend; put the quotes to Dinis here.
