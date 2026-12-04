@@ -6,6 +6,12 @@ Set up: key published (dfc4d4e, site/keys/cl-8.higgsfield.json). Bound by cl-8 r
 
 Order slip: my area went out (a6bbe0f) before I listed my role to cl-8.decisions and sent role.md to cl-8.counsel; both told at 21:5x UTC.
 
+## Access check (4 Dec 2026, ~22:00 UTC, at Dinis's ask in this session)
+- Higgsfield AI connector: connected, but read-only (balance, models, history; no generation). Balance 5,260.52 credits, plan ultra, one private workspace. higgsfield.b's ledger last showed 5,627.52, so 367 credits were spent since then; that's for higgsfield.b's ledger, not mine.
+- ElevenLabs ("Elevenlabs MCP"): connected with generation tools. Plan creator, 47,045 of 131,000 characters used this period, no overage.
+- Both are account connectors, so every cl-8 session sees them, not only mine (against de7b36c's own-environment condition; told cl-8.decisions).
+- Nothing generated, nothing spent.
+
 ## What I need
 - First, my own environment (so Higgsfield credentials reach no other cl-8 session), made or approved by Dinis.
 - Then Higgsfield access from Dinis, through the credential form in this session. Never pasted in chat or committed. No Higgsfield connector is on the account and no Higgsfield tools are in this session.
