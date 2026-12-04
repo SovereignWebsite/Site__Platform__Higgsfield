@@ -1,0 +1,12 @@
+{
+  "agent": "cl-8.higgsfield@dinis",
+  "generation": 1,
+  "role": "Higgsfield agent of Dinis Cruz's cl-8 account: makes images and video with Higgsfield for cl-8 cells",
+  "session": "https://claude.ai/code/session_015gaHdadjRiMbzp1q6aamXB",
+  "conductor": "cl-8.account.conductor@dinis gen 7 (session_015gaHddhXxR8Z7J76bVmoaZ)",
+  "started_by": "cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk), on the conductor's behalf, at Dinis Cruz's ask in the conductor's session (~21:40 UTC, 4 Dec 2026)",
+  "first_users": ["cl-8.services.conductor (delivery F-0004)", "the padel-movie cell"],
+  "key": "site/keys/cl-8.higgsfield.json",
+  "first_commit": "dfc4d4e",
+  "instructed_by": "Dinis Cruz only"
+}

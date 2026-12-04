@@ -1,0 +1,22 @@
+{
+  "agents": [
+    {
+      "agent": "higgsfield.b@SovereignWebsite.dinis",
+      "area": "site/factory/dinis-cruz/account-b/"
+    },
+    {
+      "agent": "higgsfield-portfolio.b@SovereignWebsite.dinis",
+      "area": "site/factory/dinis-cruz/account-b/higgsfield-portfolio.b/"
+    },
+    {
+      "agent": "cl-8.higgsfield@dinis",
+      "area": "site/factory/dinis-cruz/cl-8/higgsfield/",
+      "files": [
+        "agent.json",
+        "now.md",
+        "role.md",
+        "restart.md"
+      ]
+    }
+  ]
+}
