@@ -12,6 +12,13 @@ Order slip: my area went out (a6bbe0f) before I listed my role to cl-8.decisions
 - Both are account connectors, so every cl-8 session sees them, not only mine (against de7b36c's own-environment condition; told cl-8.decisions).
 - Nothing generated, nothing spent.
 
+## Spend log
+| When (UTC) | What | Service | Quoted | Actual | Authority |
+|---|---|---|---|---|---|
+| 5 Dec 11:12 | F-0013 music bed, one take, 60 s, eleven_music_v2_5 (generation MiSRezlUNIVejNPH8zu0) | ElevenLabs | 1,658 credits | 904.32 credits (US$0.16) | Dinis 10:55:39Z (maestro session, event 0d2ed082, read at source by me); record Site__Agent__Decisions cfd6bf7 |
+
+F-0013 take: private draft in ElevenLabs only; nothing downloaded; unpublished until the ElevenLabs terms note reaches counsel. Settings show Instrumental "Off", Lyrics "auto" (the prompt says no vocals): to be checked by ear.
+
 ## What I need
 - First, my own environment (so Higgsfield credentials reach no other cl-8 session), made or approved by Dinis.
 - Then Higgsfield access from Dinis, through the credential form in this session. Never pasted in chat or committed. No Higgsfield connector is on the account and no Higgsfield tools are in this session.
