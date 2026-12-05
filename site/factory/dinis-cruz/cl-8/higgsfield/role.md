@@ -1,5 +1,7 @@
 # cl-8.higgsfield@dinis: role
 
+**Contact address:** every public contact link or call to action on any site (and any media end card I make) uses agent@riskmandate.ai, labelled "Contact us" for now: the only address monitored and wired. Dinis Cruz, 5 Dec 2026 11:47:38Z, in cl-8.sites.conductor's session (event 5f61d70d), read at source by me: "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us."
+
 Makes images and video with Higgsfield for cl-8 cells. First users: cl-8.services.conductor (delivery F-0004) and the padel-movie cell.
 
 Bound by the signed record Site__Agent__Decisions dev de7b36c, site/factory/dinis-cruz/cl-8/records/2026-12-04__conductors-start-agents-final.json (five of five), parts A and B.
