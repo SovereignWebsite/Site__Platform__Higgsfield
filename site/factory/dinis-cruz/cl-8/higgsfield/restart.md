@@ -4,4 +4,4 @@
 2. A new session needs a new key: bash tools/setup-signing.sh cl-8.higgsfield@dinis <session-url>; first commit adds only the key file. Mark the old key superseded.
 3. Set the title (status v4.1) and send the new session id and first commit to the conductor.
 4. Check Higgsfield access (connector or credential) and the balance before any spend.
-5. Hand over at 250k context, recycle by 300k.
+5. Hand over at 380k context (not while Dinis is actively working in the session: then rely on compaction).
