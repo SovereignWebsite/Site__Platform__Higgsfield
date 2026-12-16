@@ -289,13 +289,27 @@
       "by": "soundcloud.b",
       "balance_after": 5627.52,
       "accounted": true
+    },
+    {
+      "when": "2026-12-16T15:37Z/15:50Z",
+      "what": "Covers for Fresh From the Blocks episodes 11 and 12, by soundcloud.b at Dinis Cruz's word, notified before. Two gpt_image_2_6 images, 1:1, high, 2k, 2 each. 4 by the balance (3,582.27 to 3,578.27). Stored in vault rukac9a2 only.",
+      "credits": 4,
+      "by": "soundcloud.b",
+      "balance_after": 3578.27,
+      "accounted": true
     }
   ],
   "total_to_date": {
-    "credits": 3132.48,
+    "credits": 3136.48,
     "from": 8760,
-    "balance": 5627.52,
-    "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)"
+    "balance": 5623.52,
+    "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)",
+    "unaccounted": {
+      "credits": 2045.25,
+      "between": "2026-12-03T16:58Z and 2026-12-16T15:37Z",
+      "live_balance_2026-12-16T15:50Z": 3578.27,
+      "note": "Live balance is 2,045.25 below this ledger: spend by sessions that did not report, not yet traced (includes 367 seen on 4 Dec, 15:07 to 18:03 UTC). Awaiting Dinis Cruz's choice of how to trace it."
+    }
   },
   "jobs": [
     {
@@ -3364,6 +3378,34 @@
       "what": "Fresh From the Blocks episode 10 cover, 1:1, 2k high",
       "judgement": null,
       "higgsfield_b_note": "Notified before and reported after; balance 5,629.52 to 5,627.52."
+    },
+    {
+      "time": "2026-12-16T15:37Z/15:50Z",
+      "request_id": null,
+      "agent": "soundcloud.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "faa52b1b-f2ea-457c-9fc2-4c6a47107f77",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "rukac9a2",
+      "what": "Fresh From the Blocks episode 11 cover, 1:1, 2k high",
+      "judgement": null,
+      "higgsfield_b_note": "Notified before and reported after; balance 3,582.27 to 3,578.27."
+    },
+    {
+      "time": "2026-12-16T15:37Z/15:50Z",
+      "request_id": null,
+      "agent": "soundcloud.b",
+      "account": "B",
+      "credit_source": "subscription",
+      "job_id": "22ec53ce-d805-44a6-baee-f9007c04b42a",
+      "model": "gpt_image_2_6",
+      "credits": 2,
+      "vault": "rukac9a2",
+      "what": "Fresh From the Blocks episode 12 cover, 1:1, 2k high",
+      "judgement": null,
+      "higgsfield_b_note": "Notified before and reported after; balance 3,582.27 to 3,578.27."
     }
   ],
   "claims": [
