@@ -312,7 +312,105 @@
       "credits": 5385.0,
       "by": "unattributed",
       "balance_after": 58.52,
-      "accounted": false
+      "accounted": false,
+      "trace": {
+        "traced": "2026-12-17, from Higgsfield transactions matched to generations (293 of 294 charges matched), at Dinis Cruz's request in this session",
+        "net_credits": 5374.5,
+        "usd": 255.93,
+        "difference_from_entry": 10.5,
+        "difference_note": "Every transaction in the window is counted; the 10.5 is likely a balance reading that missed four Seedance cashback grants on 4 Dec.",
+        "makers": "unknown: no prompt names a site or session",
+        "projects": [
+          {
+            "when": "16 Dec 19:05 to 17 Dec 02:05",
+            "models": "Nano Banana 3 x33, Seedance 2.5 x21 (720p)",
+            "jobs": 54,
+            "credits": 1277.75,
+            "usd": 60.85,
+            "what": "Azorean tile-style gouache story, stills then animations"
+          },
+          {
+            "when": "16 Dec 14:03 to 14:08",
+            "models": "Seedance 2.5 (1080p)",
+            "jobs": 10,
+            "credits": 1152,
+            "usd": 54.86,
+            "what": "Music-industry explainer: waveform transitions, isometric rooms"
+          },
+          {
+            "when": "16 Dec 19:11",
+            "models": "Seedance 2.5 (1080p)",
+            "jobs": 10,
+            "credits": 960,
+            "usd": 45.71,
+            "what": "Printed charts on cream paper melting into ink scenes"
+          },
+          {
+            "when": "16 Dec 16:21",
+            "models": "Seedance 2.5 (1080p)",
+            "jobs": 8,
+            "credits": 640,
+            "usd": 30.48,
+            "what": "Clinical-style website walkthrough transitions"
+          },
+          {
+            "when": "16 Dec 21:45 to 21:51",
+            "models": "Seedance 2.5 (720p)",
+            "jobs": 8,
+            "credits": 462,
+            "usd": 22.0,
+            "what": "Music scenes and isometric loops (Alentejo, fado)"
+          },
+          {
+            "when": "4 Dec and 8 Dec",
+            "models": "Seedance 2.5 (480p)",
+            "jobs": 13,
+            "credits": 315,
+            "usd": 15.0,
+            "what": "Padel sports trailer"
+          },
+          {
+            "when": "4 Dec 17:51 to 18:07",
+            "models": "Seedance 2.5/2.0, Cinematic Studio 3.0",
+            "jobs": 12,
+            "credits": 298,
+            "usd": 14.19,
+            "what": "Watercolour and linocut infographic animations, model comparison (2 failed, refunded)"
+          },
+          {
+            "when": "16 Dec 11:52 to 15:09",
+            "models": "GPT Image 2.6 x15, Kling 4.5 x8",
+            "jobs": 23,
+            "credits": 115,
+            "usd": 5.48,
+            "what": "Music-history stills and transitions"
+          },
+          {
+            "when": "14 Dec 23:26",
+            "models": "GPT Image x4, Seedance 2.5 x2",
+            "jobs": 6,
+            "credits": 74,
+            "usd": 3.52,
+            "what": "Archive and paper-passing scenes"
+          },
+          {
+            "when": "7 to 16 Dec",
+            "models": "GPT Image, upscale, decompose",
+            "jobs": 41,
+            "credits": 41,
+            "usd": 1.95,
+            "what": "Small backgrounds and title cards"
+          },
+          {
+            "when": "4 to 5 Dec",
+            "models": "GPT Image, Nano Banana 2.1, Seedance",
+            "jobs": 10,
+            "credits": 39.75,
+            "usd": 1.89,
+            "what": "Infographic posters and one animated explainer"
+          }
+        ]
+      }
     },
     {
       "when": "2026-12-17T12:45Z",
