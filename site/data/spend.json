@@ -313,10 +313,10 @@
     "balance": 5443.52,
     "note": "from = the 3,010 credits at the start plus 5,750 Dinis Cruz bought on 1 Dec (amount from the balance)",
     "unaccounted": {
-      "credits": 2685.25,
-      "between": "2026-12-03T16:58Z and 2026-12-16T18:52Z",
-      "note": "Live balance is 2,685.25 below this ledger: spend by sessions that did not report, not yet traced. Includes 367 seen on 4 Dec (15:07 to 18:03 UTC) and 640 for 8 Seedance 2.5 videos at 80 each on 16 Dec 16:21 UTC (seen by soundcloud.b in the transactions list; not soundcloud.b's). Awaiting Dinis Cruz's choice of how to trace it.",
-      "live_balance_2026-12-16T19:05Z": 2758.27
+      "credits": 5385.0,
+      "between": "2026-12-03T16:58Z and 2026-12-17T12:20Z",
+      "note": "Live balance is 5,385.0 below this ledger: spend by sessions that did not report, not yet traced. Includes 367 seen on 4 Dec (15:07 to 18:03 UTC), 640 for 8 Seedance 2.5 videos on 16 Dec 16:21 UTC, and 2,699.75 between 16 Dec 19:05 UTC and 17 Dec 12:20 UTC. Awaiting Dinis Cruz's choice of how to trace it.",
+      "live_balance_2026-12-17T12:20Z": 58.52
     }
   },
   "jobs": [
