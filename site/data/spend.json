@@ -376,7 +376,10 @@
             "jobs": 13,
             "credits": 315,
             "usd": 15.0,
-            "what": "Padel sports trailer"
+            "what": "Padel sports trailer",
+            "maker": "cl-2.padel.marcelo gen 2 (session_01Kw9UwELxZkoei5WedN4kjj)",
+            "on": "Dinis Cruz's approval of its quote Q2 in its session, 8 Dec",
+            "source": "claimed by record (services.conductor's now.md, via b.maestro 17 Dec); job ids not pasted"
           },
           {
             "when": "4 Dec 17:51 to 18:07",
@@ -384,7 +387,9 @@
             "jobs": 12,
             "credits": 298,
             "usd": 14.19,
-            "what": "Watercolour and linocut infographic animations, model comparison (2 failed, refunded)"
+            "what": "Watercolour and linocut infographic animations, model comparison (2 failed, refunded)",
+            "maker": "unclaimed: no account B record; may predate the cell or be another account on the same workspace",
+            "source": "b.maestro, 17 Dec; left open for Dinis Cruz"
           },
           {
             "when": "16 Dec 11:52 to 15:09",
