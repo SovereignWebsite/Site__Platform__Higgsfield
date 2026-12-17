@@ -327,7 +327,10 @@
             "jobs": 54,
             "credits": 1277.75,
             "usd": 60.85,
-            "what": "Azorean tile-style gouache story, stills then animations"
+            "what": "Azorean tile-style gouache story, stills then animations",
+            "maker": "the video agent, rec-14",
+            "on": "Dinis Cruz's yes at 19:02:44 UTC 16 Dec, cap 2,400",
+            "source": "b.maestro, 17 Dec 12:50 UTC; job ids in the maker's session and assets files"
           },
           {
             "when": "16 Dec 14:03 to 14:08",
@@ -343,7 +346,10 @@
             "jobs": 10,
             "credits": 960,
             "usd": 45.71,
-            "what": "Printed charts on cream paper melting into ink scenes"
+            "what": "Printed charts on cream paper melting into ink scenes",
+            "maker": "editor-2, rec-09",
+            "on": "Dinis Cruz's yes in its session; job ids in vault 1xbx1xfl recordings/rec-09-from-capital-to-talent/assets.md",
+            "source": "b.maestro, 17 Dec 12:50 UTC; job ids in the maker's session and assets files"
           },
           {
             "when": "16 Dec 16:21",
@@ -359,7 +365,10 @@
             "jobs": 8,
             "credits": 462,
             "usd": 22.0,
-            "what": "Music scenes and isometric loops (Alentejo, fado)"
+            "what": "Music scenes and isometric loops (Alentejo, fado)",
+            "maker": "editor-5, rec-13",
+            "on": "Dinis Cruz's yes in its session",
+            "source": "b.maestro, 17 Dec 12:50 UTC; job ids in the maker's session and assets files"
           },
           {
             "when": "4 Dec and 8 Dec",
@@ -409,7 +418,8 @@
             "usd": 1.89,
             "what": "Infographic posters and one animated explainer"
           }
-        ]
+        ],
+        "attributed_credits": 2699.75
       }
     },
     {
