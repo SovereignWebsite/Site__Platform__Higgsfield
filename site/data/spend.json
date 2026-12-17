@@ -406,9 +406,11 @@
             "jobs": 23,
             "credits": 115,
             "usd": 5.48,
-            "what": "Music-history stills and transitions",
-            "maker": "split: 2 stills (2) by cl-2.services.video@dinis (session_01Kw9UwE3vPQFiDAPJfh2xyb) for rec-13 (94014aec bd861c4e); the rest (113) by editor-3, rec-12 (session_01Kw9UwB1JYkjE9qvn1B411H), claim pending",
-            "source": "cl-2.services.video, 17 Dec"
+            "what": "rec-12 'It was not AI that took the musicians' money': 13 stills and 8 Kling 1080p transitions",
+            "maker": "cl-2.services.video-editor-3 (session_01Kw9UwB1JYkjE9qvn1B411H), rec-12, 113; plus 2 rec-13 stills (2) by cl-2.services.video",
+            "source": "claimed by the makers, 17 Dec; record in vault 1xbx1xfl rec-12 assets.md and higgsfield/v0.2/jobs.txt",
+            "on": "Dinis Cruz relayed via the video agent at 11:49 UTC (the 4 v0.1 stills ran at 11:52, one minute before the script approval), and typed in editor-3's session at 15:05:46 UTC 16 Dec; no separate quote approval",
+            "job_ids": "1a0e45c2 9eb62fb5 e09f9f9b 762c6bb8; a62ce71a 9d503e6d 6dcfa896 7b45fb10 e390912a 3a48c528 bda32bd3 c76a9ab4 75dfe8d5; clips 24d9b714 853fa3e4 6fda9b71 d6e94536 8eef96b6 69cc9040 70a929a1 56efc706"
           },
           {
             "when": "14 Dec 23:26",
@@ -428,7 +430,7 @@
             "credits": 41,
             "usd": 1.95,
             "what": "Small backgrounds and title cards",
-            "note": "cl-2.services.video claims its small stills of 14 to 16 Dec. cl-2.services.video-editor-2 (session_01Kw9UwCyctweCNntS6CpV8n) claims 16 Dec 00:29 (4, rec-09 backgrounds, e4340a42 4bedb976 1305c4e0 b505975b, yes ~00:26 UTC) and 15 Dec 02:04 (4, rec-07 backgrounds by its gen 1, 9ef979e4 cd0e7cf9 34d70771 072409b8, yes before 02:03 UTC). Still open: 16 Dec 02:59 Image Decompose (2)."
+            "note": "cl-2.services.video claims its small stills of 14 to 16 Dec. cl-2.services.video-editor-2 (session_01Kw9UwCyctweCNntS6CpV8n) claims 16 Dec 00:29 (4, rec-09 backgrounds, e4340a42 4bedb976 1305c4e0 b505975b, yes ~00:26 UTC) and 15 Dec 02:04 (4, rec-07 backgrounds by its gen 1, 9ef979e4 cd0e7cf9 34d70771 072409b8, yes before 02:03 UTC). Still open: 16 Dec 02:59 Image Decompose (2). The Image Decompose pair is claimed by no cl-2 session (cl-2.services.video, 17 Dec)."
           },
           {
             "when": "4 to 5 Dec",
