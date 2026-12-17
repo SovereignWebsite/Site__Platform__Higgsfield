@@ -338,7 +338,11 @@
             "jobs": 10,
             "credits": 1152,
             "usd": 54.86,
-            "what": "Music-industry explainer: waveform transitions, isometric rooms"
+            "what": "rec-13 'A thousand versions of a song': 8 Seedance 2.5 1080p clips plus 2 redone for garbled labels",
+            "maker": "cl-2.services.video@dinis (session_01Kw9UwE3vPQFiDAPJfh2xyb)",
+            "on": "Dinis Cruz's rec-13 note 16 Dec 14:01:17 UTC and standing word 16 Dec 00:21 UTC",
+            "job_ids": "991f3a72 8108eed5 7c6d9bc7 3d07d8ba e014a513 40c75a74 50951446 699229dc; redo 2bc56a54 7b1e9335",
+            "source": "claimed by the maker, 17 Dec"
           },
           {
             "when": "16 Dec 19:11",
@@ -357,7 +361,12 @@
             "jobs": 8,
             "credits": 640,
             "usd": 30.48,
-            "what": "Clinical-style website walkthrough transitions"
+            "what": "rec-10 health-check website transitions",
+            "maker": "cl-2.services.video@dinis (session_01Kw9UwE3vPQFiDAPJfh2xyb)",
+            "on": "Dinis Cruz's yes 16 Dec 15:33:45 UTC",
+            "job_ids": "830d7e23 506634d6 21fa12b3 df0fc54d fd7d9fd1 e2920a5a 8c57e03a 556cda2d",
+            "note": "quoted 280 at 720p; ran at 1080p for 640 (the maker says it reported this to Dinis)",
+            "source": "claimed by the maker, 17 Dec"
           },
           {
             "when": "16 Dec 21:45 to 21:51",
@@ -397,7 +406,9 @@
             "jobs": 23,
             "credits": 115,
             "usd": 5.48,
-            "what": "Music-history stills and transitions"
+            "what": "Music-history stills and transitions",
+            "maker": "split: 2 stills (2) by cl-2.services.video@dinis (session_01Kw9UwE3vPQFiDAPJfh2xyb) for rec-13 (94014aec bd861c4e); the rest (113) by editor-3, rec-12 (session_01Kw9UwB1JYkjE9qvn1B411H), claim pending",
+            "source": "cl-2.services.video, 17 Dec"
           },
           {
             "when": "14 Dec 23:26",
@@ -405,7 +416,10 @@
             "jobs": 6,
             "credits": 74,
             "usd": 3.52,
-            "what": "Archive and paper-passing scenes"
+            "what": "rec-05 archive scenes: 4 stills (4b43cc3c c0402355 2c4e407e 4f78701d) and 2 Seedance clips (87617489 0c2ebc6e)",
+            "maker": "cl-2.services.video@dinis (session_01Kw9UwE3vPQFiDAPJfh2xyb)",
+            "on": "Dinis Cruz's yes 14 Dec 13:32 UTC",
+            "source": "claimed by the maker, 17 Dec"
           },
           {
             "when": "7 to 16 Dec",
@@ -413,7 +427,8 @@
             "jobs": 41,
             "credits": 41,
             "usd": 1.95,
-            "what": "Small backgrounds and title cards"
+            "what": "Small backgrounds and title cards",
+            "note": "cl-2.services.video claims its small stills of 14 to 16 Dec (Agent Harbour backgrounds etc.); not its: 15 Dec 02:04 (4), 16 Dec 00:29 (4), 02:59 decompose (2); being asked of editors 2 and 5"
           },
           {
             "when": "4 to 5 Dec",
