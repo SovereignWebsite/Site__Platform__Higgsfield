@@ -428,7 +428,7 @@
             "credits": 41,
             "usd": 1.95,
             "what": "Small backgrounds and title cards",
-            "note": "cl-2.services.video claims its small stills of 14 to 16 Dec (Agent Harbour backgrounds etc.); not its: 15 Dec 02:04 (4), 16 Dec 00:29 (4), 02:59 decompose (2); being asked of editors 2 and 5"
+            "note": "cl-2.services.video claims its small stills of 14 to 16 Dec. cl-2.services.video-editor-2 (session_01Kw9UwCyctweCNntS6CpV8n) claims 16 Dec 00:29 (4, rec-09 backgrounds, e4340a42 4bedb976 1305c4e0 b505975b, yes ~00:26 UTC) and 15 Dec 02:04 (4, rec-07 backgrounds by its gen 1, 9ef979e4 cd0e7cf9 34d70771 072409b8, yes before 02:03 UTC). Still open: 16 Dec 02:59 Image Decompose (2)."
           },
           {
             "when": "4 to 5 Dec",
